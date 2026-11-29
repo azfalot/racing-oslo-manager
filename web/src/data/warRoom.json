@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:01:15.068Z",
+  "timestamp": "2026-11-29T22:51:20.941Z",
   "currentMatchday": 14,
   "confidenceLevel": "HIGH",
   "standings": {
@@ -17,9 +17,174 @@
   },
   "lineup": {
     "formation": "3-4-3",
-    "expectedPoints": 46.8,
+    "expectedPoints": 46,
     "starterCount": 11,
     "starterRisks": [
+      {
+        "playerId": 3160,
+        "name": "Gavi",
+        "price": 1590000,
+        "totalPoints": 19,
+        "status": null,
+        "statusInfo": null,
+        "type": "midfielder",
+        "historical": {
+          "points": [
+            {
+              "season": "21/22",
+              "points": "143",
+              "eventId": 951313
+            },
+            {
+              "season": "22/23",
+              "points": "159",
+              "eventId": 961836
+            },
+            {
+              "season": "23/24",
+              "points": "69",
+              "eventId": 975270
+            },
+            {
+              "season": "24/25",
+              "points": "119",
+              "eventId": 988474
+            },
+            {
+              "season": "25/26",
+              "points": "47",
+              "eventId": 998265
+            }
+          ]
+        },
+        "average": {
+          "grade": "6,8",
+          "points": "3,29",
+          "lastXMatchdays": {
+            "matchesAmount": 5,
+            "grade": "2,7",
+            "points": "1,4"
+          }
+        },
+        "club": {
+          "id": 3,
+          "name": "Barcelona",
+          "abbreviation": "",
+          "_links": {
+            "self": {
+              "href": "https://api.comunio.es/clubs/3"
+            },
+            "logo": {
+              "href": "https://api.comunio.es/clubs/3/logo"
+            }
+          }
+        },
+        "nextMatches": [
+          {
+            "matchdayNr": 23,
+            "homeClub": {
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/3"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/3/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/2"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/2/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-02T21:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 15,
+            "homeClub": {
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/3"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/3/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 5,
+              "name": "Celta",
+              "abbreviation": "cel",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/5"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/5/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-05T21:00:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 16,
+            "homeClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/3"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/3/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-12T18:30:00+01:00",
+            "odds": null
+          }
+        ],
+        "cards": {
+          "yellow": 0,
+          "yellowRed": 0,
+          "red": 0
+        },
+        "available": true,
+        "expectedPoints": 2.4,
+        "id": 3160,
+        "position": "midfielder",
+        "points": 0
+      },
       {
         "playerId": 2202,
         "name": "Kike García",
@@ -226,6 +391,18 @@
       "urgencyScore": 18.4
     },
     {
+      "playerId": 3160,
+      "name": "Gavi",
+      "position": "midfielder",
+      "price": 1590000,
+      "expectedPoints": 2.4,
+      "vorp": 1,
+      "vorpPerMatchday": 0.03,
+      "replacementPpm": 3.07,
+      "upgradeGap": 3.1,
+      "urgencyScore": 16.9
+    },
+    {
       "playerId": 3553,
       "name": "Johnny Cardoso",
       "position": "midfielder",
@@ -233,21 +410,9 @@
       "expectedPoints": 2.9,
       "vorp": 1,
       "vorpPerMatchday": 0.03,
-      "replacementPpm": 3.05,
+      "replacementPpm": 3.07,
       "upgradeGap": 2.6,
       "urgencyScore": 16.5
-    },
-    {
-      "playerId": 3160,
-      "name": "Gavi",
-      "position": "midfielder",
-      "price": 1590000,
-      "expectedPoints": 3.1,
-      "vorp": 1,
-      "vorpPerMatchday": 0.03,
-      "replacementPpm": 3.05,
-      "upgradeGap": 2.4,
-      "urgencyScore": 16.4
     }
   ],
   "depthAnalysis": {
@@ -1585,7 +1750,7 @@
     "remainingMatchdays": 24,
     "seed": 42,
     "racing": {
-      "currentXiExpectedPoints": 46.8,
+      "currentXiExpectedPoints": 46,
       "restOfSeasonAggregateExpectedPpm": 31.6,
       "pWin": 0,
       "pTop2": 0,
@@ -1667,7 +1832,7 @@
         "range": "1555 - 1658 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.7,
+        "probTop3": 0.8,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1679,8 +1844,8 @@
         "currentPoints": 585,
         "meanPpm": 41.8,
         "stdDev": 8,
-        "expectedFinalPoints": 1587,
-        "range": "1535 - 1636 pts",
+        "expectedFinalPoints": 1588,
+        "range": "1536 - 1638 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0.1,
@@ -1695,11 +1860,11 @@
         "currentPoints": 581,
         "meanPpm": 41.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1576,
-        "range": "1526 - 1627 pts",
+        "expectedFinalPoints": 1578,
+        "range": "1530 - 1626 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.1,
+        "probTop3": 0,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1711,8 +1876,8 @@
         "currentPoints": 545,
         "meanPpm": 38.9,
         "stdDev": 8,
-        "expectedFinalPoints": 1480,
-        "range": "1431 - 1527 pts",
+        "expectedFinalPoints": 1477,
+        "range": "1425 - 1526 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
@@ -1829,7 +1994,7 @@
         "range": "1555 - 1658 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.7,
+        "probTop3": 0.8,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1841,8 +2006,8 @@
         "currentPoints": 585,
         "meanPpm": 41.8,
         "stdDev": 8,
-        "expectedFinalPoints": 1587,
-        "range": "1535 - 1636 pts",
+        "expectedFinalPoints": 1588,
+        "range": "1536 - 1638 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0.1,
@@ -1857,11 +2022,11 @@
         "currentPoints": 581,
         "meanPpm": 41.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1576,
-        "range": "1526 - 1627 pts",
+        "expectedFinalPoints": 1578,
+        "range": "1530 - 1626 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.1,
+        "probTop3": 0,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1873,8 +2038,8 @@
         "currentPoints": 545,
         "meanPpm": 38.9,
         "stdDev": 8,
-        "expectedFinalPoints": 1480,
-        "range": "1431 - 1527 pts",
+        "expectedFinalPoints": 1477,
+        "range": "1425 - 1526 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
