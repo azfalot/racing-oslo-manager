@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T22:51:20.941Z",
+  "timestamp": "2026-11-30T04:06:23.368Z",
   "currentMatchday": 14,
   "confidenceLevel": "HIGH",
   "standings": {
@@ -12,8 +12,8 @@
     "balance": 1465988,
     "committedBids": 0,
     "effectiveBalance": 1465988,
-    "squadValue": 37360000,
-    "totalPatrimony": 38825988
+    "squadValue": 38120000,
+    "totalPatrimony": 39585988
   },
   "lineup": {
     "formation": "3-4-3",
@@ -23,7 +23,7 @@
       {
         "playerId": 3160,
         "name": "Gavi",
-        "price": 1590000,
+        "price": 1680000,
         "totalPoints": 19,
         "status": null,
         "statusInfo": null,
@@ -394,25 +394,25 @@
       "playerId": 3160,
       "name": "Gavi",
       "position": "midfielder",
-      "price": 1590000,
+      "price": 1680000,
       "expectedPoints": 2.4,
-      "vorp": 1,
-      "vorpPerMatchday": 0.03,
-      "replacementPpm": 3.07,
+      "vorp": 11,
+      "vorpPerMatchday": 0.32,
+      "replacementPpm": 2.75,
       "upgradeGap": 3.1,
-      "urgencyScore": 16.9
+      "urgencyScore": 13.9
     },
     {
       "playerId": 3553,
       "name": "Johnny Cardoso",
       "position": "midfielder",
-      "price": 2550000,
+      "price": 2300000,
       "expectedPoints": 2.9,
-      "vorp": 1,
-      "vorpPerMatchday": 0.03,
-      "replacementPpm": 3.07,
+      "vorp": 11,
+      "vorpPerMatchday": 0.32,
+      "replacementPpm": 2.75,
       "upgradeGap": 2.6,
-      "urgencyScore": 16.5
+      "urgencyScore": 13.5
     }
   ],
   "depthAnalysis": {
@@ -425,23 +425,23 @@
   },
   "marketTargets": [
     {
-      "playerId": 3762,
-      "name": "Pablo Ramón",
+      "playerId": 3686,
+      "name": "Javi Rodríguez",
       "type": "defender",
-      "price": 1830000,
-      "bidAmount": 2031300,
-      "maxRationalBid": 2031300,
-      "marginPct": 11,
-      "band": "CLEAR_UPGRADE",
-      "expectedPoints": 5,
-      "ppm": 3.77,
-      "efficiency": 49.4,
-      "upgradePoints": 4.1,
-      "marginalValue": 4.1,
-      "vorp": 13,
-      "vorpPerMatchday": 0.38,
-      "cpmp": 446341,
-      "cpmpSeason": 13165,
+      "price": 3580000,
+      "bidAmount": 4152800,
+      "maxRationalBid": 4152800,
+      "marginPct": 16,
+      "band": "ELITE_LEAGUE_WINNER",
+      "expectedPoints": 6,
+      "ppm": 5.09,
+      "efficiency": 34.1,
+      "upgradePoints": 5.5,
+      "marginalValue": 5.5,
+      "vorp": 53,
+      "vorpPerMatchday": 1.56,
+      "cpmp": 650909,
+      "cpmpSeason": 19144,
       "replacedPlayer": {
         "playerId": 2202,
         "name": "Kike García",
@@ -634,17 +634,17 @@
       },
       "replacedPlayerName": "Kike García",
       "replacedPlayerExpectedPoints": 0.6,
-      "strategicScore": 67.3,
+      "strategicScore": 71.5,
       "strategicComponents": {
         "squadUpgrade": {
           "raw": 100,
           "weight": 0.4,
-          "marginalValue": 4.1
+          "marginalValue": 5.5
         },
         "absoluteQuality": {
-          "raw": 62.8,
+          "raw": 84.8,
           "weight": 0.2,
-          "ppm": 3.77
+          "ppm": 5.09
         },
         "positionNeed": {
           "raw": 30,
@@ -652,16 +652,16 @@
           "detail": "5 disponibles. Fondo de armario ajustado."
         },
         "marketOpportunity": {
-          "raw": 100,
+          "raw": 85.3,
           "weight": 0.1,
-          "efficiency": 49.4
+          "efficiency": 34.1
         },
         "rivalPressure": {
           "raw": 20,
           "weight": 0.1
         },
         "riskAdjustment": {
-          "raw": 35,
+          "raw": 10,
           "weight": -0.05
         }
       },
@@ -673,35 +673,35 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+4.1 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (3.77 PPM > 2.04 PPM).",
+        "✅ Entra en el XI titular (+5.5 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (5.09 PPM > 2.04 PPM).",
         "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
-        "📊 🔄 Rotación Habitual (PPM: 3.77 | Fiabilidad: 75% minutos | Eficiencia: 49.4 pts/M€)",
-        "🔥 Dinámica de club: Rendimiento estándar sin impacto anímico extremo (1.00x).",
-        "⚔️ Competencia en club: Sin competencia directa registrada en su puesto (Confianza XI: 75%)",
-        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.031.300 € (111.0% VM | Sobreprecio: +11%).",
-        "⛔ Fondos insuficientes: Requiere 3.031.300 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
+        "📊 ⭐ Titular Fijo (PPM: 5.09 | Fiabilidad: 95% minutos | Eficiencia: 34.1 pts/M€)",
+        "🔥 Dinámica de club: ⚽ Alta Producción Ofensiva (1.05x): 3V 0E 2D - Fútbol vistoso con gran generación de ocasiones",
+        "⚔️ Competencia en club: Compite en [object Object] con Marcos Alonso, Carl Starfelt, Jailson... (Nivel: BAJA, Confianza XI: 95%)",
+        "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 4.152.800 € (116.0% VM | Sobreprecio: +16%).",
+        "⛔ Fondos insuficientes: Requiere 5.152.800 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +4 pts (sustituye a Kike García). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.031.300 € (111.0% VM | Sobreprecio: +11%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +6 pts (sustituye a Kike García). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 4.152.800 € (116.0% VM | Sobreprecio: +16%)."
     },
     {
       "playerId": 4101,
       "name": "Pedro Felipe",
       "type": "defender",
-      "price": 1630000,
-      "bidAmount": 1776700,
-      "maxRationalBid": 1776700,
+      "price": 1600000,
+      "bidAmount": 1744000,
+      "maxRationalBid": 1744000,
       "marginPct": 9,
       "band": "CLEAR_UPGRADE",
       "expectedPoints": 4,
       "ppm": 3.34,
-      "efficiency": 49.2,
+      "efficiency": 50.1,
       "upgradePoints": 3.6,
       "marginalValue": 3.6,
       "vorp": 13,
       "vorpPerMatchday": 0.38,
-      "cpmp": 452778,
-      "cpmpSeason": 13361,
+      "cpmp": 444444,
+      "cpmpSeason": 13115,
       "replacedPlayer": {
         "playerId": 2202,
         "name": "Kike García",
@@ -914,7 +914,7 @@
         "marketOpportunity": {
           "raw": 100,
           "weight": 0.1,
-          "efficiency": 49.2
+          "efficiency": 50.1
         },
         "rivalPressure": {
           "raw": 20,
@@ -936,32 +936,32 @@
         "✅ Entra en el XI titular (+3.6 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
         "🚀 Supera el promedio con momentum del titular actual (3.34 PPM > 2.04 PPM).",
         "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
-        "📊 🔄 Rotación Habitual (PPM: 3.34 | Fiabilidad: 90% minutos | Eficiencia: 49.2 pts/M€)",
+        "📊 🔄 Rotación Habitual (PPM: 3.34 | Fiabilidad: 90% minutos | Eficiencia: 50.1 pts/M€)",
         "🔥 Dinámica de club: Rendimiento estándar sin impacto anímico extremo (1.00x).",
         "⚔️ Competencia en club: Sin competencia directa registrada en su puesto (Confianza XI: 90%)",
-        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.776.700 € (109.0% VM | Sobreprecio: +9%).",
-        "⛔ Fondos insuficientes: Requiere 2.776.700 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
+        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.744.000 € (109.0% VM | Sobreprecio: +9%).",
+        "⛔ Fondos insuficientes: Requiere 2.744.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +4 pts (sustituye a Kike García). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.776.700 € (109.0% VM | Sobreprecio: +9%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +4 pts (sustituye a Kike García). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.744.000 € (109.0% VM | Sobreprecio: +9%)."
     },
     {
-      "playerId": 3680,
-      "name": "Julián Álvarez",
+      "playerId": 3084,
+      "name": "Nico Williams",
       "type": "striker",
-      "price": 17040000,
-      "bidAmount": 21300000,
-      "maxRationalBid": 21300000,
-      "marginPct": 25,
+      "price": 11590000,
+      "bidAmount": 14255700,
+      "maxRationalBid": 14255700,
+      "marginPct": 23,
       "band": "ELITE_LEAGUE_WINNER",
-      "expectedPoints": 8,
-      "ppm": 7.86,
-      "efficiency": 11.1,
-      "upgradePoints": 9.7,
-      "marginalValue": 9.7,
-      "vorp": 140,
-      "vorpPerMatchday": 4.12,
-      "cpmp": 1756701,
-      "cpmpSeason": 51636,
+      "expectedPoints": 9,
+      "ppm": 6.27,
+      "efficiency": 13,
+      "upgradePoints": 8.2,
+      "marginalValue": 8.2,
+      "vorp": 100,
+      "vorpPerMatchday": 2.94,
+      "cpmp": 1413415,
+      "cpmpSeason": 41541,
       "replacedPlayer": {
         "playerId": 2202,
         "name": "Kike García",
@@ -1154,17 +1154,17 @@
       },
       "replacedPlayerName": "Kike García",
       "replacedPlayerExpectedPoints": 0.6,
-      "strategicScore": 65,
+      "strategicScore": 65.5,
       "strategicComponents": {
         "squadUpgrade": {
           "raw": 100,
           "weight": 0.4,
-          "marginalValue": 9.7
+          "marginalValue": 8.2
         },
         "absoluteQuality": {
           "raw": 100,
           "weight": 0.2,
-          "ppm": 7.86
+          "ppm": 6.27
         },
         "positionNeed": {
           "raw": 5,
@@ -1172,9 +1172,9 @@
           "detail": "4 disponibles. Posición bien cubierta."
         },
         "marketOpportunity": {
-          "raw": 27.7,
+          "raw": 32.5,
           "weight": 0.1,
-          "efficiency": 11.1
+          "efficiency": 13
         },
         "rivalPressure": {
           "raw": 20,
@@ -1193,35 +1193,35 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+9.7 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (7.86 PPM > 2.04 PPM).",
-        "📊 ⭐ Titular Fijo (PPM: 7.86 | Fiabilidad: 95% minutos | Eficiencia: 11.1 pts/M€)",
-        "🔥 Dinámica de club: 🛡️ En Racha Positiva / Invictos (1.06x): 3V 2E 0D - Solidez defensiva y plantilla profunda",
-        "🎯 Balón parado: 🎯 2º Tirador Penaltis · 🚀 Faltas Directas (+0.35 PPM bonus).",
-        "⚔️ Competencia en club: Compite en [object Object] con Antoine Griezmann, Alexander Sorloth, Ángel Correa... (Nivel: BAJA, Confianza XI: 95%)",
-        "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 21.300.000 € (125.0% VM | Sobreprecio: +25%).",
-        "⛔ Fondos insuficientes: Requiere 22.300.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
+        "✅ Entra en el XI titular (+8.2 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (6.27 PPM > 2.04 PPM).",
+        "📊 ⭐ Titular Fijo (PPM: 6.27 | Fiabilidad: 95% minutos | Eficiencia: 13 pts/M€)",
+        "🔥 Dinámica de club: ⚖️ Competitivo / Desgaste Europa League (1.02x): 3V 1E 1D - Fuerte pero con calendario apretado en Europa",
+        "🎯 Balón parado: 🚩 Córners (+0.1 PPM bonus).",
+        "⚔️ Competencia en club: Compite en [object Object] con Iñaki Williams, Gorka Guruzeta, Álvaro Djaló... (Nivel: BAJA, Confianza XI: 95%)",
+        "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 14.255.700 € (123.0% VM | Sobreprecio: +23%).",
+        "⛔ Fondos insuficientes: Requiere 15.255.700 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "🚀 SALTO CUALITATIVO (+8 pts XI): Mejora real del XI: +10 pts (sustituye a Kike García). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 21.300.000 € (125.0% VM | Sobreprecio: +25%)."
+      "reason": "🚀 SALTO CUALITATIVO (+8 pts XI): Mejora real del XI: +8 pts (sustituye a Kike García). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 14.255.700 € (123.0% VM | Sobreprecio: +23%)."
     },
     {
-      "playerId": 3181,
-      "name": "Ilias Akhomach",
+      "playerId": 4062,
+      "name": "Bernardo Silva",
       "type": "midfielder",
-      "price": 1530000,
-      "bidAmount": 1652400,
-      "maxRationalBid": 1652400,
-      "marginPct": 8,
-      "band": "CLEAR_UPGRADE",
+      "price": 6800000,
+      "bidAmount": 7888000,
+      "maxRationalBid": 7888000,
+      "marginPct": 16,
+      "band": "ELITE_LEAGUE_WINNER",
       "expectedPoints": 4,
-      "ppm": 2.9,
-      "efficiency": 45.5,
-      "upgradePoints": 3.2,
-      "marginalValue": 3.2,
-      "vorp": 1,
-      "vorpPerMatchday": 0.03,
-      "cpmp": 478125,
-      "cpmpSeason": 14037,
+      "ppm": 3.5,
+      "efficiency": 12.3,
+      "upgradePoints": 5.2,
+      "marginalValue": 5.2,
+      "vorp": 51,
+      "vorpPerMatchday": 1.5,
+      "cpmp": 1307692,
+      "cpmpSeason": 38418,
       "replacedPlayer": {
         "playerId": 2202,
         "name": "Kike García",
@@ -1414,17 +1414,17 @@
       },
       "replacedPlayerName": "Kike García",
       "replacedPlayerExpectedPoints": 0.6,
-      "strategicScore": 61.9,
+      "strategicScore": 55.7,
       "strategicComponents": {
         "squadUpgrade": {
           "raw": 100,
           "weight": 0.4,
-          "marginalValue": 3.2
+          "marginalValue": 5.2
         },
         "absoluteQuality": {
-          "raw": 48.3,
+          "raw": 58.3,
           "weight": 0.2,
-          "ppm": 2.9
+          "ppm": 3.5
         },
         "positionNeed": {
           "raw": 5,
@@ -1432,16 +1432,16 @@
           "detail": "6 disponibles. Posición bien cubierta."
         },
         "marketOpportunity": {
-          "raw": 100,
+          "raw": 30.8,
           "weight": 0.1,
-          "efficiency": 45.5
+          "efficiency": 12.3
         },
         "rivalPressure": {
           "raw": 20,
           "weight": 0.1
         },
         "riskAdjustment": {
-          "raw": 10,
+          "raw": 35,
           "weight": -0.05
         }
       },
@@ -1453,34 +1453,34 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+3.2 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (2.9 PPM > 2.04 PPM).",
-        "📊 🔄 Rotación Habitual (PPM: 2.9 | Fiabilidad: 75% minutos | Eficiencia: 45.5 pts/M€)",
-        "🔥 Dinámica de club: ⚠️ Crisis Deportiva (0 Victorias) / Bloqueo Total (0.82x): 0V 2E 3D - 0 victorias en la temporada, depresión competitiva y bajas",
-        "⚔️ Competencia en club: Compite en [object Object] con Dani Parejo, Santi Comesaña, Pape Gueye... (Nivel: MEDIA, Confianza XI: 75%)",
-        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.652.400 € (108.0% VM | Sobreprecio: +8%).",
-        "⛔ Fondos insuficientes: Requiere 2.652.400 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
+        "✅ Entra en el XI titular (+5.2 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (3.5 PPM > 2.04 PPM).",
+        "📊 ⭐ Titular Fijo (PPM: 3.5 | Fiabilidad: 90% minutos | Eficiencia: 12.3 pts/M€)",
+        "🔥 Dinámica de club: ⚖️ Alto Nivel con Rotaciones Champions (0.95x): 3V 2E 0D - Exigencia máxima y rotaciones frecuentes por Champions League",
+        "⚔️ Competencia en club: Compite en [object Object] con Jude Bellingham, Federico Valverde, Eduardo Camavinga... (Nivel: ALTA, Confianza XI: 55%)",
+        "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 7.888.000 € (116.0% VM | Sobreprecio: +16%).",
+        "⛔ Fondos insuficientes: Requiere 8.888.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +3 pts (sustituye a Kike García). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.652.400 € (108.0% VM | Sobreprecio: +8%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +5 pts (sustituye a Kike García). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 7.888.000 € (116.0% VM | Sobreprecio: +16%)."
     },
     {
-      "playerId": 2326,
-      "name": "Yeray Álvarez",
-      "type": "defender",
-      "price": 1220000,
-      "bidAmount": 1256600,
-      "maxRationalBid": 1256600,
-      "marginPct": 3,
+      "playerId": 4130,
+      "name": "Hamza",
+      "type": "striker",
+      "price": 990000,
+      "bidAmount": 1009800,
+      "maxRationalBid": 1009800,
+      "marginPct": 2,
       "band": "DEPTH",
-      "expectedPoints": 3,
-      "ppm": 3.44,
-      "efficiency": 67.6,
-      "upgradePoints": 2.1,
-      "marginalValue": 2.1,
-      "vorp": 13,
-      "vorpPerMatchday": 0.38,
-      "cpmp": 580952,
-      "cpmpSeason": 17183,
+      "expectedPoints": 1,
+      "ppm": 2.4,
+      "efficiency": 58.1,
+      "upgradePoints": 1.3,
+      "marginalValue": 1.3,
+      "vorp": -15,
+      "vorpPerMatchday": -0.44,
+      "cpmp": 761538,
+      "cpmpSeason": 22500,
       "replacedPlayer": {
         "playerId": 2202,
         "name": "Kike García",
@@ -1673,34 +1673,34 @@
       },
       "replacedPlayerName": "Kike García",
       "replacedPlayerExpectedPoints": 0.6,
-      "strategicScore": 55.5,
+      "strategicScore": 36.3,
       "strategicComponents": {
         "squadUpgrade": {
-          "raw": 70,
+          "raw": 43.3,
           "weight": 0.4,
-          "marginalValue": 2.1
+          "marginalValue": 1.3
         },
         "absoluteQuality": {
-          "raw": 57.3,
+          "raw": 40,
           "weight": 0.2,
-          "ppm": 3.44
+          "ppm": 2.4
         },
         "positionNeed": {
-          "raw": 30,
+          "raw": 5,
           "weight": 0.15,
-          "detail": "5 disponibles. Fondo de armario ajustado."
+          "detail": "4 disponibles. Posición bien cubierta."
         },
         "marketOpportunity": {
           "raw": 100,
           "weight": 0.1,
-          "efficiency": 67.6
+          "efficiency": 58.1
         },
         "rivalPressure": {
           "raw": 20,
           "weight": 0.1
         },
         "riskAdjustment": {
-          "raw": 10,
+          "raw": 35,
           "weight": -0.05
         }
       },
@@ -1712,16 +1712,16 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+2.1 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (3.44 PPM > 2.04 PPM).",
-        "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
-        "📊 ⭐ Titular Fijo (PPM: 3.44 | Fiabilidad: 95% minutos | Eficiencia: 67.6 pts/M€)",
-        "🔥 Dinámica de club: ⚖️ Competitivo / Desgaste Europa League (1.02x): 3V 1E 1D - Fuerte pero con calendario apretado en Europa",
-        "⚔️ Competencia en club: Compite en [object Object] con Daniel Vivian, Aitor Paredes, Yuri Berchiche... (Nivel: BAJA, Confianza XI: 95%)",
-        "💰 [Banda: DEPTH] Puja recomendada: 1.256.600 € (103.0% VM | Sobreprecio: +3%).",
-        "⛔ Fondos insuficientes: Requiere 2.256.600 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
+        "✅ Entra en el XI titular (+1.3 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (2.4 PPM > 2.04 PPM).",
+        "📊 🔄 Rotación Habitual (PPM: 2.4 | Fiabilidad: 55% minutos | Eficiencia: 58.1 pts/M€)",
+        "🔥 Dinámica de club: 🔥 Euforia / Líder Arrollador (1.1x): 5V 0E 0D - Ataque demoledor y máxima confianza colectiva",
+        "⚔️ Competencia en club: Compite en [object Object] con Robert Lewandowski, Lamine Yamal, Raphinha... (Nivel: ALTA, Confianza XI: 55%)",
+        "⛔ Mejora insuficiente (1.3 < 3 pts) y posición cubierta.",
+        "💰 [Banda: DEPTH] Puja recomendada: 1.009.800 € (102.0% VM | Sobreprecio: +2%).",
+        "⛔ Fondos insuficientes: Requiere 2.009.800 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +2 pts (sustituye a Kike García). 💰 [Banda: DEPTH] Puja recomendada: 1.256.600 € (103.0% VM | Sobreprecio: +3%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +1 pts (sustituye a Kike García). 💰 [Banda: DEPTH] Puja recomendada: 1.009.800 € (102.0% VM | Sobreprecio: +2%)."
     }
   ],
   "liquiditySuggestions": [
@@ -1734,8 +1734,8 @@
     {
       "playerId": 3636,
       "name": "Christantus Uche",
-      "price": 180000,
-      "reason": "Parche secundario sin minutos. Vender libera 180.000 € para acometer fichajes titulares."
+      "price": 170000,
+      "reason": "Parche secundario sin minutos. Vender libera 170.000 € para acometer fichajes titulares."
     }
   ],
   "simulation": {
@@ -2098,5 +2098,5 @@
       }
     ]
   },
-  "priorityMovement": "Pujar 2.031.300 € por Pablo Ramón (defender) para sustituir a Kike García (Expected XI Delta: +4.1 pts, CPMP: Óptimo)."
+  "priorityMovement": "Pujar 4.152.800 € por Javi Rodríguez (defender) para sustituir a Kike García (Expected XI Delta: +5.5 pts, CPMP: Óptimo)."
 }
