@@ -1134,7 +1134,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:22.321Z"
+      "lastUpdated": "2026-11-30T22:51:24.717Z"
     },
     "speculation": {
       "score": 98,
@@ -5746,7 +5746,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:23.691Z"
+      "lastUpdated": "2026-11-30T22:51:26.082Z"
     },
     "speculation": {
       "score": 98,
@@ -7651,7 +7651,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:23.033Z"
+      "lastUpdated": "2026-11-30T22:51:25.424Z"
     },
     "speculation": {
       "score": 77,
@@ -8627,27 +8627,944 @@
     "isMe": false
   },
   {
-    "id": 21163606,
-    "teamName": "Suances nin",
-    "manager": "Carlos2",
-    "crest": "/media/crests/suances_nin.svg",
+    "id": 21163650,
+    "teamName": "Amigos de NIN",
+    "manager": "Shockerevo",
+    "crest": "/media/crests/amigos_de_nin.svg",
     "pos": 4,
-    "points": 592,
-    "squadValue": 70640000,
-    "playerCount": 16,
-    "financialHealth": "Apalancado / Saldo Negativo (-3.19M €)",
-    "debtAlert": "Saldo en descubierto (-3.19M €). Consume el 18.1% del límite de crédito permitido (17.66M €). Exige ventas antes de puntuar.",
-    "projectedScore": 56,
+    "points": 585,
+    "squadValue": 39220000,
+    "playerCount": 12,
+    "financialHealth": "Solvente Ajustado (+973k € en Caja)",
+    "debtAlert": "Saldo positivo (+973k €). Fondo de maniobra en caja ajustado; compras superiores a 1.5M € exigen ventas previas.",
+    "projectedScore": 54,
     "formation": "3-4-3",
-    "tacticDescription": "Estructura 3-4-3 orientada a maximizar 56 puntos según plantilla disponible.",
+    "tacticDescription": "Estructura 3-4-3 orientada a maximizar 54 puntos según plantilla disponible.",
     "strengths": [
-      "Patrimonio de plantilla consolidado en Primera (70.64M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
-      "Tensión de tesorería: Saldo negativo de -3.19M € que obliga a vender piezas."
+      "Plantilla corta (12 jugadores) con escaso fondo de armario ante rotaciones."
+    ],
+    "tacticalAlerts": [
+      {
+        "type": "success",
+        "badge": "✅ Once Saneado",
+        "player": "Alineación Óptima",
+        "title": "Sin Bajas ni Riesgos Críticos",
+        "description": "Todos los futbolistas del 11 titular están activos, disponibles y en plenitud para la jornada.",
+        "action": "Mantener la estructura táctica establecida."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Aitor Fernández",
+        "pos": "Portero",
+        "price": 460000,
+        "reason": "Alternativa para la portería (0.46M €) para asegurar titularidad y rotación fiable."
+      },
+      {
+        "name": "Víctor García",
+        "pos": "Centrocampista",
+        "price": 380000,
+        "reason": "Oportunidad de mercado (0.38M € · 31 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
+      },
+      {
+        "name": "Nico Williams",
+        "pos": "Delantero",
+        "price": 11590000,
+        "reason": "Pieza competitiva en el mercado (11.59M €) adaptable al esquema 3-4-3."
+      }
+    ],
+    "marketBalance": {
+      "clubName": "Amigos de NIN",
+      "realizedGainsEUR": 0,
+      "realizedLossesEUR": 7269905,
+      "netRealizedBalanceEUR": -7269905,
+      "profitableTradesCount": 0,
+      "totalClosedTradesCount": 6,
+      "historicalSuccessRatePct": 0,
+      "totalLatentGainsEUR": 1669999,
+      "totalLatentLossesEUR": 13588006,
+      "netLatentBalanceEUR": -11918007,
+      "healthLabel": "AJUSTES & DEUDA",
+      "healthBadgeColor": "amber",
+      "healthSummary": "Ha asumido minusvalías netas en el mercado (-7.269.905 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
+      "closedOperations": [
+        {
+          "playerName": "Pathé Ciss",
+          "buyPrice": 2954000,
+          "sellPrice": 2713600,
+          "diff": -240400,
+          "roiPct": -8.1,
+          "isProfit": false,
+          "sellDate": "2026-08-30T04:35:39+02:00"
+        },
+        {
+          "playerName": "Mario Martín",
+          "buyPrice": 699000,
+          "sellPrice": 458100,
+          "diff": -240900,
+          "roiPct": -34.5,
+          "isProfit": false,
+          "sellDate": "2026-10-24T04:29:03+02:00"
+        },
+        {
+          "playerName": "Oskarsson",
+          "buyPrice": 6000100,
+          "sellPrice": 5168100,
+          "diff": -832000,
+          "roiPct": -13.9,
+          "isProfit": false,
+          "sellDate": "2026-09-18T04:36:56+02:00"
+        },
+        {
+          "playerName": "Juan Carlos Arana",
+          "buyPrice": 1950000,
+          "sellPrice": 159000,
+          "diff": -1791000,
+          "roiPct": -91.8,
+          "isProfit": false,
+          "sellDate": "2026-10-26T04:29:14+01:00"
+        },
+        {
+          "playerName": "Álvaro García",
+          "buyPrice": 5750000,
+          "sellPrice": 3904600,
+          "diff": -1845400,
+          "roiPct": -32.1,
+          "isProfit": false,
+          "sellDate": "2026-11-11T04:30:59+01:00"
+        },
+        {
+          "playerName": "Hugo Duro",
+          "buyPrice": 3657305,
+          "sellPrice": 1337100,
+          "diff": -2320205,
+          "roiPct": -63.4,
+          "isProfit": false,
+          "sellDate": "2026-11-11T04:30:59+01:00"
+        }
+      ],
+      "latentTrades": [
+        {
+          "playerName": "Buchanan",
+          "position": "midfielder",
+          "buyPrice": 2875000,
+          "currentVM": 3720000,
+          "latentDiff": 845000,
+          "latentRoiPct": 29.4,
+          "isProfit": true
+        },
+        {
+          "playerName": "Unai López",
+          "position": "midfielder",
+          "buyPrice": 3805000,
+          "currentVM": 4460000,
+          "latentDiff": 655000,
+          "latentRoiPct": 17.2,
+          "isProfit": true
+        },
+        {
+          "playerName": "Roger Hinojo",
+          "position": "defender",
+          "buyPrice": 1450001,
+          "currentVM": 1620000,
+          "latentDiff": 169999,
+          "latentRoiPct": 11.7,
+          "isProfit": true
+        },
+        {
+          "playerName": "Ferran Jutglà",
+          "position": "striker",
+          "buyPrice": 3200001,
+          "currentVM": 2800000,
+          "latentDiff": -400001,
+          "latentRoiPct": -12.5,
+          "isProfit": false
+        },
+        {
+          "playerName": "Abel Bretones",
+          "position": "defender",
+          "buyPrice": 2205000,
+          "currentVM": 790000,
+          "latentDiff": -1415000,
+          "latentRoiPct": -64.2,
+          "isProfit": false
+        },
+        {
+          "playerName": "Unai Simón",
+          "position": "keeper",
+          "buyPrice": 5135005,
+          "currentVM": 3650000,
+          "latentDiff": -1485005,
+          "latentRoiPct": -28.9,
+          "isProfit": false
+        },
+        {
+          "playerName": "Borja Iglesias",
+          "position": "striker",
+          "buyPrice": 4128000,
+          "currentVM": 2420000,
+          "latentDiff": -1708000,
+          "latentRoiPct": -41.4,
+          "isProfit": false
+        },
+        {
+          "playerName": "Amatucci",
+          "position": "midfielder",
+          "buyPrice": 4125000,
+          "currentVM": 1830000,
+          "latentDiff": -2295000,
+          "latentRoiPct": -55.6,
+          "isProfit": false
+        },
+        {
+          "playerName": "Sergio Gómez",
+          "position": "defender",
+          "buyPrice": 4885000,
+          "currentVM": 2570000,
+          "latentDiff": -2315000,
+          "latentRoiPct": -47.4,
+          "isProfit": false
+        },
+        {
+          "playerName": "Marcos Llorente",
+          "position": "defender",
+          "buyPrice": 9860000,
+          "currentVM": 5890000,
+          "latentDiff": -3970000,
+          "latentRoiPct": -40.3,
+          "isProfit": false
+        }
+      ],
+      "lastUpdated": "2026-11-30T22:51:25.738Z"
+    },
+    "speculation": {
+      "score": 85,
+      "badge": "🦈 Tiburón / Hiper-Trader",
+      "badgeColor": "#ef4444",
+      "overbidRate": "+14.0%",
+      "riskLevel": "Alto Riesgo (Apalancado)",
+      "totalSpent": 62678412,
+      "totalReceived": 37801610,
+      "purchasesCount": 16,
+      "salesCount": 19,
+      "estimatedCash": 973198,
+      "prizesEarned": 5850000,
+      "maxCreditLimit": 9805000,
+      "netWealth": 40193198,
+      "analysis": "Operativa histórica de 16 compras (62.7M €) y 19 ventas (37.8M €). Dinero total rotado: 100.5M € con sobrepuja media de +14.0%."
+    },
+    "keyDeals": {
+      "smartBuy": {
+        "player": "Unai López",
+        "price": 3805000,
+        "points": 86,
+        "roi": 22.6,
+        "impact": "Pilar clave (Titular en el 11): Costó 3.81M € y suma 86 pts con el club (22.6 pts/M€ invertido).",
+        "tag": "🎯 22.6 pts/M€ (Titular ROI)"
+      },
+      "bestBuy": {
+        "player": "Buchanan",
+        "price": 2875000,
+        "impact": "Fichado por 2.88M €, hoy cotiza en 3.72M € (+845.000 € / +29.4% de plusvalía).",
+        "tag": "📈 +29.4% Plusvalía"
+      },
+      "worstMove": {
+        "player": "Marcos Llorente",
+        "price": 9860000,
+        "impact": "Sobrepuja de +2.140.000 € (+27.7%) por encima de su cotización oficial.",
+        "tag": "💥 Sobreprecio Registrado"
+      }
+    },
+    "transfersHistory": {
+      "purchases": [
+        {
+          "playerName": "Oskarsson",
+          "price": 6000100,
+          "marketValue": 6040000,
+          "diff": -39900,
+          "diffPct": -0.7,
+          "isOverbid": false,
+          "isDiscount": true,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-09-01T04:36:39+02:00"
+        },
+        {
+          "playerName": "Álvaro García",
+          "price": 5750000,
+          "marketValue": 5210000,
+          "diff": 540000,
+          "diffPct": 10.4,
+          "isOverbid": true,
+          "isDiscount": false,
+          "seller": "Melano Plabloroza",
+          "buyer": "Amigos de NIN",
+          "date": "2026-09-01T04:36:39+02:00"
+        },
+        {
+          "playerName": "Amatucci",
+          "price": 4125000,
+          "marketValue": 4730000,
+          "diff": -605000,
+          "diffPct": -12.8,
+          "isOverbid": false,
+          "isDiscount": true,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-08-29T04:33:56+02:00"
+        },
+        {
+          "playerName": "Unai López",
+          "price": 3805000,
+          "marketValue": 3560000,
+          "diff": 245000,
+          "diffPct": 6.9,
+          "isOverbid": true,
+          "isDiscount": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-08-29T04:33:56+02:00"
+        },
+        {
+          "playerName": "Pathé Ciss",
+          "price": 2954000,
+          "marketValue": 2954000,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-08-28T04:36:22+02:00"
+        },
+        {
+          "playerName": "Sergio Gómez",
+          "price": 4885000,
+          "marketValue": 3790000,
+          "diff": 1095000,
+          "diffPct": 28.9,
+          "isOverbid": true,
+          "isDiscount": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-08-26T04:35:32+02:00"
+        },
+        {
+          "playerName": "Marcos Llorente",
+          "price": 9860000,
+          "marketValue": 7720000,
+          "diff": 2140000,
+          "diffPct": 27.7,
+          "isOverbid": true,
+          "isDiscount": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-08-26T04:35:32+02:00"
+        },
+        {
+          "playerName": "Unai Simón",
+          "price": 5135005,
+          "marketValue": 4560000,
+          "diff": 575005,
+          "diffPct": 12.6,
+          "isOverbid": true,
+          "isDiscount": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-08-20T04:34:28+02:00"
+        },
+        {
+          "playerName": "Juan Carlos Arana",
+          "price": 1950000,
+          "marketValue": 460000,
+          "diff": 1490000,
+          "diffPct": 323.9,
+          "isOverbid": true,
+          "isDiscount": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-08-20T04:34:28+02:00"
+        },
+        {
+          "playerName": "Abel Bretones",
+          "price": 2205000,
+          "marketValue": 2250000,
+          "gain": 45000,
+          "gainPct": 2,
+          "diff": -45000,
+          "diffPct": -2,
+          "isOverbid": false,
+          "isGain": true,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-09-05T04:35:19+02:00"
+        },
+        {
+          "playerName": "Mario Martín",
+          "price": 699000,
+          "marketValue": 580000,
+          "gain": -119000,
+          "gainPct": -17,
+          "diff": 119000,
+          "diffPct": 20.5,
+          "isOverbid": true,
+          "isGain": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-09-17T04:34:52+02:00"
+        },
+        {
+          "playerName": "Borja Iglesias",
+          "price": 4128000,
+          "marketValue": 3130000,
+          "gain": -998000,
+          "gainPct": -24.2,
+          "diff": 998000,
+          "diffPct": 31.9,
+          "isOverbid": true,
+          "isGain": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-10-01T04:31:11+02:00"
+        },
+        {
+          "playerName": "Hugo Duro",
+          "price": 3657305,
+          "marketValue": 3440000,
+          "gain": -217305,
+          "gainPct": -5.9,
+          "diff": 217305,
+          "diffPct": 6.3,
+          "isOverbid": true,
+          "isGain": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-10-26T04:29:14+01:00"
+        },
+        {
+          "playerName": "Roger Hinojo",
+          "price": 1450001,
+          "marketValue": 1200000,
+          "gain": -250001,
+          "gainPct": -17.2,
+          "diff": 250001,
+          "diffPct": 20.8,
+          "isOverbid": true,
+          "isGain": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-11-13T04:29:21+01:00"
+        },
+        {
+          "playerName": "Ferran Jutglà",
+          "price": 3200001,
+          "marketValue": 3090000,
+          "gain": -110001,
+          "gainPct": -3.4,
+          "diff": 110001,
+          "diffPct": 3.6,
+          "isOverbid": true,
+          "isGain": false,
+          "seller": "Computer",
+          "buyer": "Amigos de NIN",
+          "date": "2026-11-12T04:29:33+01:00"
+        },
+        {
+          "playerName": "Buchanan",
+          "price": 2875000,
+          "marketValue": 2880000,
+          "gain": 5000,
+          "gainPct": 0.2,
+          "diff": -5000,
+          "diffPct": -0.2,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Amigos de NIN",
+          "date": "2026-11-11T04:30:59+01:00"
+        }
+      ],
+      "sales": [
+        {
+          "playerName": "Swedberg",
+          "price": 2815600,
+          "marketValue": 2815600,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-09-02T04:35:27+02:00"
+        },
+        {
+          "playerName": "Pathé Ciss",
+          "price": 2713600,
+          "marketValue": 2713600,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-30T04:35:39+02:00"
+        },
+        {
+          "playerName": "Óscar Valentín",
+          "price": 1796000,
+          "marketValue": 1796000,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-29T04:33:56+02:00"
+        },
+        {
+          "playerName": "Carlos Espí",
+          "price": 7437600,
+          "marketValue": 7437600,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-29T04:33:56+02:00"
+        },
+        {
+          "playerName": "Gijselhart",
+          "price": 697700,
+          "marketValue": 697700,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-28T04:36:22+02:00"
+        },
+        {
+          "playerName": "Angeliño",
+          "price": 2998000,
+          "marketValue": 2998000,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-28T04:36:22+02:00"
+        },
+        {
+          "playerName": "Boselli",
+          "price": 620400,
+          "marketValue": 620400,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-27T04:34:09+02:00"
+        },
+        {
+          "playerName": "Dani Requena",
+          "price": 338100,
+          "marketValue": 338100,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-26T04:35:32+02:00"
+        },
+        {
+          "playerName": "Sivera",
+          "price": 3450010,
+          "marketValue": 2720000,
+          "diff": 730010,
+          "diffPct": 26.8,
+          "isOverbid": true,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Fermín Gadura F.C.",
+          "date": "2026-08-22T04:34:29+02:00"
+        },
+        {
+          "playerName": "Lunin",
+          "price": 807400,
+          "marketValue": 807400,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-20T04:34:28+02:00"
+        },
+        {
+          "playerName": "El-Abdellaoui",
+          "price": 289500,
+          "marketValue": 289500,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-20T04:34:28+02:00"
+        },
+        {
+          "playerName": "Dani Díaz",
+          "price": 430500,
+          "marketValue": 430500,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isDiscount": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-08-20T04:34:28+02:00"
+        },
+        {
+          "playerName": "Jesús Vázquez",
+          "price": 1302800,
+          "marketValue": 1302800,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-09-05T04:35:19+02:00"
+        },
+        {
+          "playerName": "Oskarsson",
+          "price": 5168100,
+          "marketValue": 5168100,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-09-18T04:36:56+02:00"
+        },
+        {
+          "playerName": "Mario Martín",
+          "price": 458100,
+          "marketValue": 458100,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-10-24T04:29:03+02:00"
+        },
+        {
+          "playerName": "Juan Carlos Arana",
+          "price": 159000,
+          "marketValue": 159000,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-10-26T04:29:14+01:00"
+        },
+        {
+          "playerName": "Álvaro García",
+          "price": 3904600,
+          "marketValue": 3904600,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-11-11T04:30:59+01:00"
+        },
+        {
+          "playerName": "Hugo Duro",
+          "price": 1337100,
+          "marketValue": 1337100,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-11-11T04:30:59+01:00"
+        },
+        {
+          "playerName": "Djené",
+          "price": 1077500,
+          "marketValue": 1077500,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-11-13T04:29:21+01:00"
+        }
+      ]
+    },
+    "starters": [
+      {
+        "id": 2669,
+        "name": "Unai Simón",
+        "position": "keeper",
+        "price": 3650000,
+        "points": 81,
+        "expectedPoints": 5.2,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/2669.png"
+      },
+      {
+        "id": 2158,
+        "name": "Marcos Llorente",
+        "position": "defender",
+        "price": 5890000,
+        "points": 77,
+        "expectedPoints": 6.4,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/2158.png"
+      },
+      {
+        "id": 2990,
+        "name": "Sergio Gómez",
+        "position": "defender",
+        "price": 2570000,
+        "points": 56,
+        "expectedPoints": 4.1,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/2990.png"
+      },
+      {
+        "id": 3807,
+        "name": "Roger Hinojo",
+        "position": "defender",
+        "price": 1620000,
+        "points": 43,
+        "expectedPoints": 4.1,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3807.png"
+      },
+      {
+        "id": 1969,
+        "name": "Unai López",
+        "position": "midfielder",
+        "price": 4460000,
+        "points": 86,
+        "expectedPoints": 6.4,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/1969.png"
+      },
+      {
+        "id": 3387,
+        "name": "Pape Gueye",
+        "position": "midfielder",
+        "price": 6530000,
+        "points": 79,
+        "expectedPoints": 6.4,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3387.png"
+      },
+      {
+        "id": 3783,
+        "name": "Buchanan",
+        "position": "midfielder",
+        "price": 3720000,
+        "points": 56,
+        "expectedPoints": 5.2,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3783.png"
+      },
+      {
+        "id": 4092,
+        "name": "Amatucci",
+        "position": "midfielder",
+        "price": 1830000,
+        "points": 53,
+        "expectedPoints": 4.1,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/4092.png"
+      },
+      {
+        "id": 2009,
+        "name": "Borja Iglesias",
+        "position": "striker",
+        "price": 2420000,
+        "points": 8,
+        "expectedPoints": 4.1,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/2009.png"
+      },
+      {
+        "id": 3184,
+        "name": "Ferran Jutglà",
+        "position": "striker",
+        "price": 2800000,
+        "points": 46,
+        "expectedPoints": 4.1,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3184.png"
+      },
+      {
+        "id": 3563,
+        "name": "Isaac Romero",
+        "position": "striker",
+        "price": 2940000,
+        "points": 55,
+        "expectedPoints": 4.1,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3563.png"
+      }
+    ],
+    "bench": [
+      {
+        "id": 3651,
+        "name": "Abel Bretones",
+        "position": "defender",
+        "price": 790000,
+        "points": 39,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3651.png"
+      }
+    ],
+    "isMe": false
+  },
+  {
+    "id": 21163606,
+    "teamName": "Suances nin",
+    "manager": "Carlos2",
+    "crest": "/media/crests/suances_nin.svg",
+    "pos": 5,
+    "points": 592,
+    "squadValue": 66280000,
+    "playerCount": 15,
+    "financialHealth": "Saneado / Alta Liquidez (+1.11M € en Caja)",
+    "debtAlert": "Excelente remanente de liquidez (+1.11M €) y solvencia plena para acudir a subastas sin deuda.",
+    "projectedScore": 53,
+    "formation": "3-4-3",
+    "tacticDescription": "Estructura 3-4-3 orientada a maximizar 53 puntos según plantilla disponible.",
+    "strengths": [
+      "Patrimonio de plantilla consolidado en Primera (66.28M €).",
+      "Seguridad contrastada bajo palos en portería.",
+      "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
+      "Poderío goleador diferencial en ataque."
+    ],
+    "weaknesses": [
+      "Línea defensiva con bajo valor de mercado o margen de mejora en solidez."
     ],
     "tacticalAlerts": [
       {
@@ -8671,6 +9588,12 @@
     ],
     "recommendations": [
       {
+        "name": "Pedro Felipe",
+        "pos": "Defensa",
+        "price": 1600000,
+        "reason": "Zaguero de jerarquía (1.60M €) para blindar la línea defensiva y evitar bajas puntuaciones atrás."
+      },
+      {
         "name": "Víctor García",
         "pos": "Centrocampista",
         "price": 380000,
@@ -8680,29 +9603,23 @@
         "name": "Aitor Fernández",
         "pos": "Portero",
         "price": 460000,
-        "reason": "Alternativa para la portería (0.46M €) para asegurar titularidad y rotación fiable."
-      },
-      {
-        "name": "Pedro Felipe",
-        "pos": "Defensa",
-        "price": 1600000,
-        "reason": "Oportunidad de mercado (1.60M € · 23 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
+        "reason": "Oportunidad de mercado (0.46M € · 28 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
       }
     ],
     "marketBalance": {
       "clubName": "Suances nin",
-      "realizedGainsEUR": 9160881,
+      "realizedGainsEUR": 12164182,
       "realizedLossesEUR": 588455,
-      "netRealizedBalanceEUR": 8572426,
-      "profitableTradesCount": 12,
-      "totalClosedTradesCount": 14,
-      "historicalSuccessRatePct": 86,
-      "totalLatentGainsEUR": 7639324,
+      "netRealizedBalanceEUR": 11575727,
+      "profitableTradesCount": 13,
+      "totalClosedTradesCount": 15,
+      "historicalSuccessRatePct": 87,
+      "totalLatentGainsEUR": 4579323,
       "totalLatentLossesEUR": 12811110,
-      "netLatentBalanceEUR": -5171786,
+      "netLatentBalanceEUR": -8231787,
       "healthLabel": "SUPERÁVIT DE TRADING",
       "healthBadgeColor": "emerald",
-      "healthSummary": "Genera un superávit neto de +8.572.426 € en operaciones de mercado con una efectividad del 86%.",
+      "healthSummary": "Genera un superávit neto de +11.575.727 € en operaciones de mercado con una efectividad del 87%.",
       "closedOperations": [
         {
           "playerName": "Umar Sadiq",
@@ -8721,6 +9638,15 @@
           "roiPct": 316.5,
           "isProfit": true,
           "sellDate": "2026-11-29T04:33:09+01:00"
+        },
+        {
+          "playerName": "Alex Freeman",
+          "buyPrice": 1299999,
+          "sellPrice": 4303300,
+          "diff": 3003301,
+          "roiPct": 231,
+          "isProfit": true,
+          "sellDate": "2026-11-30T04:31:55+01:00"
         },
         {
           "playerName": "Víctor García",
@@ -8832,15 +9758,6 @@
         }
       ],
       "latentTrades": [
-        {
-          "playerName": "Alex Freeman",
-          "position": "defender",
-          "buyPrice": 1299999,
-          "currentVM": 4360000,
-          "latentDiff": 3060001,
-          "latentRoiPct": 235.4,
-          "isProfit": true
-        },
         {
           "playerName": "Roy Revivo",
           "position": "defender",
@@ -8959,38 +9876,38 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:24.723Z"
+      "lastUpdated": "2026-11-30T22:51:27.103Z"
     },
     "speculation": {
-      "score": 98,
-      "badge": "🦈 Tiburón Kamikaze / Deuda",
+      "score": 95,
+      "badge": "🦈 Tiburón / Hiper-Trader",
       "badgeColor": "#ef4444",
       "overbidRate": "+9.7%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 98297782,
-      "totalReceived": 69183800,
+      "totalReceived": 73487100,
       "purchasesCount": 30,
-      "salesCount": 32,
-      "estimatedCash": -3193982,
+      "salesCount": 33,
+      "estimatedCash": 1109318,
       "prizesEarned": 5920000,
-      "maxCreditLimit": 17660000,
-      "netWealth": 67446018,
-      "analysis": "Operativa histórica de 30 compras (98.3M €) y 32 ventas (69.2M €). Dinero total rotado: 167.5M € con sobrepuja media de +9.7%."
+      "maxCreditLimit": 16570000,
+      "netWealth": 67389318,
+      "analysis": "Operativa histórica de 30 compras (98.3M €) y 33 ventas (73.5M €). Dinero total rotado: 171.8M € con sobrepuja media de +9.7%."
     },
     "keyDeals": {
       "smartBuy": {
-        "player": "Alex Freeman",
-        "price": 1299999,
-        "points": 68,
-        "roi": 52.31,
-        "impact": "Pilar clave (Titular en el 11): Costó 1.30M € y suma 68 pts con el club (52.31 pts/M€ invertido).",
-        "tag": "🎯 52.31 pts/M€ (Titular ROI)"
+        "player": "Mbappé",
+        "price": 34756000,
+        "points": 149,
+        "roi": 4.29,
+        "impact": "Pilar clave (Titular en el 11): Costó 34.76M € y suma 149 pts con el club (4.29 pts/M€ invertido).",
+        "tag": "🎯 4.29 pts/M€ (Titular ROI)"
       },
       "bestBuy": {
-        "player": "Alex Freeman",
-        "price": 1299999,
-        "impact": "Fichado por 1.30M €, hoy cotiza en 4.36M € (+3.060.001 € / +235.4% de plusvalía).",
-        "tag": "📈 +235.4% Plusvalía"
+        "player": "Roy Revivo",
+        "price": 499000,
+        "impact": "Fichado por 0.50M €, hoy cotiza en 3.09M € (+2.591.000 € / +519.2% de plusvalía).",
+        "tag": "📈 +519.2% Plusvalía"
       },
       "worstMove": {
         "player": "Mbappé",
@@ -9836,6 +10753,20 @@
           "seller": "Suances nin",
           "buyer": "Computer",
           "date": "2026-11-29T04:33:09+01:00"
+        },
+        {
+          "playerName": "Alex Freeman",
+          "price": 4303300,
+          "marketValue": 4303300,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Suances nin",
+          "buyer": "Computer",
+          "date": "2026-11-30T04:31:55+01:00"
         }
       ]
     },
@@ -9856,23 +10787,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3899.png"
-      },
-      {
-        "id": 3980,
-        "name": "Alex Freeman",
-        "position": "defender",
-        "price": 4360000,
-        "points": 68,
-        "expectedPoints": 6.4,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3980.png"
       },
       {
         "id": 4158,
@@ -9907,6 +10821,23 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3762.png"
+      },
+      {
+        "id": 3017,
+        "name": "Juan Foyth",
+        "position": "defender",
+        "price": 1420000,
+        "points": 36,
+        "expectedPoints": 2.6,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3017.png"
       },
       {
         "id": 2953,
@@ -10030,22 +10961,6 @@
     ],
     "bench": [
       {
-        "id": 3017,
-        "name": "Juan Foyth",
-        "position": "defender",
-        "price": 1420000,
-        "points": 36,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3017.png"
-      },
-      {
         "id": 3843,
         "name": "Álvaro Núñez",
         "position": "defender",
@@ -10108,923 +11023,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3574.png"
-      }
-    ],
-    "isMe": false
-  },
-  {
-    "id": 21163650,
-    "teamName": "Amigos de NIN",
-    "manager": "Shockerevo",
-    "crest": "/media/crests/amigos_de_nin.svg",
-    "pos": 5,
-    "points": 585,
-    "squadValue": 39220000,
-    "playerCount": 12,
-    "financialHealth": "Solvente Ajustado (+973k € en Caja)",
-    "debtAlert": "Saldo positivo (+973k €). Fondo de maniobra en caja ajustado; compras superiores a 1.5M € exigen ventas previas.",
-    "projectedScore": 54,
-    "formation": "3-4-3",
-    "tacticDescription": "Estructura 3-4-3 orientada a maximizar 54 puntos según plantilla disponible.",
-    "strengths": [
-      "Seguridad contrastada bajo palos en portería.",
-      "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
-      "Poderío goleador diferencial en ataque."
-    ],
-    "weaknesses": [
-      "Plantilla corta (12 jugadores) con escaso fondo de armario ante rotaciones."
-    ],
-    "tacticalAlerts": [
-      {
-        "type": "success",
-        "badge": "✅ Once Saneado",
-        "player": "Alineación Óptima",
-        "title": "Sin Bajas ni Riesgos Críticos",
-        "description": "Todos los futbolistas del 11 titular están activos, disponibles y en plenitud para la jornada.",
-        "action": "Mantener la estructura táctica establecida."
-      }
-    ],
-    "recommendations": [
-      {
-        "name": "Aitor Fernández",
-        "pos": "Portero",
-        "price": 460000,
-        "reason": "Alternativa para la portería (0.46M €) para asegurar titularidad y rotación fiable."
-      },
-      {
-        "name": "Víctor García",
-        "pos": "Centrocampista",
-        "price": 380000,
-        "reason": "Oportunidad de mercado (0.38M € · 31 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
-      },
-      {
-        "name": "Nico Williams",
-        "pos": "Delantero",
-        "price": 11590000,
-        "reason": "Pieza competitiva en el mercado (11.59M €) adaptable al esquema 3-4-3."
-      }
-    ],
-    "marketBalance": {
-      "clubName": "Amigos de NIN",
-      "realizedGainsEUR": 0,
-      "realizedLossesEUR": 7269905,
-      "netRealizedBalanceEUR": -7269905,
-      "profitableTradesCount": 0,
-      "totalClosedTradesCount": 6,
-      "historicalSuccessRatePct": 0,
-      "totalLatentGainsEUR": 1669999,
-      "totalLatentLossesEUR": 13588006,
-      "netLatentBalanceEUR": -11918007,
-      "healthLabel": "AJUSTES & DEUDA",
-      "healthBadgeColor": "amber",
-      "healthSummary": "Ha asumido minusvalías netas en el mercado (-7.269.905 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
-      "closedOperations": [
-        {
-          "playerName": "Pathé Ciss",
-          "buyPrice": 2954000,
-          "sellPrice": 2713600,
-          "diff": -240400,
-          "roiPct": -8.1,
-          "isProfit": false,
-          "sellDate": "2026-08-30T04:35:39+02:00"
-        },
-        {
-          "playerName": "Mario Martín",
-          "buyPrice": 699000,
-          "sellPrice": 458100,
-          "diff": -240900,
-          "roiPct": -34.5,
-          "isProfit": false,
-          "sellDate": "2026-10-24T04:29:03+02:00"
-        },
-        {
-          "playerName": "Oskarsson",
-          "buyPrice": 6000100,
-          "sellPrice": 5168100,
-          "diff": -832000,
-          "roiPct": -13.9,
-          "isProfit": false,
-          "sellDate": "2026-09-18T04:36:56+02:00"
-        },
-        {
-          "playerName": "Juan Carlos Arana",
-          "buyPrice": 1950000,
-          "sellPrice": 159000,
-          "diff": -1791000,
-          "roiPct": -91.8,
-          "isProfit": false,
-          "sellDate": "2026-10-26T04:29:14+01:00"
-        },
-        {
-          "playerName": "Álvaro García",
-          "buyPrice": 5750000,
-          "sellPrice": 3904600,
-          "diff": -1845400,
-          "roiPct": -32.1,
-          "isProfit": false,
-          "sellDate": "2026-11-11T04:30:59+01:00"
-        },
-        {
-          "playerName": "Hugo Duro",
-          "buyPrice": 3657305,
-          "sellPrice": 1337100,
-          "diff": -2320205,
-          "roiPct": -63.4,
-          "isProfit": false,
-          "sellDate": "2026-11-11T04:30:59+01:00"
-        }
-      ],
-      "latentTrades": [
-        {
-          "playerName": "Buchanan",
-          "position": "midfielder",
-          "buyPrice": 2875000,
-          "currentVM": 3720000,
-          "latentDiff": 845000,
-          "latentRoiPct": 29.4,
-          "isProfit": true
-        },
-        {
-          "playerName": "Unai López",
-          "position": "midfielder",
-          "buyPrice": 3805000,
-          "currentVM": 4460000,
-          "latentDiff": 655000,
-          "latentRoiPct": 17.2,
-          "isProfit": true
-        },
-        {
-          "playerName": "Roger Hinojo",
-          "position": "defender",
-          "buyPrice": 1450001,
-          "currentVM": 1620000,
-          "latentDiff": 169999,
-          "latentRoiPct": 11.7,
-          "isProfit": true
-        },
-        {
-          "playerName": "Ferran Jutglà",
-          "position": "striker",
-          "buyPrice": 3200001,
-          "currentVM": 2800000,
-          "latentDiff": -400001,
-          "latentRoiPct": -12.5,
-          "isProfit": false
-        },
-        {
-          "playerName": "Abel Bretones",
-          "position": "defender",
-          "buyPrice": 2205000,
-          "currentVM": 790000,
-          "latentDiff": -1415000,
-          "latentRoiPct": -64.2,
-          "isProfit": false
-        },
-        {
-          "playerName": "Unai Simón",
-          "position": "keeper",
-          "buyPrice": 5135005,
-          "currentVM": 3650000,
-          "latentDiff": -1485005,
-          "latentRoiPct": -28.9,
-          "isProfit": false
-        },
-        {
-          "playerName": "Borja Iglesias",
-          "position": "striker",
-          "buyPrice": 4128000,
-          "currentVM": 2420000,
-          "latentDiff": -1708000,
-          "latentRoiPct": -41.4,
-          "isProfit": false
-        },
-        {
-          "playerName": "Amatucci",
-          "position": "midfielder",
-          "buyPrice": 4125000,
-          "currentVM": 1830000,
-          "latentDiff": -2295000,
-          "latentRoiPct": -55.6,
-          "isProfit": false
-        },
-        {
-          "playerName": "Sergio Gómez",
-          "position": "defender",
-          "buyPrice": 4885000,
-          "currentVM": 2570000,
-          "latentDiff": -2315000,
-          "latentRoiPct": -47.4,
-          "isProfit": false
-        },
-        {
-          "playerName": "Marcos Llorente",
-          "position": "defender",
-          "buyPrice": 9860000,
-          "currentVM": 5890000,
-          "latentDiff": -3970000,
-          "latentRoiPct": -40.3,
-          "isProfit": false
-        }
-      ],
-      "lastUpdated": "2026-11-30T17:01:23.362Z"
-    },
-    "speculation": {
-      "score": 85,
-      "badge": "🦈 Tiburón / Hiper-Trader",
-      "badgeColor": "#ef4444",
-      "overbidRate": "+14.0%",
-      "riskLevel": "Alto Riesgo (Apalancado)",
-      "totalSpent": 62678412,
-      "totalReceived": 37801610,
-      "purchasesCount": 16,
-      "salesCount": 19,
-      "estimatedCash": 973198,
-      "prizesEarned": 5850000,
-      "maxCreditLimit": 9805000,
-      "netWealth": 40193198,
-      "analysis": "Operativa histórica de 16 compras (62.7M €) y 19 ventas (37.8M €). Dinero total rotado: 100.5M € con sobrepuja media de +14.0%."
-    },
-    "keyDeals": {
-      "smartBuy": {
-        "player": "Unai López",
-        "price": 3805000,
-        "points": 86,
-        "roi": 22.6,
-        "impact": "Pilar clave (Titular en el 11): Costó 3.81M € y suma 86 pts con el club (22.6 pts/M€ invertido).",
-        "tag": "🎯 22.6 pts/M€ (Titular ROI)"
-      },
-      "bestBuy": {
-        "player": "Buchanan",
-        "price": 2875000,
-        "impact": "Fichado por 2.88M €, hoy cotiza en 3.72M € (+845.000 € / +29.4% de plusvalía).",
-        "tag": "📈 +29.4% Plusvalía"
-      },
-      "worstMove": {
-        "player": "Marcos Llorente",
-        "price": 9860000,
-        "impact": "Sobrepuja de +2.140.000 € (+27.7%) por encima de su cotización oficial.",
-        "tag": "💥 Sobreprecio Registrado"
-      }
-    },
-    "transfersHistory": {
-      "purchases": [
-        {
-          "playerName": "Oskarsson",
-          "price": 6000100,
-          "marketValue": 6040000,
-          "diff": -39900,
-          "diffPct": -0.7,
-          "isOverbid": false,
-          "isDiscount": true,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-09-01T04:36:39+02:00"
-        },
-        {
-          "playerName": "Álvaro García",
-          "price": 5750000,
-          "marketValue": 5210000,
-          "diff": 540000,
-          "diffPct": 10.4,
-          "isOverbid": true,
-          "isDiscount": false,
-          "seller": "Melano Plabloroza",
-          "buyer": "Amigos de NIN",
-          "date": "2026-09-01T04:36:39+02:00"
-        },
-        {
-          "playerName": "Amatucci",
-          "price": 4125000,
-          "marketValue": 4730000,
-          "diff": -605000,
-          "diffPct": -12.8,
-          "isOverbid": false,
-          "isDiscount": true,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-08-29T04:33:56+02:00"
-        },
-        {
-          "playerName": "Unai López",
-          "price": 3805000,
-          "marketValue": 3560000,
-          "diff": 245000,
-          "diffPct": 6.9,
-          "isOverbid": true,
-          "isDiscount": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-08-29T04:33:56+02:00"
-        },
-        {
-          "playerName": "Pathé Ciss",
-          "price": 2954000,
-          "marketValue": 2954000,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-08-28T04:36:22+02:00"
-        },
-        {
-          "playerName": "Sergio Gómez",
-          "price": 4885000,
-          "marketValue": 3790000,
-          "diff": 1095000,
-          "diffPct": 28.9,
-          "isOverbid": true,
-          "isDiscount": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-08-26T04:35:32+02:00"
-        },
-        {
-          "playerName": "Marcos Llorente",
-          "price": 9860000,
-          "marketValue": 7720000,
-          "diff": 2140000,
-          "diffPct": 27.7,
-          "isOverbid": true,
-          "isDiscount": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-08-26T04:35:32+02:00"
-        },
-        {
-          "playerName": "Unai Simón",
-          "price": 5135005,
-          "marketValue": 4560000,
-          "diff": 575005,
-          "diffPct": 12.6,
-          "isOverbid": true,
-          "isDiscount": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-08-20T04:34:28+02:00"
-        },
-        {
-          "playerName": "Juan Carlos Arana",
-          "price": 1950000,
-          "marketValue": 460000,
-          "diff": 1490000,
-          "diffPct": 323.9,
-          "isOverbid": true,
-          "isDiscount": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-08-20T04:34:28+02:00"
-        },
-        {
-          "playerName": "Abel Bretones",
-          "price": 2205000,
-          "marketValue": 2250000,
-          "gain": 45000,
-          "gainPct": 2,
-          "diff": -45000,
-          "diffPct": -2,
-          "isOverbid": false,
-          "isGain": true,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-09-05T04:35:19+02:00"
-        },
-        {
-          "playerName": "Mario Martín",
-          "price": 699000,
-          "marketValue": 580000,
-          "gain": -119000,
-          "gainPct": -17,
-          "diff": 119000,
-          "diffPct": 20.5,
-          "isOverbid": true,
-          "isGain": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-09-17T04:34:52+02:00"
-        },
-        {
-          "playerName": "Borja Iglesias",
-          "price": 4128000,
-          "marketValue": 3130000,
-          "gain": -998000,
-          "gainPct": -24.2,
-          "diff": 998000,
-          "diffPct": 31.9,
-          "isOverbid": true,
-          "isGain": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-10-01T04:31:11+02:00"
-        },
-        {
-          "playerName": "Hugo Duro",
-          "price": 3657305,
-          "marketValue": 3440000,
-          "gain": -217305,
-          "gainPct": -5.9,
-          "diff": 217305,
-          "diffPct": 6.3,
-          "isOverbid": true,
-          "isGain": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-10-26T04:29:14+01:00"
-        },
-        {
-          "playerName": "Roger Hinojo",
-          "price": 1450001,
-          "marketValue": 1200000,
-          "gain": -250001,
-          "gainPct": -17.2,
-          "diff": 250001,
-          "diffPct": 20.8,
-          "isOverbid": true,
-          "isGain": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-11-13T04:29:21+01:00"
-        },
-        {
-          "playerName": "Ferran Jutglà",
-          "price": 3200001,
-          "marketValue": 3090000,
-          "gain": -110001,
-          "gainPct": -3.4,
-          "diff": 110001,
-          "diffPct": 3.6,
-          "isOverbid": true,
-          "isGain": false,
-          "seller": "Computer",
-          "buyer": "Amigos de NIN",
-          "date": "2026-11-12T04:29:33+01:00"
-        },
-        {
-          "playerName": "Buchanan",
-          "price": 2875000,
-          "marketValue": 2880000,
-          "gain": 5000,
-          "gainPct": 0.2,
-          "diff": -5000,
-          "diffPct": -0.2,
-          "isOverbid": false,
-          "isGain": false,
-          "seller": "Puente Avios FC",
-          "buyer": "Amigos de NIN",
-          "date": "2026-11-11T04:30:59+01:00"
-        }
-      ],
-      "sales": [
-        {
-          "playerName": "Swedberg",
-          "price": 2815600,
-          "marketValue": 2815600,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-09-02T04:35:27+02:00"
-        },
-        {
-          "playerName": "Pathé Ciss",
-          "price": 2713600,
-          "marketValue": 2713600,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-30T04:35:39+02:00"
-        },
-        {
-          "playerName": "Óscar Valentín",
-          "price": 1796000,
-          "marketValue": 1796000,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-29T04:33:56+02:00"
-        },
-        {
-          "playerName": "Carlos Espí",
-          "price": 7437600,
-          "marketValue": 7437600,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-29T04:33:56+02:00"
-        },
-        {
-          "playerName": "Gijselhart",
-          "price": 697700,
-          "marketValue": 697700,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-28T04:36:22+02:00"
-        },
-        {
-          "playerName": "Angeliño",
-          "price": 2998000,
-          "marketValue": 2998000,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-28T04:36:22+02:00"
-        },
-        {
-          "playerName": "Boselli",
-          "price": 620400,
-          "marketValue": 620400,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-27T04:34:09+02:00"
-        },
-        {
-          "playerName": "Dani Requena",
-          "price": 338100,
-          "marketValue": 338100,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-26T04:35:32+02:00"
-        },
-        {
-          "playerName": "Sivera",
-          "price": 3450010,
-          "marketValue": 2720000,
-          "diff": 730010,
-          "diffPct": 26.8,
-          "isOverbid": true,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Fermín Gadura F.C.",
-          "date": "2026-08-22T04:34:29+02:00"
-        },
-        {
-          "playerName": "Lunin",
-          "price": 807400,
-          "marketValue": 807400,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-20T04:34:28+02:00"
-        },
-        {
-          "playerName": "El-Abdellaoui",
-          "price": 289500,
-          "marketValue": 289500,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-20T04:34:28+02:00"
-        },
-        {
-          "playerName": "Dani Díaz",
-          "price": 430500,
-          "marketValue": 430500,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isDiscount": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-08-20T04:34:28+02:00"
-        },
-        {
-          "playerName": "Jesús Vázquez",
-          "price": 1302800,
-          "marketValue": 1302800,
-          "gain": 0,
-          "gainPct": 0,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isGain": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-09-05T04:35:19+02:00"
-        },
-        {
-          "playerName": "Oskarsson",
-          "price": 5168100,
-          "marketValue": 5168100,
-          "gain": 0,
-          "gainPct": 0,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isGain": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-09-18T04:36:56+02:00"
-        },
-        {
-          "playerName": "Mario Martín",
-          "price": 458100,
-          "marketValue": 458100,
-          "gain": 0,
-          "gainPct": 0,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isGain": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-10-24T04:29:03+02:00"
-        },
-        {
-          "playerName": "Juan Carlos Arana",
-          "price": 159000,
-          "marketValue": 159000,
-          "gain": 0,
-          "gainPct": 0,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isGain": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-10-26T04:29:14+01:00"
-        },
-        {
-          "playerName": "Álvaro García",
-          "price": 3904600,
-          "marketValue": 3904600,
-          "gain": 0,
-          "gainPct": 0,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isGain": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-11-11T04:30:59+01:00"
-        },
-        {
-          "playerName": "Hugo Duro",
-          "price": 1337100,
-          "marketValue": 1337100,
-          "gain": 0,
-          "gainPct": 0,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isGain": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-11-11T04:30:59+01:00"
-        },
-        {
-          "playerName": "Djené",
-          "price": 1077500,
-          "marketValue": 1077500,
-          "gain": 0,
-          "gainPct": 0,
-          "diff": 0,
-          "diffPct": 0,
-          "isOverbid": false,
-          "isGain": false,
-          "seller": "Amigos de NIN",
-          "buyer": "Computer",
-          "date": "2026-11-13T04:29:21+01:00"
-        }
-      ]
-    },
-    "starters": [
-      {
-        "id": 2669,
-        "name": "Unai Simón",
-        "position": "keeper",
-        "price": 3650000,
-        "points": 81,
-        "expectedPoints": 5.2,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/2669.png"
-      },
-      {
-        "id": 2158,
-        "name": "Marcos Llorente",
-        "position": "defender",
-        "price": 5890000,
-        "points": 77,
-        "expectedPoints": 6.4,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/2158.png"
-      },
-      {
-        "id": 2990,
-        "name": "Sergio Gómez",
-        "position": "defender",
-        "price": 2570000,
-        "points": 56,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/2990.png"
-      },
-      {
-        "id": 3807,
-        "name": "Roger Hinojo",
-        "position": "defender",
-        "price": 1620000,
-        "points": 43,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3807.png"
-      },
-      {
-        "id": 1969,
-        "name": "Unai López",
-        "position": "midfielder",
-        "price": 4460000,
-        "points": 86,
-        "expectedPoints": 6.4,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/1969.png"
-      },
-      {
-        "id": 3387,
-        "name": "Pape Gueye",
-        "position": "midfielder",
-        "price": 6530000,
-        "points": 79,
-        "expectedPoints": 6.4,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3387.png"
-      },
-      {
-        "id": 3783,
-        "name": "Buchanan",
-        "position": "midfielder",
-        "price": 3720000,
-        "points": 56,
-        "expectedPoints": 5.2,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3783.png"
-      },
-      {
-        "id": 4092,
-        "name": "Amatucci",
-        "position": "midfielder",
-        "price": 1830000,
-        "points": 53,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/4092.png"
-      },
-      {
-        "id": 2009,
-        "name": "Borja Iglesias",
-        "position": "striker",
-        "price": 2420000,
-        "points": 8,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/2009.png"
-      },
-      {
-        "id": 3184,
-        "name": "Ferran Jutglà",
-        "position": "striker",
-        "price": 2800000,
-        "points": 46,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3184.png"
-      },
-      {
-        "id": 3563,
-        "name": "Isaac Romero",
-        "position": "striker",
-        "price": 2940000,
-        "points": 55,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3563.png"
-      }
-    ],
-    "bench": [
-      {
-        "id": 3651,
-        "name": "Abel Bretones",
-        "position": "defender",
-        "price": 790000,
-        "points": 39,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3651.png"
       }
     ],
     "isMe": false
@@ -11351,7 +11349,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:22.704Z"
+      "lastUpdated": "2026-11-30T22:51:25.053Z"
     },
     "speculation": {
       "score": 98,
@@ -12943,7 +12941,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:24.044Z"
+      "lastUpdated": "2026-11-30T22:51:26.424Z"
     },
     "speculation": {
       "score": 98,
@@ -14846,7 +14844,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:24.361Z"
+      "lastUpdated": "2026-11-30T22:51:26.754Z"
     },
     "speculation": {
       "score": 67,
@@ -16059,7 +16057,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:25.040Z"
+      "lastUpdated": "2026-11-30T22:51:27.435Z"
     },
     "speculation": {
       "score": 98,
@@ -18071,7 +18069,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-11-30T17:01:25.416Z"
+      "lastUpdated": "2026-11-30T22:51:27.750Z"
     },
     "speculation": {
       "score": 71,

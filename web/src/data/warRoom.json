@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T17:01:27.870Z",
+  "timestamp": "2026-11-30T22:51:30.358Z",
   "currentMatchday": 14,
   "confidenceLevel": "HIGH",
   "standings": {
@@ -16,8 +16,8 @@
     "totalPatrimony": 39585988
   },
   "lineup": {
-    "formation": "3-4-3",
-    "expectedPoints": 46,
+    "formation": "3-5-2",
+    "expectedPoints": 46.1,
     "starterCount": 11,
     "starterRisks": [
       {
@@ -186,181 +186,130 @@
         "points": 0
       },
       {
-        "playerId": 2202,
-        "name": "Kike García",
-        "price": 380000,
-        "totalPoints": 0,
+        "playerId": 4161,
+        "name": "Cajuste",
+        "price": 540000,
+        "totalPoints": 9,
         "status": null,
         "statusInfo": null,
-        "type": "striker",
+        "type": "midfielder",
         "historical": {
-          "points": [
-            {
-              "season": "16/17",
-              "points": "105",
-              "eventId": 788917
-            },
-            {
-              "season": "17/18",
-              "points": "116",
-              "eventId": 869072
-            },
-            {
-              "season": "18/19",
-              "points": "119",
-              "eventId": 899953
-            },
-            {
-              "season": "19/20",
-              "points": "118",
-              "eventId": 923561
-            },
-            {
-              "season": "20/21",
-              "points": "237",
-              "eventId": 939519
-            },
-            {
-              "season": "21/22",
-              "points": "127",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "113",
-              "eventId": 961836
-            },
-            {
-              "season": "23/24",
-              "points": "128",
-              "eventId": 975270
-            },
-            {
-              "season": "24/25",
-              "points": "225",
-              "eventId": 988474
-            },
-            {
-              "season": "25/26",
-              "points": "161",
-              "eventId": 998265
-            }
-          ]
+          "points": []
         },
         "average": {
-          "grade": "0",
-          "points": "0",
+          "grade": "6,8",
+          "points": "5,25",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "",
-            "points": ""
+            "grade": "2,6",
+            "points": "1"
           }
         },
         "club": {
-          "id": 7,
-          "name": "Espanyol",
+          "id": 65,
+          "name": "Málaga",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/7"
+              "href": "https://api.comunio.es/clubs/65"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/7/logo"
+              "href": "https://api.comunio.es/clubs/65/logo"
             }
           }
         },
         "nextMatches": [
           {
-            "matchdayNr": 14,
-            "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/7"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 8,
-              "name": "Getafe",
-              "abbreviation": "get",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/8"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/8/logo"
-                }
-              }
-            },
-            "kickoff": "2026-11-30T21:00:00+01:00",
-            "odds": null
-          },
-          {
             "matchdayNr": 15,
             "homeClub": {
-              "id": 89,
-              "name": "Alavés",
-              "abbreviation": "ala",
+              "id": 17,
+              "name": "Sevilla",
+              "abbreviation": "sev",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/89"
+                  "href": "https://api.comunio.es/clubs/17"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/89/logo"
+                  "href": "https://api.comunio.es/clubs/17/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
-            "kickoff": "2026-12-04T21:00:00+01:00",
+            "kickoff": "2026-12-07T21:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 16,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 5,
-              "name": "Celta",
-              "abbreviation": "cel",
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/5"
+                  "href": "https://api.comunio.es/clubs/3"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/5/logo"
+                  "href": "https://api.comunio.es/clubs/3/logo"
                 }
               }
             },
-            "kickoff": "2026-12-14T21:00:00+01:00",
+            "kickoff": "2026-12-12T18:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 17,
+            "homeClub": {
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/70"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/70/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-20T01:00:00+01:00",
             "odds": null
           }
         ],
@@ -371,24 +320,24 @@
         },
         "available": true,
         "expectedPoints": 0.6,
-        "id": 2202,
-        "position": "striker",
+        "id": 4161,
+        "position": "midfielder",
         "points": 0
       }
     ]
   },
   "weaknesses": [
     {
-      "playerId": 2202,
-      "name": "Kike García",
-      "position": "striker",
-      "price": 380000,
+      "playerId": 4161,
+      "name": "Cajuste",
+      "position": "midfielder",
+      "price": 540000,
       "expectedPoints": 0.6,
-      "vorp": 0,
-      "vorpPerMatchday": 0,
-      "replacementPpm": 2.5,
+      "vorp": -24,
+      "vorpPerMatchday": -0.71,
+      "replacementPpm": 2.75,
       "upgradeGap": 4.9,
-      "urgencyScore": 18.4
+      "urgencyScore": 25.6
     },
     {
       "playerId": 3160,
@@ -443,181 +392,130 @@
       "cpmp": 650909,
       "cpmpSeason": 19144,
       "replacedPlayer": {
-        "playerId": 2202,
-        "name": "Kike García",
-        "price": 380000,
-        "totalPoints": 0,
+        "playerId": 4161,
+        "name": "Cajuste",
+        "price": 540000,
+        "totalPoints": 9,
         "status": null,
         "statusInfo": null,
-        "type": "striker",
+        "type": "midfielder",
         "historical": {
-          "points": [
-            {
-              "season": "16/17",
-              "points": "105",
-              "eventId": 788917
-            },
-            {
-              "season": "17/18",
-              "points": "116",
-              "eventId": 869072
-            },
-            {
-              "season": "18/19",
-              "points": "119",
-              "eventId": 899953
-            },
-            {
-              "season": "19/20",
-              "points": "118",
-              "eventId": 923561
-            },
-            {
-              "season": "20/21",
-              "points": "237",
-              "eventId": 939519
-            },
-            {
-              "season": "21/22",
-              "points": "127",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "113",
-              "eventId": 961836
-            },
-            {
-              "season": "23/24",
-              "points": "128",
-              "eventId": 975270
-            },
-            {
-              "season": "24/25",
-              "points": "225",
-              "eventId": 988474
-            },
-            {
-              "season": "25/26",
-              "points": "161",
-              "eventId": 998265
-            }
-          ]
+          "points": []
         },
         "average": {
-          "grade": "0",
-          "points": "0",
+          "grade": "6,8",
+          "points": "5,25",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "",
-            "points": ""
+            "grade": "2,6",
+            "points": "1"
           }
         },
         "club": {
-          "id": 7,
-          "name": "Espanyol",
+          "id": 65,
+          "name": "Málaga",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/7"
+              "href": "https://api.comunio.es/clubs/65"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/7/logo"
+              "href": "https://api.comunio.es/clubs/65/logo"
             }
           }
         },
         "nextMatches": [
           {
-            "matchdayNr": 14,
-            "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/7"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 8,
-              "name": "Getafe",
-              "abbreviation": "get",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/8"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/8/logo"
-                }
-              }
-            },
-            "kickoff": "2026-11-30T21:00:00+01:00",
-            "odds": null
-          },
-          {
             "matchdayNr": 15,
             "homeClub": {
-              "id": 89,
-              "name": "Alavés",
-              "abbreviation": "ala",
+              "id": 17,
+              "name": "Sevilla",
+              "abbreviation": "sev",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/89"
+                  "href": "https://api.comunio.es/clubs/17"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/89/logo"
+                  "href": "https://api.comunio.es/clubs/17/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
-            "kickoff": "2026-12-04T21:00:00+01:00",
+            "kickoff": "2026-12-07T21:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 16,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 5,
-              "name": "Celta",
-              "abbreviation": "cel",
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/5"
+                  "href": "https://api.comunio.es/clubs/3"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/5/logo"
+                  "href": "https://api.comunio.es/clubs/3/logo"
                 }
               }
             },
-            "kickoff": "2026-12-14T21:00:00+01:00",
+            "kickoff": "2026-12-12T18:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 17,
+            "homeClub": {
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/70"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/70/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-20T01:00:00+01:00",
             "odds": null
           }
         ],
@@ -628,11 +526,11 @@
         },
         "available": true,
         "expectedPoints": 0.6,
-        "id": 2202,
-        "position": "striker",
+        "id": 4161,
+        "position": "midfielder",
         "points": 0
       },
-      "replacedPlayerName": "Kike García",
+      "replacedPlayerName": "Cajuste",
       "replacedPlayerExpectedPoints": 0.6,
       "strategicScore": 71.5,
       "strategicComponents": {
@@ -673,8 +571,8 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+5.5 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (5.09 PPM > 2.04 PPM).",
+        "✅ Entra en el XI titular (+5.5 pts al Once Ideal sustituyendo a Cajuste (3.27 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (5.09 PPM > 3.27 PPM).",
         "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
         "📊 ⭐ Titular Fijo (PPM: 5.09 | Fiabilidad: 95% minutos | Eficiencia: 34.1 pts/M€)",
         "🔥 Dinámica de club: ⚽ Alta Producción Ofensiva (1.05x): 3V 0E 2D - Fútbol vistoso con gran generación de ocasiones",
@@ -682,7 +580,7 @@
         "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 4.152.800 € (116.0% VM | Sobreprecio: +16%).",
         "⛔ Fondos insuficientes: Requiere 5.152.800 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +6 pts (sustituye a Kike García). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 4.152.800 € (116.0% VM | Sobreprecio: +16%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +6 pts (sustituye a Cajuste). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 4.152.800 € (116.0% VM | Sobreprecio: +16%)."
     },
     {
       "playerId": 4101,
@@ -703,181 +601,130 @@
       "cpmp": 444444,
       "cpmpSeason": 13115,
       "replacedPlayer": {
-        "playerId": 2202,
-        "name": "Kike García",
-        "price": 380000,
-        "totalPoints": 0,
+        "playerId": 4161,
+        "name": "Cajuste",
+        "price": 540000,
+        "totalPoints": 9,
         "status": null,
         "statusInfo": null,
-        "type": "striker",
+        "type": "midfielder",
         "historical": {
-          "points": [
-            {
-              "season": "16/17",
-              "points": "105",
-              "eventId": 788917
-            },
-            {
-              "season": "17/18",
-              "points": "116",
-              "eventId": 869072
-            },
-            {
-              "season": "18/19",
-              "points": "119",
-              "eventId": 899953
-            },
-            {
-              "season": "19/20",
-              "points": "118",
-              "eventId": 923561
-            },
-            {
-              "season": "20/21",
-              "points": "237",
-              "eventId": 939519
-            },
-            {
-              "season": "21/22",
-              "points": "127",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "113",
-              "eventId": 961836
-            },
-            {
-              "season": "23/24",
-              "points": "128",
-              "eventId": 975270
-            },
-            {
-              "season": "24/25",
-              "points": "225",
-              "eventId": 988474
-            },
-            {
-              "season": "25/26",
-              "points": "161",
-              "eventId": 998265
-            }
-          ]
+          "points": []
         },
         "average": {
-          "grade": "0",
-          "points": "0",
+          "grade": "6,8",
+          "points": "5,25",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "",
-            "points": ""
+            "grade": "2,6",
+            "points": "1"
           }
         },
         "club": {
-          "id": 7,
-          "name": "Espanyol",
+          "id": 65,
+          "name": "Málaga",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/7"
+              "href": "https://api.comunio.es/clubs/65"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/7/logo"
+              "href": "https://api.comunio.es/clubs/65/logo"
             }
           }
         },
         "nextMatches": [
           {
-            "matchdayNr": 14,
-            "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/7"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 8,
-              "name": "Getafe",
-              "abbreviation": "get",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/8"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/8/logo"
-                }
-              }
-            },
-            "kickoff": "2026-11-30T21:00:00+01:00",
-            "odds": null
-          },
-          {
             "matchdayNr": 15,
             "homeClub": {
-              "id": 89,
-              "name": "Alavés",
-              "abbreviation": "ala",
+              "id": 17,
+              "name": "Sevilla",
+              "abbreviation": "sev",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/89"
+                  "href": "https://api.comunio.es/clubs/17"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/89/logo"
+                  "href": "https://api.comunio.es/clubs/17/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
-            "kickoff": "2026-12-04T21:00:00+01:00",
+            "kickoff": "2026-12-07T21:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 16,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 5,
-              "name": "Celta",
-              "abbreviation": "cel",
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/5"
+                  "href": "https://api.comunio.es/clubs/3"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/5/logo"
+                  "href": "https://api.comunio.es/clubs/3/logo"
                 }
               }
             },
-            "kickoff": "2026-12-14T21:00:00+01:00",
+            "kickoff": "2026-12-12T18:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 17,
+            "homeClub": {
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/70"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/70/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-20T01:00:00+01:00",
             "odds": null
           }
         ],
@@ -888,11 +735,11 @@
         },
         "available": true,
         "expectedPoints": 0.6,
-        "id": 2202,
-        "position": "striker",
+        "id": 4161,
+        "position": "midfielder",
         "points": 0
       },
-      "replacedPlayerName": "Kike García",
+      "replacedPlayerName": "Cajuste",
       "replacedPlayerExpectedPoints": 0.6,
       "strategicScore": 65.9,
       "strategicComponents": {
@@ -933,8 +780,8 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+3.6 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (3.34 PPM > 2.04 PPM).",
+        "✅ Entra en el XI titular (+3.6 pts al Once Ideal sustituyendo a Cajuste (3.27 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (3.34 PPM > 3.27 PPM).",
         "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
         "📊 🔄 Rotación Habitual (PPM: 3.34 | Fiabilidad: 90% minutos | Eficiencia: 50.1 pts/M€)",
         "🔥 Dinámica de club: Rendimiento estándar sin impacto anímico extremo (1.00x).",
@@ -942,7 +789,7 @@
         "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.744.000 € (109.0% VM | Sobreprecio: +9%).",
         "⛔ Fondos insuficientes: Requiere 2.744.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +4 pts (sustituye a Kike García). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.744.000 € (109.0% VM | Sobreprecio: +9%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +4 pts (sustituye a Cajuste). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.744.000 € (109.0% VM | Sobreprecio: +9%)."
     },
     {
       "playerId": 3084,
@@ -963,181 +810,130 @@
       "cpmp": 1413415,
       "cpmpSeason": 41541,
       "replacedPlayer": {
-        "playerId": 2202,
-        "name": "Kike García",
-        "price": 380000,
-        "totalPoints": 0,
+        "playerId": 4161,
+        "name": "Cajuste",
+        "price": 540000,
+        "totalPoints": 9,
         "status": null,
         "statusInfo": null,
-        "type": "striker",
+        "type": "midfielder",
         "historical": {
-          "points": [
-            {
-              "season": "16/17",
-              "points": "105",
-              "eventId": 788917
-            },
-            {
-              "season": "17/18",
-              "points": "116",
-              "eventId": 869072
-            },
-            {
-              "season": "18/19",
-              "points": "119",
-              "eventId": 899953
-            },
-            {
-              "season": "19/20",
-              "points": "118",
-              "eventId": 923561
-            },
-            {
-              "season": "20/21",
-              "points": "237",
-              "eventId": 939519
-            },
-            {
-              "season": "21/22",
-              "points": "127",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "113",
-              "eventId": 961836
-            },
-            {
-              "season": "23/24",
-              "points": "128",
-              "eventId": 975270
-            },
-            {
-              "season": "24/25",
-              "points": "225",
-              "eventId": 988474
-            },
-            {
-              "season": "25/26",
-              "points": "161",
-              "eventId": 998265
-            }
-          ]
+          "points": []
         },
         "average": {
-          "grade": "0",
-          "points": "0",
+          "grade": "6,8",
+          "points": "5,25",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "",
-            "points": ""
+            "grade": "2,6",
+            "points": "1"
           }
         },
         "club": {
-          "id": 7,
-          "name": "Espanyol",
+          "id": 65,
+          "name": "Málaga",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/7"
+              "href": "https://api.comunio.es/clubs/65"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/7/logo"
+              "href": "https://api.comunio.es/clubs/65/logo"
             }
           }
         },
         "nextMatches": [
           {
-            "matchdayNr": 14,
-            "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/7"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 8,
-              "name": "Getafe",
-              "abbreviation": "get",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/8"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/8/logo"
-                }
-              }
-            },
-            "kickoff": "2026-11-30T21:00:00+01:00",
-            "odds": null
-          },
-          {
             "matchdayNr": 15,
             "homeClub": {
-              "id": 89,
-              "name": "Alavés",
-              "abbreviation": "ala",
+              "id": 17,
+              "name": "Sevilla",
+              "abbreviation": "sev",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/89"
+                  "href": "https://api.comunio.es/clubs/17"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/89/logo"
+                  "href": "https://api.comunio.es/clubs/17/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
-            "kickoff": "2026-12-04T21:00:00+01:00",
+            "kickoff": "2026-12-07T21:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 16,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 5,
-              "name": "Celta",
-              "abbreviation": "cel",
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/5"
+                  "href": "https://api.comunio.es/clubs/3"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/5/logo"
+                  "href": "https://api.comunio.es/clubs/3/logo"
                 }
               }
             },
-            "kickoff": "2026-12-14T21:00:00+01:00",
+            "kickoff": "2026-12-12T18:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 17,
+            "homeClub": {
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/70"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/70/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-20T01:00:00+01:00",
             "odds": null
           }
         ],
@@ -1148,11 +944,11 @@
         },
         "available": true,
         "expectedPoints": 0.6,
-        "id": 2202,
-        "position": "striker",
+        "id": 4161,
+        "position": "midfielder",
         "points": 0
       },
-      "replacedPlayerName": "Kike García",
+      "replacedPlayerName": "Cajuste",
       "replacedPlayerExpectedPoints": 0.6,
       "strategicScore": 65.5,
       "strategicComponents": {
@@ -1193,8 +989,8 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+8.2 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (6.27 PPM > 2.04 PPM).",
+        "✅ Entra en el XI titular (+8.2 pts al Once Ideal sustituyendo a Cajuste (3.27 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (6.27 PPM > 3.27 PPM).",
         "📊 ⭐ Titular Fijo (PPM: 6.27 | Fiabilidad: 95% minutos | Eficiencia: 13 pts/M€)",
         "🔥 Dinámica de club: ⚖️ Competitivo / Desgaste Europa League (1.02x): 3V 1E 1D - Fuerte pero con calendario apretado en Europa",
         "🎯 Balón parado: 🚩 Córners (+0.1 PPM bonus).",
@@ -1202,7 +998,7 @@
         "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 14.255.700 € (123.0% VM | Sobreprecio: +23%).",
         "⛔ Fondos insuficientes: Requiere 15.255.700 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "🚀 SALTO CUALITATIVO (+8 pts XI): Mejora real del XI: +8 pts (sustituye a Kike García). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 14.255.700 € (123.0% VM | Sobreprecio: +23%)."
+      "reason": "🚀 SALTO CUALITATIVO (+8 pts XI): Mejora real del XI: +8 pts (sustituye a Cajuste). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 14.255.700 € (123.0% VM | Sobreprecio: +23%)."
     },
     {
       "playerId": 4062,
@@ -1223,181 +1019,130 @@
       "cpmp": 1307692,
       "cpmpSeason": 38418,
       "replacedPlayer": {
-        "playerId": 2202,
-        "name": "Kike García",
-        "price": 380000,
-        "totalPoints": 0,
+        "playerId": 4161,
+        "name": "Cajuste",
+        "price": 540000,
+        "totalPoints": 9,
         "status": null,
         "statusInfo": null,
-        "type": "striker",
+        "type": "midfielder",
         "historical": {
-          "points": [
-            {
-              "season": "16/17",
-              "points": "105",
-              "eventId": 788917
-            },
-            {
-              "season": "17/18",
-              "points": "116",
-              "eventId": 869072
-            },
-            {
-              "season": "18/19",
-              "points": "119",
-              "eventId": 899953
-            },
-            {
-              "season": "19/20",
-              "points": "118",
-              "eventId": 923561
-            },
-            {
-              "season": "20/21",
-              "points": "237",
-              "eventId": 939519
-            },
-            {
-              "season": "21/22",
-              "points": "127",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "113",
-              "eventId": 961836
-            },
-            {
-              "season": "23/24",
-              "points": "128",
-              "eventId": 975270
-            },
-            {
-              "season": "24/25",
-              "points": "225",
-              "eventId": 988474
-            },
-            {
-              "season": "25/26",
-              "points": "161",
-              "eventId": 998265
-            }
-          ]
+          "points": []
         },
         "average": {
-          "grade": "0",
-          "points": "0",
+          "grade": "6,8",
+          "points": "5,25",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "",
-            "points": ""
+            "grade": "2,6",
+            "points": "1"
           }
         },
         "club": {
-          "id": 7,
-          "name": "Espanyol",
+          "id": 65,
+          "name": "Málaga",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/7"
+              "href": "https://api.comunio.es/clubs/65"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/7/logo"
+              "href": "https://api.comunio.es/clubs/65/logo"
             }
           }
         },
         "nextMatches": [
           {
-            "matchdayNr": 14,
-            "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/7"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 8,
-              "name": "Getafe",
-              "abbreviation": "get",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/8"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/8/logo"
-                }
-              }
-            },
-            "kickoff": "2026-11-30T21:00:00+01:00",
-            "odds": null
-          },
-          {
             "matchdayNr": 15,
             "homeClub": {
-              "id": 89,
-              "name": "Alavés",
-              "abbreviation": "ala",
+              "id": 17,
+              "name": "Sevilla",
+              "abbreviation": "sev",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/89"
+                  "href": "https://api.comunio.es/clubs/17"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/89/logo"
+                  "href": "https://api.comunio.es/clubs/17/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
-            "kickoff": "2026-12-04T21:00:00+01:00",
+            "kickoff": "2026-12-07T21:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 16,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 5,
-              "name": "Celta",
-              "abbreviation": "cel",
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/5"
+                  "href": "https://api.comunio.es/clubs/3"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/5/logo"
+                  "href": "https://api.comunio.es/clubs/3/logo"
                 }
               }
             },
-            "kickoff": "2026-12-14T21:00:00+01:00",
+            "kickoff": "2026-12-12T18:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 17,
+            "homeClub": {
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/70"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/70/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-20T01:00:00+01:00",
             "odds": null
           }
         ],
@@ -1408,11 +1153,11 @@
         },
         "available": true,
         "expectedPoints": 0.6,
-        "id": 2202,
-        "position": "striker",
+        "id": 4161,
+        "position": "midfielder",
         "points": 0
       },
-      "replacedPlayerName": "Kike García",
+      "replacedPlayerName": "Cajuste",
       "replacedPlayerExpectedPoints": 0.6,
       "strategicScore": 55.7,
       "strategicComponents": {
@@ -1453,15 +1198,15 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+5.2 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (3.5 PPM > 2.04 PPM).",
+        "✅ Entra en el XI titular (+5.2 pts al Once Ideal sustituyendo a Cajuste (3.27 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (3.5 PPM > 3.27 PPM).",
         "📊 ⭐ Titular Fijo (PPM: 3.5 | Fiabilidad: 90% minutos | Eficiencia: 12.3 pts/M€)",
         "🔥 Dinámica de club: ⚖️ Alto Nivel con Rotaciones Champions (0.95x): 3V 2E 0D - Exigencia máxima y rotaciones frecuentes por Champions League",
         "⚔️ Competencia en club: Compite en [object Object] con Jude Bellingham, Federico Valverde, Eduardo Camavinga... (Nivel: ALTA, Confianza XI: 55%)",
         "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 7.888.000 € (116.0% VM | Sobreprecio: +16%).",
         "⛔ Fondos insuficientes: Requiere 8.888.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +5 pts (sustituye a Kike García). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 7.888.000 € (116.0% VM | Sobreprecio: +16%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +5 pts (sustituye a Cajuste). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 7.888.000 € (116.0% VM | Sobreprecio: +16%)."
     },
     {
       "playerId": 4130,
@@ -1482,181 +1227,130 @@
       "cpmp": 761538,
       "cpmpSeason": 22500,
       "replacedPlayer": {
-        "playerId": 2202,
-        "name": "Kike García",
-        "price": 380000,
-        "totalPoints": 0,
+        "playerId": 4161,
+        "name": "Cajuste",
+        "price": 540000,
+        "totalPoints": 9,
         "status": null,
         "statusInfo": null,
-        "type": "striker",
+        "type": "midfielder",
         "historical": {
-          "points": [
-            {
-              "season": "16/17",
-              "points": "105",
-              "eventId": 788917
-            },
-            {
-              "season": "17/18",
-              "points": "116",
-              "eventId": 869072
-            },
-            {
-              "season": "18/19",
-              "points": "119",
-              "eventId": 899953
-            },
-            {
-              "season": "19/20",
-              "points": "118",
-              "eventId": 923561
-            },
-            {
-              "season": "20/21",
-              "points": "237",
-              "eventId": 939519
-            },
-            {
-              "season": "21/22",
-              "points": "127",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "113",
-              "eventId": 961836
-            },
-            {
-              "season": "23/24",
-              "points": "128",
-              "eventId": 975270
-            },
-            {
-              "season": "24/25",
-              "points": "225",
-              "eventId": 988474
-            },
-            {
-              "season": "25/26",
-              "points": "161",
-              "eventId": 998265
-            }
-          ]
+          "points": []
         },
         "average": {
-          "grade": "0",
-          "points": "0",
+          "grade": "6,8",
+          "points": "5,25",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "",
-            "points": ""
+            "grade": "2,6",
+            "points": "1"
           }
         },
         "club": {
-          "id": 7,
-          "name": "Espanyol",
+          "id": 65,
+          "name": "Málaga",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/7"
+              "href": "https://api.comunio.es/clubs/65"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/7/logo"
+              "href": "https://api.comunio.es/clubs/65/logo"
             }
           }
         },
         "nextMatches": [
           {
-            "matchdayNr": 14,
-            "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/7"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 8,
-              "name": "Getafe",
-              "abbreviation": "get",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/8"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/8/logo"
-                }
-              }
-            },
-            "kickoff": "2026-11-30T21:00:00+01:00",
-            "odds": null
-          },
-          {
             "matchdayNr": 15,
             "homeClub": {
-              "id": 89,
-              "name": "Alavés",
-              "abbreviation": "ala",
+              "id": 17,
+              "name": "Sevilla",
+              "abbreviation": "sev",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/89"
+                  "href": "https://api.comunio.es/clubs/17"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/89/logo"
+                  "href": "https://api.comunio.es/clubs/17/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
-            "kickoff": "2026-12-04T21:00:00+01:00",
+            "kickoff": "2026-12-07T21:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 16,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/65"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/65/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 5,
-              "name": "Celta",
-              "abbreviation": "cel",
+              "id": 3,
+              "name": "Barcelona",
+              "abbreviation": "bar",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/5"
+                  "href": "https://api.comunio.es/clubs/3"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/5/logo"
+                  "href": "https://api.comunio.es/clubs/3/logo"
                 }
               }
             },
-            "kickoff": "2026-12-14T21:00:00+01:00",
+            "kickoff": "2026-12-12T18:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 17,
+            "homeClub": {
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/70"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/70/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-20T01:00:00+01:00",
             "odds": null
           }
         ],
@@ -1667,11 +1361,11 @@
         },
         "available": true,
         "expectedPoints": 0.6,
-        "id": 2202,
-        "position": "striker",
+        "id": 4161,
+        "position": "midfielder",
         "points": 0
       },
-      "replacedPlayerName": "Kike García",
+      "replacedPlayerName": "Cajuste",
       "replacedPlayerExpectedPoints": 0.6,
       "strategicScore": 36.3,
       "strategicComponents": {
@@ -1712,8 +1406,8 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+1.3 pts al Once Ideal sustituyendo a Kike García (2.04 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (2.4 PPM > 2.04 PPM).",
+        "✅ Entra en el XI titular (+1.3 pts al Once Ideal sustituyendo a Cajuste (3.27 PPM)).",
+        "⚠️ Alerta: El promedio con momentum (2.4 PPM) no supera holgadamente a Cajuste (3.27 PPM).",
         "📊 🔄 Rotación Habitual (PPM: 2.4 | Fiabilidad: 55% minutos | Eficiencia: 58.1 pts/M€)",
         "🔥 Dinámica de club: 🔥 Euforia / Líder Arrollador (1.1x): 5V 0E 0D - Ataque demoledor y máxima confianza colectiva",
         "⚔️ Competencia en club: Compite en [object Object] con Robert Lewandowski, Lamine Yamal, Raphinha... (Nivel: ALTA, Confianza XI: 55%)",
@@ -1721,7 +1415,7 @@
         "💰 [Banda: DEPTH] Puja recomendada: 1.009.800 € (102.0% VM | Sobreprecio: +2%).",
         "⛔ Fondos insuficientes: Requiere 2.009.800 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 1.465.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +1 pts (sustituye a Kike García). 💰 [Banda: DEPTH] Puja recomendada: 1.009.800 € (102.0% VM | Sobreprecio: +2%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +1 pts (sustituye a Cajuste). 💰 [Banda: DEPTH] Puja recomendada: 1.009.800 € (102.0% VM | Sobreprecio: +2%)."
     }
   ],
   "liquiditySuggestions": [
@@ -1750,7 +1444,7 @@
     "remainingMatchdays": 24,
     "seed": 42,
     "racing": {
-      "currentXiExpectedPoints": 46,
+      "currentXiExpectedPoints": 46.1,
       "restOfSeasonAggregateExpectedPpm": 31.6,
       "pWin": 0,
       "pTop2": 0,
@@ -1816,7 +1510,7 @@
         "range": "1699 - 1802 pts",
         "probChampion": 0,
         "probTop2": 1.1,
-        "probTop3": 99.1,
+        "probTop3": 98.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1829,10 +1523,10 @@
         "meanPpm": 42.3,
         "stdDev": 8,
         "expectedFinalPoints": 1607,
-        "range": "1555 - 1658 pts",
+        "range": "1556 - 1657 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.8,
+        "probTop3": 0.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1845,10 +1539,10 @@
         "meanPpm": 41.8,
         "stdDev": 8,
         "expectedFinalPoints": 1588,
-        "range": "1536 - 1638 pts",
+        "range": "1536 - 1639 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.1,
+        "probTop3": 0.2,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1978,7 +1672,7 @@
         "range": "1699 - 1802 pts",
         "probChampion": 0,
         "probTop2": 1.1,
-        "probTop3": 99.1,
+        "probTop3": 98.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1991,10 +1685,10 @@
         "meanPpm": 42.3,
         "stdDev": 8,
         "expectedFinalPoints": 1607,
-        "range": "1555 - 1658 pts",
+        "range": "1556 - 1657 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.8,
+        "probTop3": 0.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -2007,10 +1701,10 @@
         "meanPpm": 41.8,
         "stdDev": 8,
         "expectedFinalPoints": 1588,
-        "range": "1536 - 1638 pts",
+        "range": "1536 - 1639 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.1,
+        "probTop3": 0.2,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -2098,5 +1792,5 @@
       }
     ]
   },
-  "priorityMovement": "Pujar 4.152.800 € por Javi Rodríguez (defender) para sustituir a Kike García (Expected XI Delta: +5.5 pts, CPMP: Óptimo)."
+  "priorityMovement": "Pujar 4.152.800 € por Javi Rodríguez (defender) para sustituir a Cajuste (Expected XI Delta: +5.5 pts, CPMP: Óptimo)."
 }
