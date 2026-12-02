@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T17:00:50.132Z",
+  "timestamp": "2026-12-02T22:50:50.377Z",
   "currentMatchday": 14,
   "confidenceLevel": "HIGH",
   "standings": {
@@ -17,174 +17,9 @@
   },
   "lineup": {
     "formation": "3-5-2",
-    "expectedPoints": 48.300000000000004,
+    "expectedPoints": 49.800000000000004,
     "starterCount": 11,
     "starterRisks": [
-      {
-        "playerId": 3160,
-        "name": "Gavi",
-        "price": 1780000,
-        "totalPoints": 23,
-        "status": null,
-        "statusInfo": null,
-        "type": "midfielder",
-        "historical": {
-          "points": [
-            {
-              "season": "21/22",
-              "points": "143",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "159",
-              "eventId": 961836
-            },
-            {
-              "season": "23/24",
-              "points": "69",
-              "eventId": 975270
-            },
-            {
-              "season": "24/25",
-              "points": "119",
-              "eventId": 988474
-            },
-            {
-              "season": "25/26",
-              "points": "47",
-              "eventId": 998265
-            }
-          ]
-        },
-        "average": {
-          "grade": "6,8",
-          "points": "3,29",
-          "lastXMatchdays": {
-            "matchesAmount": 5,
-            "grade": "2,7",
-            "points": "1,4"
-          }
-        },
-        "club": {
-          "id": 3,
-          "name": "Barcelona",
-          "abbreviation": "",
-          "_links": {
-            "self": {
-              "href": "https://api.comunio.es/clubs/3"
-            },
-            "logo": {
-              "href": "https://api.comunio.es/clubs/3/logo"
-            }
-          }
-        },
-        "nextMatches": [
-          {
-            "matchdayNr": 23,
-            "homeClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 2,
-              "name": "Atlético",
-              "abbreviation": "atm",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/2"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/2/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-02T21:30:00+01:00",
-            "odds": null
-          },
-          {
-            "matchdayNr": 15,
-            "homeClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 5,
-              "name": "Celta",
-              "abbreviation": "cel",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/5"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/5/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-05T21:00:00+01:00",
-            "odds": null
-          },
-          {
-            "matchdayNr": 16,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-12T18:30:00+01:00",
-            "odds": null
-          }
-        ],
-        "cards": {
-          "yellow": 0,
-          "yellowRed": 0,
-          "red": 0
-        },
-        "available": true,
-        "expectedPoints": 2.4,
-        "id": 3160,
-        "position": "midfielder",
-        "points": 0
-      },
       {
         "playerId": 4161,
         "name": "Cajuste",
@@ -335,7 +170,7 @@
       "expectedPoints": 1.6,
       "vorp": -34,
       "vorpPerMatchday": -1,
-      "replacementPpm": 3.07,
+      "replacementPpm": 3.05,
       "upgradeGap": 3.9,
       "urgencyScore": 27.9
     },
@@ -344,24 +179,24 @@
       "name": "Gavi",
       "position": "midfielder",
       "price": 1780000,
-      "expectedPoints": 2.4,
+      "expectedPoints": 3.1,
       "vorp": 1,
       "vorpPerMatchday": 0.03,
-      "replacementPpm": 3.07,
-      "upgradeGap": 3.1,
-      "urgencyScore": 16.9
+      "replacementPpm": 3.05,
+      "upgradeGap": 2.4,
+      "urgencyScore": 16.4
     },
     {
       "playerId": 3553,
       "name": "Johnny Cardoso",
       "position": "midfielder",
       "price": 2640000,
-      "expectedPoints": 2.9,
+      "expectedPoints": 3.7,
       "vorp": 1,
       "vorpPerMatchday": 0.03,
-      "replacementPpm": 3.07,
-      "upgradeGap": 2.6,
-      "urgencyScore": 16.5
+      "replacementPpm": 3.05,
+      "upgradeGap": 1.8,
+      "urgencyScore": 16
     }
   ],
   "depthAnalysis": {
@@ -1011,8 +846,8 @@
       "efficiency": 36.6,
       "upgradePoints": 2.6,
       "marginalValue": 2.6,
-      "vorp": 37,
-      "vorpPerMatchday": 1.09,
+      "vorp": 35,
+      "vorpPerMatchday": 1.03,
       "cpmp": 742308,
       "cpmpSeason": 21932,
       "replacedPlayer": {
@@ -1441,7 +1276,7 @@
     "remainingMatchdays": 24,
     "seed": 42,
     "racing": {
-      "currentXiExpectedPoints": 48.3,
+      "currentXiExpectedPoints": 49.8,
       "restOfSeasonAggregateExpectedPpm": 35.2,
       "pWin": 0,
       "pTop2": 0,
@@ -1514,8 +1349,8 @@
         }
       },
       {
-        "id": 21163650,
-        "name": "Amigos de NIN",
+        "id": 21163606,
+        "name": "Suances nin",
         "currentPoints": 633,
         "meanPpm": 45.2,
         "stdDev": 8,
@@ -1530,8 +1365,8 @@
         }
       },
       {
-        "id": 21163606,
-        "name": "Suances nin",
+        "id": 21163650,
+        "name": "Amigos de NIN",
         "currentPoints": 633,
         "meanPpm": 45.2,
         "stdDev": 8,
@@ -1551,8 +1386,8 @@
         "currentPoints": 621,
         "meanPpm": 44.4,
         "stdDev": 8,
-        "expectedFinalPoints": 1687,
-        "range": "1640 - 1736 pts",
+        "expectedFinalPoints": 1685,
+        "range": "1634 - 1734 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
@@ -1567,8 +1402,8 @@
         "currentPoints": 618,
         "meanPpm": 44.1,
         "stdDev": 8,
-        "expectedFinalPoints": 1675,
-        "range": "1624 - 1724 pts",
+        "expectedFinalPoints": 1677,
+        "range": "1630 - 1725 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
@@ -1676,8 +1511,8 @@
         }
       },
       {
-        "id": 21163650,
-        "name": "Amigos de NIN",
+        "id": 21163606,
+        "name": "Suances nin",
         "currentPoints": 633,
         "meanPpm": 45.2,
         "stdDev": 8,
@@ -1692,8 +1527,8 @@
         }
       },
       {
-        "id": 21163606,
-        "name": "Suances nin",
+        "id": 21163650,
+        "name": "Amigos de NIN",
         "currentPoints": 633,
         "meanPpm": 45.2,
         "stdDev": 8,
@@ -1713,8 +1548,8 @@
         "currentPoints": 621,
         "meanPpm": 44.4,
         "stdDev": 8,
-        "expectedFinalPoints": 1687,
-        "range": "1640 - 1736 pts",
+        "expectedFinalPoints": 1685,
+        "range": "1634 - 1734 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
@@ -1729,8 +1564,8 @@
         "currentPoints": 618,
         "meanPpm": 44.1,
         "stdDev": 8,
-        "expectedFinalPoints": 1675,
-        "range": "1624 - 1724 pts",
+        "expectedFinalPoints": 1677,
+        "range": "1630 - 1725 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
