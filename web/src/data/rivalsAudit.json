@@ -1161,7 +1161,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:19.006Z"
+      "lastUpdated": "2026-12-03T22:51:07.065Z"
     },
     "speculation": {
       "score": 98,
@@ -5351,22 +5351,21 @@
     "crest": "/media/crests/puente_avios.svg",
     "pos": 2,
     "points": 757,
-    "squadValue": 58420000,
-    "playerCount": 14,
-    "financialHealth": "Apalancado / Saldo Negativo (-3.63M €)",
-    "debtAlert": "Saldo en descubierto (-3.63M €). Consume el 24.8% del límite de crédito permitido (14.61M €). Exige ventas antes de puntuar.",
-    "projectedScore": 69,
-    "formation": "3-4-3",
-    "tacticDescription": "Estructura 3-4-3 orientada a maximizar 69 puntos según plantilla disponible.",
+    "squadValue": 53920000,
+    "playerCount": 13,
+    "financialHealth": "Saneado / Alta Liquidez (+1.03M € en Caja)",
+    "debtAlert": "Excelente remanente de liquidez (+1.03M €) y solvencia plena para acudir a subastas sin deuda.",
+    "projectedScore": 67,
+    "formation": "3-5-2",
+    "tacticDescription": "Estructura 3-5-2 orientada a maximizar 67 puntos según plantilla disponible.",
     "strengths": [
       "2º en la clasificación general con 757 puntos acumulados (252.3 pts/jornada).",
-      "Patrimonio de plantilla consolidado en Primera (58.42M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
-      "Tensión de tesorería: Saldo negativo de -3.63M € que obliga a vender piezas."
+      "Plantilla equilibrada sujeta al rendimiento semanal en liga."
     ],
     "tacticalAlerts": [
       {
@@ -5380,39 +5379,48 @@
     ],
     "recommendations": [
       {
-        "name": "Ramón Enríquez",
-        "pos": "Centrocampista",
-        "price": 1660000,
-        "reason": "Oportunidad de mercado (1.66M € · 57 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
+        "name": "Aitor Mañas",
+        "pos": "Delantero",
+        "price": 380000,
+        "reason": "Refuerzo de ataque (0.38M €) para potenciar la pegada goleadora y elevar el promedio de puntos del equipo."
       },
       {
         "name": "Sivera",
         "pos": "Portero",
         "price": 2710000,
-        "reason": "Pieza competitiva en el mercado (2.71M €) adaptable al esquema 3-4-3."
+        "reason": "Alternativa para la portería (2.71M €) para asegurar titularidad y rotación fiable."
       },
       {
-        "name": "Guido Rodríguez",
+        "name": "Ramón Enríquez",
         "pos": "Centrocampista",
-        "price": 2560000,
-        "reason": "Pieza competitiva en el mercado (2.56M €) adaptable al esquema 3-4-3."
+        "price": 1660000,
+        "reason": "Oportunidad de mercado (1.66M € · 57 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
       }
     ],
     "marketBalance": {
       "clubName": "Puente Avios FC",
-      "realizedGainsEUR": 2846671,
+      "realizedGainsEUR": 6924171,
       "realizedLossesEUR": 18574160,
-      "netRealizedBalanceEUR": -15727489,
-      "profitableTradesCount": 24,
-      "totalClosedTradesCount": 36,
-      "historicalSuccessRatePct": 67,
-      "totalLatentGainsEUR": 7729998,
+      "netRealizedBalanceEUR": -11649989,
+      "profitableTradesCount": 25,
+      "totalClosedTradesCount": 37,
+      "historicalSuccessRatePct": 68,
+      "totalLatentGainsEUR": 3809998,
       "totalLatentLossesEUR": 15550039,
-      "netLatentBalanceEUR": -7820041,
+      "netLatentBalanceEUR": -11740041,
       "healthLabel": "AJUSTES & DEUDA",
       "healthBadgeColor": "amber",
-      "healthSummary": "Ha asumido minusvalías netas en el mercado (-15.727.489 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
+      "healthSummary": "Ha asumido minusvalías netas en el mercado (-11.649.989 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
       "closedOperations": [
+        {
+          "playerName": "Brugui",
+          "buyPrice": 580000,
+          "sellPrice": 4657500,
+          "diff": 4077500,
+          "roiPct": 703,
+          "isProfit": true,
+          "sellDate": "2026-12-03T04:33:41+01:00"
+        },
         {
           "playerName": "Yuri Berchiche",
           "buyPrice": 6406000,
@@ -5740,15 +5748,6 @@
       ],
       "latentTrades": [
         {
-          "playerName": "Brugui",
-          "position": "striker",
-          "buyPrice": 580000,
-          "currentVM": 4500000,
-          "latentDiff": 3920000,
-          "latentRoiPct": 675.9,
-          "isProfit": true
-        },
-        {
           "playerName": "Gabriel Suazo",
           "position": "defender",
           "buyPrice": 2502000,
@@ -5848,38 +5847,38 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:20.819Z"
+      "lastUpdated": "2026-12-03T22:51:08.576Z"
     },
     "speculation": {
       "score": 98,
-      "badge": "🦈 Tiburón Kamikaze / Deuda",
+      "badge": "🦈 Tiburón / Hiper-Trader",
       "badgeColor": "#ef4444",
       "overbidRate": "+14.5%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 110890630,
-      "totalReceived": 79693300,
+      "totalReceived": 84350800,
       "purchasesCount": 50,
-      "salesCount": 51,
-      "estimatedCash": -3627330,
+      "salesCount": 52,
+      "estimatedCash": 1030170,
       "prizesEarned": 7570000,
-      "maxCreditLimit": 14605000,
-      "netWealth": 54792670,
-      "analysis": "Operativa histórica de 50 compras (110.9M €) y 51 ventas (79.7M €). Dinero total rotado: 190.6M € con sobrepuja media de +14.5%."
+      "maxCreditLimit": 13480000,
+      "netWealth": 54950170,
+      "analysis": "Operativa histórica de 50 compras (110.9M €) y 52 ventas (84.4M €). Dinero total rotado: 195.2M € con sobrepuja media de +14.5%."
     },
     "keyDeals": {
       "smartBuy": {
-        "player": "Brugui",
-        "price": 580000,
-        "points": 74,
-        "roi": 127.59,
-        "impact": "Pilar clave (Titular en el 11): Costó 0.58M € y suma 74 pts con el club (127.59 pts/M€ invertido).",
-        "tag": "🎯 127.59 pts/M€ (Titular ROI)"
+        "player": "Gabriel Suazo",
+        "price": 2502000,
+        "points": 78,
+        "roi": 31.18,
+        "impact": "Pilar clave (Titular en el 11): Costó 2.50M € y suma 78 pts con el club (31.18 pts/M€ invertido).",
+        "tag": "🎯 31.18 pts/M€ (Titular ROI)"
       },
       "bestBuy": {
-        "player": "Brugui",
-        "price": 580000,
-        "impact": "Fichado por 0.58M €, hoy cotiza en 4.50M € (+3.920.000 € / +675.9% de plusvalía).",
-        "tag": "📈 +675.9% Plusvalía"
+        "player": "Pepelu",
+        "price": 2580000,
+        "impact": "Fichado por 2.58M €, hoy cotiza en 4.46M € (+1.880.000 € / +72.9% de plusvalía).",
+        "tag": "📈 +72.9% Plusvalía"
       },
       "worstMove": {
         "player": "Marcos Alonso",
@@ -7271,6 +7270,20 @@
           "seller": "Puente Avios FC",
           "buyer": "Computer",
           "date": "2026-11-27T04:33:20+01:00"
+        },
+        {
+          "playerName": "Brugui",
+          "price": 4657500,
+          "marketValue": 4657500,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Computer",
+          "date": "2026-12-03T04:33:41+01:00"
         }
       ]
     },
@@ -7412,6 +7425,23 @@
         "image": "/media/players/4050.png"
       },
       {
+        "id": 4011,
+        "name": "Javi Morcillo",
+        "position": "midfielder",
+        "price": 1660000,
+        "points": 55,
+        "expectedPoints": 4.1,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/4011.png"
+      },
+      {
         "id": 2488,
         "name": "Guedes",
         "position": "striker",
@@ -7427,23 +7457,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/2488.png"
-      },
-      {
-        "id": 3831,
-        "name": "Brugui",
-        "position": "striker",
-        "price": 4500000,
-        "points": 74,
-        "expectedPoints": 6.4,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3831.png"
       },
       {
         "id": 4056,
@@ -7479,22 +7492,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3628.png"
-      },
-      {
-        "id": 4011,
-        "name": "Javi Morcillo",
-        "position": "midfielder",
-        "price": 1660000,
-        "points": 55,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/4011.png"
       },
       {
         "id": 2924,
@@ -7822,7 +7819,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:19.922Z"
+      "lastUpdated": "2026-12-03T22:51:07.884Z"
     },
     "speculation": {
       "score": 87,
@@ -9165,7 +9162,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:22.069Z"
+      "lastUpdated": "2026-12-03T22:51:09.693Z"
     },
     "speculation": {
       "score": 98,
@@ -10556,7 +10553,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:20.415Z"
+      "lastUpdated": "2026-12-03T22:51:08.222Z"
     },
     "speculation": {
       "score": 77,
@@ -11809,7 +11806,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:21.207Z"
+      "lastUpdated": "2026-12-03T22:51:08.931Z"
     },
     "speculation": {
       "score": 98,
@@ -13876,7 +13873,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:19.489Z"
+      "lastUpdated": "2026-12-03T22:51:07.475Z"
     },
     "speculation": {
       "score": 98,
@@ -15126,7 +15123,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:21.628Z"
+      "lastUpdated": "2026-12-03T22:51:09.328Z"
     },
     "speculation": {
       "score": 74,
@@ -16367,7 +16364,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:22.512Z"
+      "lastUpdated": "2026-12-03T22:51:10.075Z"
     },
     "speculation": {
       "score": 98,
@@ -18370,7 +18367,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-03T17:01:22.975Z"
+      "lastUpdated": "2026-12-03T22:51:10.507Z"
     },
     "speculation": {
       "score": 70,
