@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T17:01:12.376Z",
+  "timestamp": "2026-12-06T22:51:15.668Z",
   "currentMatchday": 15,
   "confidenceLevel": "HIGH",
   "standings": {
@@ -17,7 +17,7 @@
   },
   "lineup": {
     "formation": "3-5-2",
-    "expectedPoints": 50.800000000000004,
+    "expectedPoints": 49.400000000000006,
     "starterCount": 11,
     "starterRisks": [
       {
@@ -175,22 +175,22 @@
       "urgencyScore": 30
     },
     {
-      "playerId": 3553,
-      "name": "Johnny Cardoso",
-      "position": "midfielder",
-      "price": 2240000,
-      "expectedPoints": 3.7,
-      "vorp": -6,
-      "vorpPerMatchday": -0.18,
-      "replacementPpm": 3.26,
-      "upgradeGap": 1.8,
-      "urgencyScore": 18.1
-    },
-    {
       "playerId": 3160,
       "name": "Gavi",
       "position": "midfielder",
       "price": 2160000,
+      "expectedPoints": 3.6,
+      "vorp": -6,
+      "vorpPerMatchday": -0.18,
+      "replacementPpm": 3.26,
+      "upgradeGap": 1.9,
+      "urgencyScore": 18.1
+    },
+    {
+      "playerId": 3553,
+      "name": "Johnny Cardoso",
+      "position": "midfielder",
+      "price": 2240000,
       "expectedPoints": 3.6,
       "vorp": -6,
       "vorpPerMatchday": -0.18,
@@ -636,8 +636,8 @@
       "marginPct": 6,
       "band": "CLEAR_UPGRADE",
       "expectedPoints": 5,
-      "ppm": 3.51,
-      "efficiency": 39.7,
+      "ppm": 3.53,
+      "efficiency": 40,
       "upgradePoints": 2.8,
       "marginalValue": 2.8,
       "vorp": -6,
@@ -785,7 +785,7 @@
       },
       "replacedPlayerName": "Cajuste",
       "replacedPlayerExpectedPoints": 1.6,
-      "strategicScore": 61.2,
+      "strategicScore": 61.4,
       "strategicComponents": {
         "squadUpgrade": {
           "raw": 93.3,
@@ -793,9 +793,9 @@
           "marginalValue": 2.8
         },
         "absoluteQuality": {
-          "raw": 58.5,
+          "raw": 58.8,
           "weight": 0.2,
-          "ppm": 3.51
+          "ppm": 3.53
         },
         "positionNeed": {
           "raw": 5,
@@ -803,9 +803,9 @@
           "detail": "6 disponibles. Posición bien cubierta."
         },
         "marketOpportunity": {
-          "raw": 99.3,
+          "raw": 100,
           "weight": 0.1,
-          "efficiency": 39.7
+          "efficiency": 40
         },
         "rivalPressure": {
           "raw": 20,
@@ -825,8 +825,8 @@
       "requiresSaleFirst": true,
       "reasoning": [
         "✅ Entra en el XI titular (+2.8 pts al Once Ideal sustituyendo a Cajuste (3.27 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (3.51 PPM > 3.27 PPM).",
-        "📊 🔄 Rotación Habitual (PPM: 3.51 | Fiabilidad: 90% minutos | Eficiencia: 39.7 pts/M€)",
+        "🚀 Supera el promedio con momentum del titular actual (3.53 PPM > 3.27 PPM).",
+        "📊 🔄 Rotación Habitual (PPM: 3.53 | Fiabilidad: 90% minutos | Eficiencia: 40 pts/M€)",
         "🔥 Dinámica de club: Rendimiento estándar sin impacto anímico extremo (1.00x).",
         "⚔️ Competencia en club: Sin competencia directa registrada en su puesto (Confianza XI: 90%)",
         "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.151.800 € (106.0% VM | Sobreprecio: +6%).",
@@ -1141,7 +1141,7 @@
     "remainingMatchdays": 23,
     "seed": 42,
     "racing": {
-      "currentXiExpectedPoints": 50.8,
+      "currentXiExpectedPoints": 49.4,
       "restOfSeasonAggregateExpectedPpm": 33.6,
       "pWin": 0,
       "pTop2": 0,
@@ -1219,11 +1219,11 @@
         "currentPoints": 652,
         "meanPpm": 43.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1652,
-        "range": "1599 - 1703 pts",
+        "expectedFinalPoints": 1654,
+        "range": "1607 - 1705 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.3,
+        "probTop3": 0.2,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1236,7 +1236,7 @@
         "meanPpm": 42.9,
         "stdDev": 8,
         "expectedFinalPoints": 1629,
-        "range": "1581 - 1677 pts",
+        "range": "1581 - 1679 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
@@ -1251,11 +1251,11 @@
         "currentPoints": 638,
         "meanPpm": 42.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1617,
-        "range": "1570 - 1668 pts",
+        "expectedFinalPoints": 1615,
+        "range": "1562 - 1666 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0,
+        "probTop3": 0.1,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1267,8 +1267,8 @@
         "currentPoints": 634,
         "meanPpm": 42.3,
         "stdDev": 8,
-        "expectedFinalPoints": 1607,
-        "range": "1558 - 1656 pts",
+        "expectedFinalPoints": 1606,
+        "range": "1558 - 1654 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
@@ -1381,11 +1381,11 @@
         "currentPoints": 652,
         "meanPpm": 43.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1652,
-        "range": "1599 - 1703 pts",
+        "expectedFinalPoints": 1654,
+        "range": "1607 - 1705 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.3,
+        "probTop3": 0.2,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1398,7 +1398,7 @@
         "meanPpm": 42.9,
         "stdDev": 8,
         "expectedFinalPoints": 1629,
-        "range": "1581 - 1677 pts",
+        "range": "1581 - 1679 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
@@ -1413,11 +1413,11 @@
         "currentPoints": 638,
         "meanPpm": 42.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1617,
-        "range": "1570 - 1668 pts",
+        "expectedFinalPoints": 1615,
+        "range": "1562 - 1666 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0,
+        "probTop3": 0.1,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1429,8 +1429,8 @@
         "currentPoints": 634,
         "meanPpm": 42.3,
         "stdDev": 8,
-        "expectedFinalPoints": 1607,
-        "range": "1558 - 1656 pts",
+        "expectedFinalPoints": 1606,
+        "range": "1558 - 1654 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0,
