@@ -1188,7 +1188,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:11.646Z"
+      "lastUpdated": "2026-12-07T11:01:15.328Z"
     },
     "speculation": {
       "score": 98,
@@ -5578,10 +5578,10 @@
     "crest": "/media/crests/puente_avios.svg",
     "pos": 2,
     "points": 757,
-    "squadValue": 54150000,
-    "playerCount": 15,
-    "financialHealth": "Saneado / Alta Liquidez (+2.16M € en Caja)",
-    "debtAlert": "Excelente remanente de liquidez (+2.16M €) y solvencia plena para acudir a subastas sin deuda.",
+    "squadValue": 53980000,
+    "playerCount": 14,
+    "financialHealth": "Saneado / Alta Liquidez (+2.33M € en Caja)",
+    "debtAlert": "Excelente remanente de liquidez (+2.33M €) y solvencia plena para acudir a subastas sin deuda.",
     "projectedScore": 66,
     "formation": "3-5-2",
     "tacticDescription": "Estructura 3-5-2 orientada a maximizar 66 puntos según plantilla disponible.",
@@ -5626,18 +5626,18 @@
     ],
     "marketBalance": {
       "clubName": "Puente Avios FC",
-      "realizedGainsEUR": 6924171,
+      "realizedGainsEUR": 6929570,
       "realizedLossesEUR": 18574160,
-      "netRealizedBalanceEUR": -11649989,
-      "profitableTradesCount": 25,
-      "totalClosedTradesCount": 37,
+      "netRealizedBalanceEUR": -11644590,
+      "profitableTradesCount": 26,
+      "totalClosedTradesCount": 38,
       "historicalSuccessRatePct": 68,
       "totalLatentGainsEUR": 4240000,
-      "totalLatentLossesEUR": 14530043,
-      "netLatentBalanceEUR": -10290043,
+      "totalLatentLossesEUR": 14530042,
+      "netLatentBalanceEUR": -10290042,
       "healthLabel": "AJUSTES & DEUDA",
       "healthBadgeColor": "amber",
-      "healthSummary": "Ha asumido minusvalías netas en el mercado (-11.649.989 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
+      "healthSummary": "Ha asumido minusvalías netas en el mercado (-11.644.590 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
       "closedOperations": [
         {
           "playerName": "Brugui",
@@ -5809,6 +5809,15 @@
           "roiPct": 3.5,
           "isProfit": true,
           "sellDate": "2026-11-07T04:30:51+01:00"
+        },
+        {
+          "playerName": "Abdel Abqar",
+          "buyPrice": 170001,
+          "sellPrice": 175400,
+          "diff": 5399,
+          "roiPct": 3.2,
+          "isProfit": true,
+          "sellDate": "2026-12-07T04:33:22+01:00"
         },
         {
           "playerName": "Fran González",
@@ -6020,15 +6029,6 @@
           "isProfit": true
         },
         {
-          "playerName": "Abdel Abqar",
-          "position": "defender",
-          "buyPrice": 170001,
-          "currentVM": 170000,
-          "latentDiff": -1,
-          "latentRoiPct": 0,
-          "isProfit": false
-        },
-        {
           "playerName": "Miguel Cubo",
           "position": "striker",
           "buyPrice": 160001,
@@ -6101,7 +6101,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:13.049Z"
+      "lastUpdated": "2026-12-07T11:01:16.804Z"
     },
     "speculation": {
       "score": 98,
@@ -6110,14 +6110,14 @@
       "overbidRate": "+14.3%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 114320632,
-      "totalReceived": 88909300,
+      "totalReceived": 89084700,
       "purchasesCount": 53,
-      "salesCount": 53,
-      "estimatedCash": 2158668,
+      "salesCount": 54,
+      "estimatedCash": 2334068,
       "prizesEarned": 7570000,
-      "maxCreditLimit": 13537500,
-      "netWealth": 56308668,
-      "analysis": "Operativa histórica de 53 compras (114.3M €) y 53 ventas (88.9M €). Dinero total rotado: 203.2M € con sobrepuja media de +14.3%."
+      "maxCreditLimit": 13495000,
+      "netWealth": 56314068,
+      "analysis": "Operativa histórica de 53 compras (114.3M €) y 54 ventas (89.1M €). Dinero total rotado: 203.4M € con sobrepuja media de +14.3%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -7594,6 +7594,20 @@
           "seller": "Puente Avios FC",
           "buyer": "Computer",
           "date": "2026-12-04T04:31:54+01:00"
+        },
+        {
+          "playerName": "Abdel Abqar",
+          "price": 175400,
+          "marketValue": 175400,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Computer",
+          "date": "2026-12-07T04:33:22+01:00"
         }
       ]
     },
@@ -7802,22 +7816,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3628.png"
-      },
-      {
-        "id": 3449,
-        "name": "Abdel Abqar",
-        "position": "defender",
-        "price": 170000,
-        "points": 9,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3449.png"
       },
       {
         "id": 2924,
@@ -8169,7 +8167,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:12.347Z"
+      "lastUpdated": "2026-12-07T11:01:16.083Z"
     },
     "speculation": {
       "score": 94,
@@ -9540,7 +9538,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:14.062Z"
+      "lastUpdated": "2026-12-07T11:01:17.798Z"
     },
     "speculation": {
       "score": 98,
@@ -11264,7 +11262,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:13.381Z"
+      "lastUpdated": "2026-12-07T11:01:17.118Z"
     },
     "speculation": {
       "score": 98,
@@ -13334,7 +13332,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:12.005Z"
+      "lastUpdated": "2026-12-07T11:01:15.691Z"
     },
     "speculation": {
       "score": 98,
@@ -14631,7 +14629,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:12.667Z"
+      "lastUpdated": "2026-12-07T11:01:16.454Z"
     },
     "speculation": {
       "score": 76,
@@ -15531,7 +15529,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:13.696Z"
+      "lastUpdated": "2026-12-07T11:01:17.481Z"
     },
     "speculation": {
       "score": 74,
@@ -16772,7 +16770,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:14.377Z"
+      "lastUpdated": "2026-12-07T11:01:18.147Z"
     },
     "speculation": {
       "score": 98,
@@ -18775,7 +18773,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-07T07:31:14.724Z"
+      "lastUpdated": "2026-12-07T11:01:18.486Z"
     },
     "speculation": {
       "score": 69,
