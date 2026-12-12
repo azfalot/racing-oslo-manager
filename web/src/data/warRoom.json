@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T17:02:02.890Z",
+  "timestamp": "2026-12-12T22:52:07.307Z",
   "currentMatchday": 16,
   "confidenceLevel": "HIGH",
   "standings": {
@@ -17,7 +17,7 @@
   },
   "lineup": {
     "formation": "3-5-2",
-    "expectedPoints": 50.9,
+    "expectedPoints": 51.199999999999996,
     "starterCount": 11,
     "starterRisks": [
       {
@@ -32,8 +32,8 @@
           "points": []
         },
         "average": {
-          "grade": "7,0",
-          "points": "6",
+          "grade": "6,9",
+          "points": "5,5",
           "lastXMatchdays": {
             "matchesAmount": 5,
             "grade": "4,4",
@@ -54,37 +54,6 @@
           }
         },
         "nextMatches": [
-          {
-            "matchdayNr": 16,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-12T18:30:00+01:00",
-            "odds": null
-          },
           {
             "matchdayNr": 17,
             "homeClub": {
@@ -146,6 +115,37 @@
             },
             "kickoff": "2027-01-03T18:30:00+01:00",
             "odds": null
+          },
+          {
+            "matchdayNr": 19,
+            "homeClub": {
+              "id": 18,
+              "name": "Valencia",
+              "abbreviation": "val",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/18"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/18/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-10T01:00:00+01:00",
+            "odds": null
           }
         ],
         "cards": {
@@ -154,7 +154,7 @@
           "red": 0
         },
         "available": true,
-        "expectedPoints": 1.8,
+        "expectedPoints": 2.3,
         "id": 4161,
         "position": "midfielder",
         "points": 0
@@ -167,24 +167,24 @@
       "name": "Cajuste",
       "position": "midfielder",
       "price": 1380000,
-      "expectedPoints": 1.8,
-      "vorp": -13,
-      "vorpPerMatchday": -0.38,
-      "replacementPpm": 3.46,
-      "upgradeGap": 3.7,
-      "urgencyScore": 21.5
+      "expectedPoints": 2.3,
+      "vorp": -11,
+      "vorpPerMatchday": -0.32,
+      "replacementPpm": 3.4,
+      "upgradeGap": 3.2,
+      "urgencyScore": 20.5
     },
     {
       "playerId": 3160,
       "name": "Gavi",
       "position": "midfielder",
       "price": 2940000,
-      "expectedPoints": 3.6,
-      "vorp": -13,
-      "vorpPerMatchday": -0.38,
-      "replacementPpm": 3.46,
-      "upgradeGap": 1.9,
-      "urgencyScore": 20.2
+      "expectedPoints": 3.5,
+      "vorp": -11,
+      "vorpPerMatchday": -0.32,
+      "replacementPpm": 3.4,
+      "upgradeGap": 2,
+      "urgencyScore": 19.7
     },
     {
       "playerId": 3553,
@@ -192,11 +192,11 @@
       "position": "midfielder",
       "price": 1760000,
       "expectedPoints": 3.6,
-      "vorp": -13,
-      "vorpPerMatchday": -0.38,
-      "replacementPpm": 3.46,
+      "vorp": -11,
+      "vorpPerMatchday": -0.32,
+      "replacementPpm": 3.4,
       "upgradeGap": 1.9,
-      "urgencyScore": 20.2
+      "urgencyScore": 19.6
     }
   ],
   "depthAnalysis": {
@@ -209,440 +209,23 @@
   },
   "marketTargets": [
     {
-      "playerId": 2301,
-      "name": "Diego Rico",
-      "type": "defender",
-      "price": 1520000,
-      "bidAmount": 1626400,
-      "maxRationalBid": 1626400,
-      "marginPct": 7,
-      "band": "CLEAR_UPGRADE",
-      "expectedPoints": 5,
-      "ppm": 3.86,
-      "efficiency": 55.8,
-      "upgradePoints": 3.1,
-      "marginalValue": 3.1,
-      "vorp": 5,
-      "vorpPerMatchday": 0.15,
-      "cpmp": 490323,
-      "cpmpSeason": 14476,
-      "replacedPlayer": {
-        "playerId": 4161,
-        "name": "Cajuste",
-        "price": 1380000,
-        "totalPoints": 30,
-        "status": null,
-        "statusInfo": null,
-        "type": "midfielder",
-        "historical": {
-          "points": []
-        },
-        "average": {
-          "grade": "7,0",
-          "points": "6",
-          "lastXMatchdays": {
-            "matchesAmount": 5,
-            "grade": "4,4",
-            "points": "4,8"
-          }
-        },
-        "club": {
-          "id": 65,
-          "name": "Málaga",
-          "abbreviation": "",
-          "_links": {
-            "self": {
-              "href": "https://api.comunio.es/clubs/65"
-            },
-            "logo": {
-              "href": "https://api.comunio.es/clubs/65/logo"
-            }
-          }
-        },
-        "nextMatches": [
-          {
-            "matchdayNr": 16,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-12T18:30:00+01:00",
-            "odds": null
-          },
-          {
-            "matchdayNr": 17,
-            "homeClub": {
-              "id": 70,
-              "name": "Rayo Vallecano",
-              "abbreviation": "ray",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/70"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/70/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-20T14:00:00+01:00",
-            "odds": null
-          },
-          {
-            "matchdayNr": 18,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 75,
-              "name": "Elche",
-              "abbreviation": "elc",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/75"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/75/logo"
-                }
-              }
-            },
-            "kickoff": "2027-01-03T18:30:00+01:00",
-            "odds": null
-          }
-        ],
-        "cards": {
-          "yellow": 0,
-          "yellowRed": 0,
-          "red": 0
-        },
-        "available": true,
-        "expectedPoints": 1.8,
-        "id": 4161,
-        "position": "midfielder",
-        "points": 0
-      },
-      "replacedPlayerName": "Cajuste",
-      "replacedPlayerExpectedPoints": 1.8,
-      "strategicScore": 68.9,
-      "strategicComponents": {
-        "squadUpgrade": {
-          "raw": 100,
-          "weight": 0.4,
-          "marginalValue": 3.1
-        },
-        "absoluteQuality": {
-          "raw": 64.3,
-          "weight": 0.2,
-          "ppm": 3.86
-        },
-        "positionNeed": {
-          "raw": 30,
-          "weight": 0.15,
-          "detail": "5 disponibles. Fondo de armario ajustado."
-        },
-        "marketOpportunity": {
-          "raw": 100,
-          "weight": 0.1,
-          "efficiency": 55.8
-        },
-        "rivalPressure": {
-          "raw": 20,
-          "weight": 0.1
-        },
-        "riskAdjustment": {
-          "raw": 10,
-          "weight": -0.05
-        }
-      },
-      "category": "MEJORA_MODERADA",
-      "impactTag": "📈 MEJORA TÁCTICA / ROTACIÓN",
-      "action": "AUTO_BID",
-      "ownerName": "Computer",
-      "ownerId": 1,
-      "isComputer": true,
-      "requiresSaleFirst": true,
-      "reasoning": [
-        "✅ Entra en el XI titular (+3.1 pts al Once Ideal sustituyendo a Cajuste (4.09 PPM)).",
-        "⚠️ Alerta: El promedio con momentum (3.86 PPM) no supera holgadamente a Cajuste (4.09 PPM).",
-        "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
-        "📊 ⭐ Titular Fijo (PPM: 3.86 | Fiabilidad: 95% minutos | Eficiencia: 55.8 pts/M€)",
-        "🔥 Dinámica de club: 🏟️ Fuerte en El Sadar / Regular (1.02x): 3V 1E 1D - Fiable en casa y regularidad táctica",
-        "⚔️ Competencia en club: Compite en [object Object] con Alejandro Catena, Flavien Boyomo, Enzo Boyomo... (Nivel: BAJA, Confianza XI: 95%)",
-        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.626.400 € (107.0% VM | Sobreprecio: +7%)."
-      ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +3 pts (sustituye a Cajuste). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.626.400 € (107.0% VM | Sobreprecio: +7%)."
-    },
-    {
-      "playerId": 4087,
-      "name": "Hartman",
-      "type": "defender",
-      "price": 2000000,
-      "bidAmount": 2160000,
-      "maxRationalBid": 2160000,
-      "marginPct": 8,
-      "band": "CLEAR_UPGRADE",
-      "expectedPoints": 6,
-      "ppm": 4.01,
-      "efficiency": 44.2,
-      "upgradePoints": 3.2,
-      "marginalValue": 3.2,
-      "vorp": 5,
-      "vorpPerMatchday": 0.15,
-      "cpmp": 625000,
-      "cpmpSeason": 18349,
-      "replacedPlayer": {
-        "playerId": 4161,
-        "name": "Cajuste",
-        "price": 1380000,
-        "totalPoints": 30,
-        "status": null,
-        "statusInfo": null,
-        "type": "midfielder",
-        "historical": {
-          "points": []
-        },
-        "average": {
-          "grade": "7,0",
-          "points": "6",
-          "lastXMatchdays": {
-            "matchesAmount": 5,
-            "grade": "4,4",
-            "points": "4,8"
-          }
-        },
-        "club": {
-          "id": 65,
-          "name": "Málaga",
-          "abbreviation": "",
-          "_links": {
-            "self": {
-              "href": "https://api.comunio.es/clubs/65"
-            },
-            "logo": {
-              "href": "https://api.comunio.es/clubs/65/logo"
-            }
-          }
-        },
-        "nextMatches": [
-          {
-            "matchdayNr": 16,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-12T18:30:00+01:00",
-            "odds": null
-          },
-          {
-            "matchdayNr": 17,
-            "homeClub": {
-              "id": 70,
-              "name": "Rayo Vallecano",
-              "abbreviation": "ray",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/70"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/70/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-20T14:00:00+01:00",
-            "odds": null
-          },
-          {
-            "matchdayNr": 18,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 75,
-              "name": "Elche",
-              "abbreviation": "elc",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/75"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/75/logo"
-                }
-              }
-            },
-            "kickoff": "2027-01-03T18:30:00+01:00",
-            "odds": null
-          }
-        ],
-        "cards": {
-          "yellow": 0,
-          "yellowRed": 0,
-          "red": 0
-        },
-        "available": true,
-        "expectedPoints": 1.8,
-        "id": 4161,
-        "position": "midfielder",
-        "points": 0
-      },
-      "replacedPlayerName": "Cajuste",
-      "replacedPlayerExpectedPoints": 1.8,
-      "strategicScore": 68.1,
-      "strategicComponents": {
-        "squadUpgrade": {
-          "raw": 100,
-          "weight": 0.4,
-          "marginalValue": 3.2
-        },
-        "absoluteQuality": {
-          "raw": 66.8,
-          "weight": 0.2,
-          "ppm": 4.01
-        },
-        "positionNeed": {
-          "raw": 30,
-          "weight": 0.15,
-          "detail": "5 disponibles. Fondo de armario ajustado."
-        },
-        "marketOpportunity": {
-          "raw": 100,
-          "weight": 0.1,
-          "efficiency": 44.2
-        },
-        "rivalPressure": {
-          "raw": 20,
-          "weight": 0.1
-        },
-        "riskAdjustment": {
-          "raw": 35,
-          "weight": -0.05
-        }
-      },
-      "category": "MEJORA_MODERADA",
-      "impactTag": "📈 MEJORA TÁCTICA / ROTACIÓN",
-      "action": "PASS",
-      "ownerName": "Computer",
-      "ownerId": 1,
-      "isComputer": true,
-      "requiresSaleFirst": true,
-      "reasoning": [
-        "✅ Entra en el XI titular (+3.2 pts al Once Ideal sustituyendo a Cajuste (4.09 PPM)).",
-        "⚠️ Alerta: El promedio con momentum (4.01 PPM) no supera holgadamente a Cajuste (4.09 PPM).",
-        "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
-        "📊 ⭐ Titular Fijo (PPM: 4.01 | Fiabilidad: 90% minutos | Eficiencia: 44.2 pts/M€)",
-        "🔥 Dinámica de club: 🚀 Pico de Confianza / Racha Ascendente (1.08x): 3V 0E 2D - Creciendo en sensaciones y puntuaciones fantasy",
-        "⚔️ Competencia en club: Sin competencia directa registrada en su puesto (Confianza XI: 75%)",
-        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.160.000 € (108.0% VM | Sobreprecio: +8%).",
-        "⛔ Fondos insuficientes: Requiere 3.160.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 2.705.988 €."
-      ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +3 pts (sustituye a Cajuste). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.160.000 € (108.0% VM | Sobreprecio: +8%)."
-    },
-    {
       "playerId": 3159,
       "name": "Sorloth",
       "type": "striker",
       "price": 2070000,
-      "bidAmount": 2277000,
-      "maxRationalBid": 2277000,
-      "marginPct": 10,
+      "bidAmount": 2235600,
+      "maxRationalBid": 2235600,
+      "marginPct": 8,
       "band": "CLEAR_UPGRADE",
       "expectedPoints": 4,
       "ppm": 3.65,
       "efficiency": 38.8,
-      "upgradePoints": 3.7,
-      "marginalValue": 3.7,
+      "upgradePoints": 3.2,
+      "marginalValue": 3.2,
       "vorp": 82,
       "vorpPerMatchday": 2.41,
-      "cpmp": 559459,
-      "cpmpSeason": 16429,
+      "cpmp": 646875,
+      "cpmpSeason": 18991,
       "replacedPlayer": {
         "playerId": 4161,
         "name": "Cajuste",
@@ -655,8 +238,8 @@
           "points": []
         },
         "average": {
-          "grade": "7,0",
-          "points": "6",
+          "grade": "6,9",
+          "points": "5,5",
           "lastXMatchdays": {
             "matchesAmount": 5,
             "grade": "4,4",
@@ -677,37 +260,6 @@
           }
         },
         "nextMatches": [
-          {
-            "matchdayNr": 16,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-12T18:30:00+01:00",
-            "odds": null
-          },
           {
             "matchdayNr": 17,
             "homeClub": {
@@ -769,6 +321,37 @@
             },
             "kickoff": "2027-01-03T18:30:00+01:00",
             "odds": null
+          },
+          {
+            "matchdayNr": 19,
+            "homeClub": {
+              "id": 18,
+              "name": "Valencia",
+              "abbreviation": "val",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/18"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/18/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-10T01:00:00+01:00",
+            "odds": null
           }
         ],
         "cards": {
@@ -777,19 +360,19 @@
           "red": 0
         },
         "available": true,
-        "expectedPoints": 1.8,
+        "expectedPoints": 2.3,
         "id": 4161,
         "position": "midfielder",
         "points": 0
       },
       "replacedPlayerName": "Cajuste",
-      "replacedPlayerExpectedPoints": 1.8,
+      "replacedPlayerExpectedPoints": 2.3,
       "strategicScore": 64.1,
       "strategicComponents": {
         "squadUpgrade": {
           "raw": 100,
           "weight": 0.4,
-          "marginalValue": 3.7
+          "marginalValue": 3.2
         },
         "absoluteQuality": {
           "raw": 60.8,
@@ -823,35 +406,35 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+3.7 pts al Once Ideal sustituyendo a Cajuste (4.09 PPM)).",
-        "⚠️ Alerta: El promedio con momentum (3.65 PPM) no supera holgadamente a Cajuste (4.09 PPM).",
+        "✅ Entra en el XI titular (+3.2 pts al Once Ideal sustituyendo a Cajuste (3.97 PPM)).",
+        "⚠️ Alerta: El promedio con momentum (3.65 PPM) no supera holgadamente a Cajuste (3.97 PPM).",
         "📊 ⭐ Titular Fijo (PPM: 3.65 | Fiabilidad: 95% minutos | Eficiencia: 38.8 pts/M€)",
         "🔥 Dinámica de club: 🛡️ En Racha Positiva / Invictos (1.06x): 3V 2E 0D - Solidez defensiva y plantilla profunda",
         "🎯 Balón parado: 🎯 2º Tirador Penaltis (+0.2 PPM bonus).",
         "⚔️ Competencia en club: Compite en [object Object] con Antoine Griezmann, Julián Álvarez, Ángel Correa... (Nivel: BAJA, Confianza XI: 95%)",
-        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.277.000 € (110.0% VM | Sobreprecio: +10%).",
-        "⛔ Fondos insuficientes: Requiere 3.277.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 2.705.988 €."
+        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.235.600 € (108.0% VM | Sobreprecio: +8%).",
+        "⛔ Fondos insuficientes: Requiere 3.235.600 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 2.705.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +4 pts (sustituye a Cajuste). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.277.000 € (110.0% VM | Sobreprecio: +10%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +3 pts (sustituye a Cajuste). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.235.600 € (108.0% VM | Sobreprecio: +8%)."
     },
     {
-      "playerId": 3276,
-      "name": "Tchouaméni",
-      "type": "midfielder",
-      "price": 4330000,
-      "bidAmount": 5022800,
-      "maxRationalBid": 5022800,
-      "marginPct": 16,
-      "band": "ELITE_LEAGUE_WINNER",
-      "expectedPoints": 5,
-      "ppm": 4.3,
-      "efficiency": 21.8,
-      "upgradePoints": 5.3,
-      "marginalValue": 5.3,
-      "vorp": 74,
-      "vorpPerMatchday": 2.18,
-      "cpmp": 816981,
-      "cpmpSeason": 24056,
+      "playerId": 4087,
+      "name": "Hartman",
+      "type": "defender",
+      "price": 2000000,
+      "bidAmount": 2120000,
+      "maxRationalBid": 2120000,
+      "marginPct": 6,
+      "band": "CLEAR_UPGRADE",
+      "expectedPoints": 6,
+      "ppm": 4.01,
+      "efficiency": 44.2,
+      "upgradePoints": 2.7,
+      "marginalValue": 2.7,
+      "vorp": 5,
+      "vorpPerMatchday": 0.15,
+      "cpmp": 740741,
+      "cpmpSeason": 21739,
       "replacedPlayer": {
         "playerId": 4161,
         "name": "Cajuste",
@@ -864,8 +447,8 @@
           "points": []
         },
         "average": {
-          "grade": "7,0",
-          "points": "6",
+          "grade": "6,9",
+          "points": "5,5",
           "lastXMatchdays": {
             "matchesAmount": 5,
             "grade": "4,4",
@@ -886,37 +469,6 @@
           }
         },
         "nextMatches": [
-          {
-            "matchdayNr": 16,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-12T18:30:00+01:00",
-            "odds": null
-          },
           {
             "matchdayNr": 17,
             "homeClub": {
@@ -978,6 +530,37 @@
             },
             "kickoff": "2027-01-03T18:30:00+01:00",
             "odds": null
+          },
+          {
+            "matchdayNr": 19,
+            "homeClub": {
+              "id": 18,
+              "name": "Valencia",
+              "abbreviation": "val",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/18"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/18/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-10T01:00:00+01:00",
+            "odds": null
           }
         ],
         "cards": {
@@ -986,19 +569,436 @@
           "red": 0
         },
         "available": true,
-        "expectedPoints": 1.8,
+        "expectedPoints": 2.3,
         "id": 4161,
         "position": "midfielder",
         "points": 0
       },
       "replacedPlayerName": "Cajuste",
-      "replacedPlayerExpectedPoints": 1.8,
+      "replacedPlayerExpectedPoints": 2.3,
+      "strategicScore": 64.1,
+      "strategicComponents": {
+        "squadUpgrade": {
+          "raw": 90,
+          "weight": 0.4,
+          "marginalValue": 2.7
+        },
+        "absoluteQuality": {
+          "raw": 66.8,
+          "weight": 0.2,
+          "ppm": 4.01
+        },
+        "positionNeed": {
+          "raw": 30,
+          "weight": 0.15,
+          "detail": "5 disponibles. Fondo de armario ajustado."
+        },
+        "marketOpportunity": {
+          "raw": 100,
+          "weight": 0.1,
+          "efficiency": 44.2
+        },
+        "rivalPressure": {
+          "raw": 20,
+          "weight": 0.1
+        },
+        "riskAdjustment": {
+          "raw": 35,
+          "weight": -0.05
+        }
+      },
+      "category": "MEJORA_MODERADA",
+      "impactTag": "📈 MEJORA TÁCTICA / ROTACIÓN",
+      "action": "PASS",
+      "ownerName": "Computer",
+      "ownerId": 1,
+      "isComputer": true,
+      "requiresSaleFirst": true,
+      "reasoning": [
+        "✅ Entra en el XI titular (+2.7 pts al Once Ideal sustituyendo a Cajuste (3.97 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (4.01 PPM > 3.97 PPM).",
+        "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
+        "📊 ⭐ Titular Fijo (PPM: 4.01 | Fiabilidad: 90% minutos | Eficiencia: 44.2 pts/M€)",
+        "🔥 Dinámica de club: 🚀 Pico de Confianza / Racha Ascendente (1.08x): 3V 0E 2D - Creciendo en sensaciones y puntuaciones fantasy",
+        "⚔️ Competencia en club: Sin competencia directa registrada en su puesto (Confianza XI: 75%)",
+        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.120.000 € (106.0% VM | Sobreprecio: +6%).",
+        "⛔ Fondos insuficientes: Requiere 3.120.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 2.705.988 €."
+      ],
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +3 pts (sustituye a Cajuste). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.120.000 € (106.0% VM | Sobreprecio: +6%)."
+    },
+    {
+      "playerId": 2301,
+      "name": "Diego Rico",
+      "type": "defender",
+      "price": 1520000,
+      "bidAmount": 1596000,
+      "maxRationalBid": 1596000,
+      "marginPct": 5,
+      "band": "CLEAR_UPGRADE",
+      "expectedPoints": 5,
+      "ppm": 3.86,
+      "efficiency": 55.8,
+      "upgradePoints": 2.6,
+      "marginalValue": 2.6,
+      "vorp": 5,
+      "vorpPerMatchday": 0.15,
+      "cpmp": 584615,
+      "cpmpSeason": 17273,
+      "replacedPlayer": {
+        "playerId": 4161,
+        "name": "Cajuste",
+        "price": 1380000,
+        "totalPoints": 30,
+        "status": null,
+        "statusInfo": null,
+        "type": "midfielder",
+        "historical": {
+          "points": []
+        },
+        "average": {
+          "grade": "6,9",
+          "points": "5,5",
+          "lastXMatchdays": {
+            "matchesAmount": 5,
+            "grade": "4,4",
+            "points": "4,8"
+          }
+        },
+        "club": {
+          "id": 65,
+          "name": "Málaga",
+          "abbreviation": "",
+          "_links": {
+            "self": {
+              "href": "https://api.comunio.es/clubs/65"
+            },
+            "logo": {
+              "href": "https://api.comunio.es/clubs/65/logo"
+            }
+          }
+        },
+        "nextMatches": [
+          {
+            "matchdayNr": 17,
+            "homeClub": {
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/70"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/70/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-20T14:00:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 18,
+            "homeClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 75,
+              "name": "Elche",
+              "abbreviation": "elc",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/75"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/75/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-03T18:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 19,
+            "homeClub": {
+              "id": 18,
+              "name": "Valencia",
+              "abbreviation": "val",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/18"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/18/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-10T01:00:00+01:00",
+            "odds": null
+          }
+        ],
+        "cards": {
+          "yellow": 0,
+          "yellowRed": 0,
+          "red": 0
+        },
+        "available": true,
+        "expectedPoints": 2.3,
+        "id": 4161,
+        "position": "midfielder",
+        "points": 0
+      },
+      "replacedPlayerName": "Cajuste",
+      "replacedPlayerExpectedPoints": 2.3,
+      "strategicScore": 63.5,
+      "strategicComponents": {
+        "squadUpgrade": {
+          "raw": 86.7,
+          "weight": 0.4,
+          "marginalValue": 2.6
+        },
+        "absoluteQuality": {
+          "raw": 64.3,
+          "weight": 0.2,
+          "ppm": 3.86
+        },
+        "positionNeed": {
+          "raw": 30,
+          "weight": 0.15,
+          "detail": "5 disponibles. Fondo de armario ajustado."
+        },
+        "marketOpportunity": {
+          "raw": 100,
+          "weight": 0.1,
+          "efficiency": 55.8
+        },
+        "rivalPressure": {
+          "raw": 20,
+          "weight": 0.1
+        },
+        "riskAdjustment": {
+          "raw": 10,
+          "weight": -0.05
+        }
+      },
+      "category": "MEJORA_MODERADA",
+      "impactTag": "📈 MEJORA TÁCTICA / ROTACIÓN",
+      "action": "AUTO_BID",
+      "ownerName": "Computer",
+      "ownerId": 1,
+      "isComputer": true,
+      "requiresSaleFirst": true,
+      "reasoning": [
+        "✅ Entra en el XI titular (+2.6 pts al Once Ideal sustituyendo a Cajuste (3.97 PPM)).",
+        "⚠️ Alerta: El promedio con momentum (3.86 PPM) no supera holgadamente a Cajuste (3.97 PPM).",
+        "🟡 Posición con necesidad MODERADA: 5 disponibles. Fondo de armario ajustado.",
+        "📊 ⭐ Titular Fijo (PPM: 3.86 | Fiabilidad: 95% minutos | Eficiencia: 55.8 pts/M€)",
+        "🔥 Dinámica de club: 🏟️ Fuerte en El Sadar / Regular (1.02x): 3V 1E 1D - Fiable en casa y regularidad táctica",
+        "⚔️ Competencia en club: Compite en [object Object] con Alejandro Catena, Flavien Boyomo, Enzo Boyomo... (Nivel: BAJA, Confianza XI: 95%)",
+        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.596.000 € (105.0% VM | Sobreprecio: +5%)."
+      ],
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +3 pts (sustituye a Cajuste). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 1.596.000 € (105.0% VM | Sobreprecio: +5%)."
+    },
+    {
+      "playerId": 3276,
+      "name": "Tchouaméni",
+      "type": "midfielder",
+      "price": 4330000,
+      "bidAmount": 4936200,
+      "maxRationalBid": 4936200,
+      "marginPct": 14,
+      "band": "CLEAR_UPGRADE",
+      "expectedPoints": 5,
+      "ppm": 4.3,
+      "efficiency": 21.8,
+      "upgradePoints": 4.8,
+      "marginalValue": 4.8,
+      "vorp": 76,
+      "vorpPerMatchday": 2.24,
+      "cpmp": 902083,
+      "cpmpSeason": 26564,
+      "replacedPlayer": {
+        "playerId": 4161,
+        "name": "Cajuste",
+        "price": 1380000,
+        "totalPoints": 30,
+        "status": null,
+        "statusInfo": null,
+        "type": "midfielder",
+        "historical": {
+          "points": []
+        },
+        "average": {
+          "grade": "6,9",
+          "points": "5,5",
+          "lastXMatchdays": {
+            "matchesAmount": 5,
+            "grade": "4,4",
+            "points": "4,8"
+          }
+        },
+        "club": {
+          "id": 65,
+          "name": "Málaga",
+          "abbreviation": "",
+          "_links": {
+            "self": {
+              "href": "https://api.comunio.es/clubs/65"
+            },
+            "logo": {
+              "href": "https://api.comunio.es/clubs/65/logo"
+            }
+          }
+        },
+        "nextMatches": [
+          {
+            "matchdayNr": 17,
+            "homeClub": {
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/70"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/70/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2026-12-20T14:00:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 18,
+            "homeClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 75,
+              "name": "Elche",
+              "abbreviation": "elc",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/75"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/75/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-03T18:30:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 19,
+            "homeClub": {
+              "id": 18,
+              "name": "Valencia",
+              "abbreviation": "val",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/18"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/18/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-10T01:00:00+01:00",
+            "odds": null
+          }
+        ],
+        "cards": {
+          "yellow": 0,
+          "yellowRed": 0,
+          "red": 0
+        },
+        "available": true,
+        "expectedPoints": 2.3,
+        "id": 4161,
+        "position": "midfielder",
+        "points": 0
+      },
+      "replacedPlayerName": "Cajuste",
+      "replacedPlayerExpectedPoints": 2.3,
       "strategicScore": 62,
       "strategicComponents": {
         "squadUpgrade": {
           "raw": 100,
           "weight": 0.4,
-          "marginalValue": 5.3
+          "marginalValue": 4.8
         },
         "absoluteQuality": {
           "raw": 71.7,
@@ -1032,34 +1032,34 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+5.3 pts al Once Ideal sustituyendo a Cajuste (4.09 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (4.3 PPM > 4.09 PPM).",
+        "✅ Entra en el XI titular (+4.8 pts al Once Ideal sustituyendo a Cajuste (3.97 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (4.3 PPM > 3.97 PPM).",
         "📊 ⭐ Titular Fijo (PPM: 4.3 | Fiabilidad: 95% minutos | Eficiencia: 21.8 pts/M€)",
         "🔥 Dinámica de club: ⚖️ Alto Nivel con Rotaciones Champions (0.95x): 3V 2E 0D - Exigencia máxima y rotaciones frecuentes por Champions League",
         "⚔️ Competencia en club: Compite en [object Object] con Jude Bellingham, Federico Valverde, Eduardo Camavinga... (Nivel: BAJA, Confianza XI: 95%)",
-        "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 5.022.800 € (116.0% VM | Sobreprecio: +16%).",
-        "⛔ Fondos insuficientes: Requiere 6.022.800 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 2.705.988 €."
+        "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 4.936.200 € (114.0% VM | Sobreprecio: +14%).",
+        "⛔ Fondos insuficientes: Requiere 5.936.200 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 2.705.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +5 pts (sustituye a Cajuste). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 5.022.800 € (116.0% VM | Sobreprecio: +16%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +5 pts (sustituye a Cajuste). 💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 4.936.200 € (114.0% VM | Sobreprecio: +14%)."
     },
     {
       "playerId": 3484,
       "name": "Hugo González ",
       "type": "midfielder",
       "price": 740000,
-      "bidAmount": 754800,
-      "maxRationalBid": 754800,
-      "marginPct": 2,
+      "bidAmount": 747400,
+      "maxRationalBid": 747400,
+      "marginPct": 1,
       "band": "DEPTH",
       "expectedPoints": 3,
       "ppm": 3.44,
       "efficiency": 102.3,
-      "upgradePoints": 1.1,
-      "marginalValue": 1.1,
-      "vorp": -48,
-      "vorpPerMatchday": -1.41,
-      "cpmp": 672727,
-      "cpmpSeason": 20000,
+      "upgradePoints": 0.6,
+      "marginalValue": 0.6,
+      "vorp": -46,
+      "vorpPerMatchday": -1.35,
+      "cpmp": 1233333,
+      "cpmpSeason": 37000,
       "replacedPlayer": {
         "playerId": 4161,
         "name": "Cajuste",
@@ -1072,8 +1072,8 @@
           "points": []
         },
         "average": {
-          "grade": "7,0",
-          "points": "6",
+          "grade": "6,9",
+          "points": "5,5",
           "lastXMatchdays": {
             "matchesAmount": 5,
             "grade": "4,4",
@@ -1094,37 +1094,6 @@
           }
         },
         "nextMatches": [
-          {
-            "matchdayNr": 16,
-            "homeClub": {
-              "id": 65,
-              "name": "Málaga",
-              "abbreviation": "mga",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/65"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/65/logo"
-                }
-              }
-            },
-            "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
-              "_links": {
-                "self": {
-                  "href": "https://api.comunio.es/clubs/3"
-                },
-                "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
-                }
-              }
-            },
-            "kickoff": "2026-12-12T18:30:00+01:00",
-            "odds": null
-          },
           {
             "matchdayNr": 17,
             "homeClub": {
@@ -1186,6 +1155,37 @@
             },
             "kickoff": "2027-01-03T18:30:00+01:00",
             "odds": null
+          },
+          {
+            "matchdayNr": 19,
+            "homeClub": {
+              "id": 18,
+              "name": "Valencia",
+              "abbreviation": "val",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/18"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/18/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 65,
+              "name": "Málaga",
+              "abbreviation": "mga",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/65"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/65/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-10T01:00:00+01:00",
+            "odds": null
           }
         ],
         "cards": {
@@ -1194,19 +1194,19 @@
           "red": 0
         },
         "available": true,
-        "expectedPoints": 1.8,
+        "expectedPoints": 2.3,
         "id": 4161,
         "position": "midfielder",
         "points": 0
       },
       "replacedPlayerName": "Cajuste",
-      "replacedPlayerExpectedPoints": 1.8,
-      "strategicScore": 38.4,
+      "replacedPlayerExpectedPoints": 2.3,
+      "strategicScore": 31.7,
       "strategicComponents": {
         "squadUpgrade": {
-          "raw": 36.7,
+          "raw": 20,
           "weight": 0.4,
-          "marginalValue": 1.1
+          "marginalValue": 0.6
         },
         "absoluteQuality": {
           "raw": 57.3,
@@ -1240,15 +1240,15 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+1.1 pts al Once Ideal sustituyendo a Cajuste (4.09 PPM)).",
-        "⚠️ Alerta: El promedio con momentum (3.44 PPM) no supera holgadamente a Cajuste (4.09 PPM).",
+        "✅ Entra en el XI titular (+0.6 pts al Once Ideal sustituyendo a Cajuste (3.97 PPM)).",
+        "⚠️ Alerta: El promedio con momentum (3.44 PPM) no supera holgadamente a Cajuste (3.97 PPM).",
         "📊 ⭐ Titular Fijo (PPM: 3.44 | Fiabilidad: 95% minutos | Eficiencia: 102.3 pts/M€)",
         "🔥 Dinámica de club: ⚽ Alta Producción Ofensiva (1.05x): 3V 0E 2D - Fútbol vistoso con gran generación de ocasiones",
         "⚔️ Competencia en club: Compite en [object Object] con Fran Beltrán, Hugo Sotelo, Damián Rodríguez... (Nivel: BAJA, Confianza XI: 95%)",
-        "⛔ Mejora insuficiente (1.1 < 3 pts) y posición cubierta.",
-        "💰 [Banda: DEPTH] Puja recomendada: 754.800 € (102.0% VM | Sobreprecio: +2%)."
+        "⛔ Mejora insuficiente (0.6 < 3 pts) y posición cubierta.",
+        "💰 [Banda: DEPTH] Puja recomendada: 747.400 € (101.0% VM | Sobreprecio: +1%)."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +1 pts (sustituye a Cajuste). 💰 [Banda: DEPTH] Puja recomendada: 754.800 € (102.0% VM | Sobreprecio: +2%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +1 pts (sustituye a Cajuste). 💰 [Banda: DEPTH] Puja recomendada: 747.400 € (101.0% VM | Sobreprecio: +1%)."
     }
   ],
   "liquiditySuggestions": [
@@ -1277,7 +1277,7 @@
     "remainingMatchdays": 22,
     "seed": 42,
     "racing": {
-      "currentXiExpectedPoints": 50.9,
+      "currentXiExpectedPoints": 51.2,
       "restOfSeasonAggregateExpectedPpm": 35.4,
       "pWin": 0,
       "pTop2": 0,
@@ -1343,7 +1343,7 @@
         "range": "1722 - 1823 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 89.6,
+        "probTop3": 89.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1355,11 +1355,11 @@
         "currentPoints": 712,
         "meanPpm": 44.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1692,
-        "range": "1645 - 1741 pts",
+        "expectedFinalPoints": 1691,
+        "range": "1644 - 1739 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 5.8,
+        "probTop3": 6.1,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1375,7 +1375,7 @@
         "range": "1627 - 1722 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 2.1,
+        "probTop3": 1.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1387,11 +1387,11 @@
         "currentPoints": 699,
         "meanPpm": 43.7,
         "stdDev": 8,
-        "expectedFinalPoints": 1660,
-        "range": "1613 - 1708 pts",
+        "expectedFinalPoints": 1661,
+        "range": "1614 - 1710 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 1.6,
+        "probTop3": 1.4,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1407,7 +1407,7 @@
         "range": "1586 - 1687 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.9,
+        "probTop3": 0.7,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1505,7 +1505,7 @@
         "range": "1722 - 1823 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 89.6,
+        "probTop3": 89.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1517,11 +1517,11 @@
         "currentPoints": 712,
         "meanPpm": 44.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1692,
-        "range": "1645 - 1741 pts",
+        "expectedFinalPoints": 1691,
+        "range": "1644 - 1739 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 5.8,
+        "probTop3": 6.1,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1537,7 +1537,7 @@
         "range": "1627 - 1722 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 2.1,
+        "probTop3": 1.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1549,11 +1549,11 @@
         "currentPoints": 699,
         "meanPpm": 43.7,
         "stdDev": 8,
-        "expectedFinalPoints": 1660,
-        "range": "1613 - 1708 pts",
+        "expectedFinalPoints": 1661,
+        "range": "1614 - 1710 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 1.6,
+        "probTop3": 1.4,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1569,7 +1569,7 @@
         "range": "1586 - 1687 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.9,
+        "probTop3": 0.7,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1625,5 +1625,5 @@
       }
     ]
   },
-  "priorityMovement": "Pujar 1.626.400 € por Diego Rico (defender) para sustituir a Cajuste (Expected XI Delta: +3.1 pts, CPMP: Óptimo)."
+  "priorityMovement": "Pujar 2.235.600 € por Sorloth (striker) para sustituir a Cajuste (Expected XI Delta: +3.2 pts, CPMP: Óptimo)."
 }
