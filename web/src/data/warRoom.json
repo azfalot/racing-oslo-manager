@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T11:02:04.320Z",
+  "timestamp": "2026-12-13T17:02:08.492Z",
   "currentMatchday": 16,
   "confidenceLevel": "HIGH",
   "standings": {
@@ -17,7 +17,7 @@
   },
   "lineup": {
     "formation": "3-5-2",
-    "expectedPoints": 51.9,
+    "expectedPoints": 52.5,
     "starterCount": 11,
     "starterRisks": [
       {
@@ -168,23 +168,23 @@
       "position": "midfielder",
       "price": 1450000,
       "expectedPoints": 2.3,
-      "vorp": -11,
-      "vorpPerMatchday": -0.32,
-      "replacementPpm": 3.4,
+      "vorp": -10,
+      "vorpPerMatchday": -0.29,
+      "replacementPpm": 3.37,
       "upgradeGap": 3.2,
-      "urgencyScore": 20.5
+      "urgencyScore": 20.2
     },
     {
       "playerId": 3553,
       "name": "Johnny Cardoso",
       "position": "midfielder",
       "price": 1750000,
-      "expectedPoints": 3.6,
-      "vorp": -11,
-      "vorpPerMatchday": -0.32,
-      "replacementPpm": 3.4,
-      "upgradeGap": 1.9,
-      "urgencyScore": 19.6
+      "expectedPoints": 3.5,
+      "vorp": -10,
+      "vorpPerMatchday": -0.29,
+      "replacementPpm": 3.37,
+      "upgradeGap": 2,
+      "urgencyScore": 19.4
     },
     {
       "playerId": 1876,
@@ -192,11 +192,11 @@
       "position": "midfielder",
       "price": 2100000,
       "expectedPoints": 4.6,
-      "vorp": 1,
-      "vorpPerMatchday": 0.03,
-      "replacementPpm": 3.4,
+      "vorp": 2,
+      "vorpPerMatchday": 0.06,
+      "replacementPpm": 3.37,
       "upgradeGap": 0.9,
-      "urgencyScore": 15.3
+      "urgencyScore": 15
     }
   ],
   "depthAnalysis": {
@@ -218,14 +218,14 @@
       "marginPct": 16,
       "band": "ELITE_LEAGUE_WINNER",
       "expectedPoints": 8,
-      "ppm": 5.64,
-      "efficiency": 17.2,
-      "upgradePoints": 5.4,
-      "marginalValue": 5.4,
+      "ppm": 5.59,
+      "efficiency": 17,
+      "upgradePoints": 5.3,
+      "marginalValue": 5.3,
       "vorp": 110,
       "vorpPerMatchday": 3.24,
-      "cpmp": 1337037,
-      "cpmpSeason": 39239,
+      "cpmp": 1362264,
+      "cpmpSeason": 40111,
       "replacedPlayer": {
         "playerId": 4161,
         "name": "Cajuste",
@@ -367,17 +367,17 @@
       },
       "replacedPlayerName": "Cajuste",
       "replacedPlayerExpectedPoints": 2.3,
-      "strategicScore": 65.3,
+      "strategicScore": 65.1,
       "strategicComponents": {
         "squadUpgrade": {
           "raw": 100,
           "weight": 0.4,
-          "marginalValue": 5.4
+          "marginalValue": 5.3
         },
         "absoluteQuality": {
-          "raw": 94,
+          "raw": 93.2,
           "weight": 0.2,
-          "ppm": 5.64
+          "ppm": 5.59
         },
         "positionNeed": {
           "raw": 5,
@@ -385,9 +385,9 @@
           "detail": "4 disponibles. Posición bien cubierta."
         },
         "marketOpportunity": {
-          "raw": 43,
+          "raw": 42.5,
           "weight": 0.1,
-          "efficiency": 17.2
+          "efficiency": 17
         },
         "rivalPressure": {
           "raw": 20,
@@ -406,9 +406,9 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+5.4 pts al Once Ideal sustituyendo a Cajuste (3.97 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (5.64 PPM > 3.97 PPM).",
-        "📊 ⭐ Titular Fijo (PPM: 5.64 | Fiabilidad: 95% minutos | Eficiencia: 17.2 pts/M€)",
+        "✅ Entra en el XI titular (+5.3 pts al Once Ideal sustituyendo a Cajuste (3.97 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (5.59 PPM > 3.97 PPM).",
+        "📊 ⭐ Titular Fijo (PPM: 5.59 | Fiabilidad: 95% minutos | Eficiencia: 17 pts/M€)",
         "🔥 Dinámica de club: ⚖️ Competitivo / Desgaste Europa League (1.02x): 3V 1E 1D - Fuerte pero con calendario apretado en Europa",
         "🎯 Balón parado: 🎯 2º Tirador Penaltis (+0.2 PPM bonus).",
         "⚔️ Competencia en club: Compite en [object Object] con Nico Williams, Gorka Guruzeta, Álvaro Djaló... (Nivel: BAJA, Confianza XI: 95%)",
@@ -636,12 +636,12 @@
       "marginPct": 7,
       "band": "CLEAR_UPGRADE",
       "expectedPoints": 4,
-      "ppm": 4.15,
-      "efficiency": 41.1,
+      "ppm": 4.13,
+      "efficiency": 40.9,
       "upgradePoints": 2.9,
       "marginalValue": 2.9,
-      "vorp": -11,
-      "vorpPerMatchday": -0.32,
+      "vorp": -10,
+      "vorpPerMatchday": -0.29,
       "cpmp": 765517,
       "cpmpSeason": 22424,
       "replacedPlayer": {
@@ -785,7 +785,7 @@
       },
       "replacedPlayerName": "Cajuste",
       "replacedPlayerExpectedPoints": 2.3,
-      "strategicScore": 63.5,
+      "strategicScore": 63.4,
       "strategicComponents": {
         "squadUpgrade": {
           "raw": 96.7,
@@ -793,9 +793,9 @@
           "marginalValue": 2.9
         },
         "absoluteQuality": {
-          "raw": 69.2,
+          "raw": 68.8,
           "weight": 0.2,
-          "ppm": 4.15
+          "ppm": 4.13
         },
         "positionNeed": {
           "raw": 5,
@@ -805,7 +805,7 @@
         "marketOpportunity": {
           "raw": 100,
           "weight": 0.1,
-          "efficiency": 41.1
+          "efficiency": 40.9
         },
         "rivalPressure": {
           "raw": 20,
@@ -825,8 +825,8 @@
       "requiresSaleFirst": true,
       "reasoning": [
         "✅ Entra en el XI titular (+2.9 pts al Once Ideal sustituyendo a Cajuste (3.97 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (4.15 PPM > 3.97 PPM).",
-        "📊 ⭐ Titular Fijo (PPM: 4.15 | Fiabilidad: 95% minutos | Eficiencia: 41.1 pts/M€)",
+        "🚀 Supera el promedio con momentum del titular actual (4.13 PPM > 3.97 PPM).",
+        "📊 ⭐ Titular Fijo (PPM: 4.13 | Fiabilidad: 95% minutos | Eficiencia: 40.9 pts/M€)",
         "🔥 Dinámica de club: 🛡️ En Racha Positiva / Invictos (1.06x): 3V 2E 0D - Solidez defensiva y plantilla profunda",
         "⚔️ Competencia en club: Compite en [object Object] con Rodrigo De Paul, Koke, Conor Gallagher... (Nivel: BAJA, Confianza XI: 95%)",
         "💰 [Banda: CLEAR_UPGRADE] Puja recomendada: 2.375.400 € (107.0% VM | Sobreprecio: +7%).",
@@ -1277,7 +1277,7 @@
     "remainingMatchdays": 22,
     "seed": 42,
     "racing": {
-      "currentXiExpectedPoints": 51.9,
+      "currentXiExpectedPoints": 52.5,
       "restOfSeasonAggregateExpectedPpm": 35.4,
       "pWin": 0,
       "pTop2": 0,
@@ -1343,7 +1343,7 @@
         "range": "1722 - 1823 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 89.9,
+        "probTop3": 89.6,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1355,11 +1355,11 @@
         "currentPoints": 712,
         "meanPpm": 44.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1691,
-        "range": "1644 - 1739 pts",
+        "expectedFinalPoints": 1692,
+        "range": "1645 - 1741 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 6.1,
+        "probTop3": 5.8,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1375,7 +1375,7 @@
         "range": "1627 - 1722 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 1.9,
+        "probTop3": 2.1,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1387,11 +1387,11 @@
         "currentPoints": 699,
         "meanPpm": 43.7,
         "stdDev": 8,
-        "expectedFinalPoints": 1661,
-        "range": "1614 - 1710 pts",
+        "expectedFinalPoints": 1660,
+        "range": "1613 - 1708 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 1.4,
+        "probTop3": 1.6,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1407,7 +1407,7 @@
         "range": "1586 - 1687 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.7,
+        "probTop3": 0.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1505,7 +1505,7 @@
         "range": "1722 - 1823 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 89.9,
+        "probTop3": 89.6,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1517,11 +1517,11 @@
         "currentPoints": 712,
         "meanPpm": 44.5,
         "stdDev": 8,
-        "expectedFinalPoints": 1691,
-        "range": "1644 - 1739 pts",
+        "expectedFinalPoints": 1692,
+        "range": "1645 - 1741 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 6.1,
+        "probTop3": 5.8,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1537,7 +1537,7 @@
         "range": "1627 - 1722 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 1.9,
+        "probTop3": 2.1,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1549,11 +1549,11 @@
         "currentPoints": 699,
         "meanPpm": 43.7,
         "stdDev": 8,
-        "expectedFinalPoints": 1661,
-        "range": "1614 - 1710 pts",
+        "expectedFinalPoints": 1660,
+        "range": "1613 - 1708 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 1.4,
+        "probTop3": 1.6,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1569,7 +1569,7 @@
         "range": "1586 - 1687 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.7,
+        "probTop3": 0.9,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1625,5 +1625,5 @@
       }
     ]
   },
-  "priorityMovement": "Pujar 8.375.200 € por Iñaki Williams (striker) para sustituir a Cajuste (Expected XI Delta: +5.4 pts, CPMP: Óptimo)."
+  "priorityMovement": "Pujar 8.375.200 € por Iñaki Williams (striker) para sustituir a Cajuste (Expected XI Delta: +5.3 pts, CPMP: Óptimo)."
 }
