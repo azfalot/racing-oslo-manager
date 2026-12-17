@@ -1314,7 +1314,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:52.121Z"
+      "lastUpdated": "2026-12-17T11:01:51.819Z"
     },
     "speculation": {
       "score": 98,
@@ -6192,22 +6192,23 @@
     "crest": "/media/crests/puente_avios.svg",
     "pos": 2,
     "points": 861,
-    "squadValue": 61110000,
-    "playerCount": 15,
-    "financialHealth": "Apalancado / Saldo Negativo (-0.35M €)",
-    "debtAlert": "Saldo en descubierto (-0.35M €). Consume el 2.3% del límite de crédito permitido (15.28M €). Exige ventas antes de puntuar.",
+    "squadValue": 60950000,
+    "playerCount": 14,
+    "financialHealth": "Apalancado / Saldo Negativo (-0.18M €)",
+    "debtAlert": "Saldo en descubierto (-0.18M €). Consume el 1.2% del límite de crédito permitido (15.24M €). Exige ventas antes de puntuar.",
     "projectedScore": 65,
     "formation": "3-5-2",
     "tacticDescription": "Estructura 3-5-2 orientada a maximizar 65 puntos según plantilla disponible.",
     "strengths": [
       "2º en la clasificación general con 861 puntos acumulados (287.0 pts/jornada).",
-      "Patrimonio de plantilla consolidado en Primera (61.11M €).",
+      "Patrimonio de plantilla consolidado en Primera (60.95M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
-      "Tensión de tesorería: Saldo negativo de -0.35M € que obliga a vender piezas."
+      "Línea defensiva con bajo valor de mercado o margen de mejora en solidez.",
+      "Tensión de tesorería: Saldo negativo de -0.18M € que obliga a vender piezas."
     ],
     "tacticalAlerts": [
       {
@@ -6230,29 +6231,29 @@
         "name": "Javi Galán",
         "pos": "Defensa",
         "price": 1460000,
-        "reason": "Oportunidad de mercado (1.46M € · 56 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
+        "reason": "Zaguero de jerarquía (1.46M €) para blindar la línea defensiva y evitar bajas puntuaciones atrás."
       },
       {
-        "name": "Canales",
-        "pos": "Centrocampista",
-        "price": 4720000,
-        "reason": "Pieza competitiva en el mercado (4.72M €) adaptable al esquema 3-5-2."
+        "name": "Sergio Herrera",
+        "pos": "Portero",
+        "price": 1680000,
+        "reason": "Oportunidad de mercado (1.68M € · 53 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
       }
     ],
     "marketBalance": {
       "clubName": "Puente Avios FC",
-      "realizedGainsEUR": 7087469,
-      "realizedLossesEUR": 25135687,
-      "netRealizedBalanceEUR": -18048218,
-      "profitableTradesCount": 28,
+      "realizedGainsEUR": 7107049,
+      "realizedLossesEUR": 24992667,
+      "netRealizedBalanceEUR": -17885618,
+      "profitableTradesCount": 29,
       "totalClosedTradesCount": 44,
-      "historicalSuccessRatePct": 64,
+      "historicalSuccessRatePct": 66,
       "totalLatentGainsEUR": 7731999,
-      "totalLatentLossesEUR": 8711059,
-      "netLatentBalanceEUR": -979060,
+      "totalLatentLossesEUR": 8550039,
+      "netLatentBalanceEUR": -818040,
       "healthLabel": "AJUSTES & DEUDA",
       "healthBadgeColor": "amber",
-      "healthSummary": "Ha asumido minusvalías netas en el mercado (-18.048.218 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
+      "healthSummary": "Ha asumido minusvalías netas en el mercado (-17.885.618 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
       "closedOperations": [
         {
           "playerName": "Brugui",
@@ -6379,6 +6380,15 @@
           "roiPct": 3.5,
           "isProfit": true,
           "sellDate": "2026-11-27T04:33:20+01:00"
+        },
+        {
+          "playerName": "Odriozola",
+          "buyPrice": 321020,
+          "sellPrice": 340600,
+          "diff": 19580,
+          "roiPct": 6.1,
+          "isProfit": true,
+          "sellDate": "2026-12-17T04:33:24+01:00"
         },
         {
           "playerName": "Víctor García",
@@ -6561,15 +6571,6 @@
           "sellDate": "2026-12-11T04:33:20+01:00"
         },
         {
-          "playerName": "Odriozola",
-          "buyPrice": 321020,
-          "sellPrice": 178000,
-          "diff": -143020,
-          "roiPct": -44.6,
-          "isProfit": false,
-          "sellDate": "2026-11-17T04:30:59+01:00"
-        },
-        {
           "playerName": "Emil Audero",
           "buyPrice": 1542000,
           "sellPrice": 1299200,
@@ -6716,15 +6717,6 @@
           "isProfit": false
         },
         {
-          "playerName": "Odriozola",
-          "position": "defender",
-          "buyPrice": 321020,
-          "currentVM": 160000,
-          "latentDiff": -161020,
-          "latentRoiPct": -50.2,
-          "isProfit": false
-        },
-        {
           "playerName": "Sivera",
           "position": "keeper",
           "buyPrice": 3100000,
@@ -6779,7 +6771,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:53.525Z"
+      "lastUpdated": "2026-12-17T11:01:53.258Z"
     },
     "speculation": {
       "score": 98,
@@ -6788,14 +6780,14 @@
       "overbidRate": "+13.1%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 125212758,
-      "totalReceived": 96255200,
+      "totalReceived": 96417800,
       "purchasesCount": 60,
-      "salesCount": 60,
-      "estimatedCash": -347558,
+      "salesCount": 61,
+      "estimatedCash": -184958,
       "prizesEarned": 8610000,
-      "maxCreditLimit": 15277500,
-      "netWealth": 60762442,
-      "analysis": "Operativa histórica de 60 compras (125.2M €) y 60 ventas (96.3M €). Dinero total rotado: 221.5M € con sobrepuja media de +13.1%."
+      "maxCreditLimit": 15237500,
+      "netWealth": 60765042,
+      "analysis": "Operativa histórica de 60 compras (125.2M €) y 61 ventas (96.4M €). Dinero total rotado: 221.6M € con sobrepuja media de +13.1%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -8468,6 +8460,20 @@
           "seller": "Puente Avios FC",
           "buyer": "Computer",
           "date": "2026-12-11T04:33:20+01:00"
+        },
+        {
+          "playerName": "Odriozola",
+          "price": 162600,
+          "marketValue": 162600,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Computer",
+          "date": "2026-12-17T04:33:24+01:00"
         }
       ]
     },
@@ -8676,22 +8682,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3796.png"
-      },
-      {
-        "id": 2350,
-        "name": "Odriozola",
-        "position": "defender",
-        "price": 160000,
-        "points": 0,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/2350.png"
       },
       {
         "id": 4011,
@@ -9060,7 +9050,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:52.829Z"
+      "lastUpdated": "2026-12-17T11:01:52.522Z"
     },
     "speculation": {
       "score": 98,
@@ -10709,7 +10699,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:53.854Z"
+      "lastUpdated": "2026-12-17T11:01:53.669Z"
     },
     "speculation": {
       "score": 98,
@@ -12876,7 +12866,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:54.594Z"
+      "lastUpdated": "2026-12-17T11:01:54.363Z"
     },
     "speculation": {
       "score": 98,
@@ -14501,7 +14491,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:52.460Z"
+      "lastUpdated": "2026-12-17T11:01:52.173Z"
     },
     "speculation": {
       "score": 98,
@@ -15829,7 +15819,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:53.156Z"
+      "lastUpdated": "2026-12-17T11:01:52.883Z"
     },
     "speculation": {
       "score": 81,
@@ -16567,45 +16557,44 @@
     "crest": "/media/crest.jpg",
     "pos": 8,
     "points": 624,
-    "squadValue": 57300000,
-    "playerCount": 13,
-    "financialHealth": "Saneado / Alta Liquidez (+26.24M € en Caja)",
-    "debtAlert": "Excelente remanente de liquidez (+26.24M €) y solvencia plena para acudir a subastas sin deuda.",
-    "projectedScore": 59,
-    "formation": "3-4-3",
-    "tacticDescription": "Estructura 3-4-3 orientada a maximizar 59 puntos según plantilla disponible.",
+    "squadValue": 52760000,
+    "playerCount": 11,
+    "financialHealth": "Saneado / Alta Liquidez (+30.74M € en Caja)",
+    "debtAlert": "Excelente remanente de liquidez (+30.74M €) y solvencia plena para acudir a subastas sin deuda.",
+    "projectedScore": 55,
+    "formation": "3-5-2",
+    "tacticDescription": "Estructura 3-5-2 orientada a maximizar 55 puntos según plantilla disponible.",
     "strengths": [
-      "Patrimonio de plantilla consolidado en Primera (57.30M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
+      "Plantilla corta (11 jugadores) con escaso fondo de armario ante rotaciones.",
       "Línea defensiva con bajo valor de mercado o margen de mejora en solidez."
     ],
     "tacticalAlerts": [
       {
-        "type": "suboptimal",
-        "badge": "⚠️ Banquillo Desperdiciado",
-        "player": "Tete Morente",
-        "position": "midfielder",
-        "title": "Rendimiento en Reserva",
-        "description": "Tiene a Tete Morente (53 pts) en el banquillo mientras alinea a Pere Milla (34 pts).",
-        "action": "Valorar permuta táctica dando entrada a Tete Morente de inicio."
+        "type": "success",
+        "badge": "✅ Once Saneado",
+        "player": "Alineación Óptima",
+        "title": "Sin Bajas ni Riesgos Críticos",
+        "description": "Todos los futbolistas del 11 titular están activos, disponibles y en plenitud para la jornada.",
+        "action": "Mantener la estructura táctica establecida."
       }
     ],
     "recommendations": [
+      {
+        "name": "Bisiwu",
+        "pos": "Delantero",
+        "price": 680000,
+        "reason": "Refuerzo de ataque (0.68M €) para potenciar la pegada goleadora y elevar el promedio de puntos del equipo."
+      },
       {
         "name": "Javi Galán",
         "pos": "Defensa",
         "price": 1460000,
         "reason": "Zaguero de jerarquía (1.46M €) para blindar la línea defensiva y evitar bajas puntuaciones atrás."
-      },
-      {
-        "name": "Sergio Herrera",
-        "pos": "Portero",
-        "price": 1680000,
-        "reason": "Alternativa para la portería (1.68M €) para asegurar titularidad y rotación fiable."
       },
       {
         "name": "Canales",
@@ -16630,7 +16619,7 @@
       "healthSummary": "Mantiene su bloque de fichajes en cartera (0 jugadores adquiridos) sin ventas cerradas en el histórico.",
       "closedOperations": [],
       "latentTrades": [],
-      "lastUpdated": "2026-12-17T07:31:54.234Z"
+      "lastUpdated": "2026-12-17T11:01:54.039Z"
     },
     "speculation": {
       "score": 8,
@@ -16639,14 +16628,14 @@
       "overbidRate": "+0.0%",
       "riskLevel": "Bajo Riesgo (Solvente)",
       "totalSpent": 0,
-      "totalReceived": 0,
+      "totalReceived": 4504100,
       "purchasesCount": 0,
-      "salesCount": 0,
-      "estimatedCash": 26240000,
+      "salesCount": 2,
+      "estimatedCash": 30744100,
       "prizesEarned": 6240000,
-      "maxCreditLimit": 14325000,
-      "netWealth": 83540000,
-      "analysis": "Operativa histórica de 0 compras (0.0M €) y 0 ventas (0.0M €). Dinero total rotado: 0.0M € con sobrepuja media de +0.0%."
+      "maxCreditLimit": 13190000,
+      "netWealth": 83504100,
+      "analysis": "Operativa histórica de 0 compras (0.0M €) y 2 ventas (4.5M €). Dinero total rotado: 4.5M € con sobrepuja media de +0.0%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -16670,7 +16659,36 @@
     },
     "transfersHistory": {
       "purchases": [],
-      "sales": []
+      "sales": [
+        {
+          "playerName": "Oluwaseyi",
+          "price": 2797200,
+          "marketValue": 2797200,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Kaioshini F.C",
+          "buyer": "Computer",
+          "date": "2026-12-17T04:33:24+01:00"
+        },
+        {
+          "playerName": "Pere Milla",
+          "price": 1706900,
+          "marketValue": 1706900,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Kaioshini F.C",
+          "buyer": "Computer",
+          "date": "2026-12-17T04:33:24+01:00"
+        }
+      ]
     },
     "starters": [
       {
@@ -16776,23 +16794,6 @@
         "image": "/media/players/3979.png"
       },
       {
-        "id": 2408,
-        "name": "Pere Milla",
-        "position": "midfielder",
-        "price": 1740000,
-        "points": 34,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/2408.png"
-      },
-      {
         "id": 3223,
         "name": "Luismi Cruz",
         "position": "midfielder",
@@ -16808,6 +16809,40 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3223.png"
+      },
+      {
+        "id": 3001,
+        "name": "Tete Morente",
+        "position": "midfielder",
+        "price": 910000,
+        "points": 53,
+        "expectedPoints": 2,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3001.png"
+      },
+      {
+        "id": 3655,
+        "name": "Peque",
+        "position": "midfielder",
+        "price": 880000,
+        "points": 38,
+        "expectedPoints": 2,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3655.png"
       },
       {
         "id": 2161,
@@ -16842,59 +16877,9 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/2808.png"
-      },
-      {
-        "id": 3924,
-        "name": "Oluwaseyi",
-        "position": "striker",
-        "price": 2800000,
-        "points": 34,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3924.png"
       }
     ],
-    "bench": [
-      {
-        "id": 3001,
-        "name": "Tete Morente",
-        "position": "midfielder",
-        "price": 910000,
-        "points": 53,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3001.png"
-      },
-      {
-        "id": 3655,
-        "name": "Peque",
-        "position": "midfielder",
-        "price": 880000,
-        "points": 38,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3655.png"
-      }
-    ],
+    "bench": [],
     "isMe": false
   },
   {
@@ -17471,7 +17456,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:54.959Z"
+      "lastUpdated": "2026-12-17T11:01:54.747Z"
     },
     "speculation": {
       "score": 98,
@@ -19474,7 +19459,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-17T07:31:55.348Z"
+      "lastUpdated": "2026-12-17T11:01:55.175Z"
     },
     "speculation": {
       "score": 68,
