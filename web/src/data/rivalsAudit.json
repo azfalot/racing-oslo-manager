@@ -1305,7 +1305,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:27.743Z"
+      "lastUpdated": "2026-12-18T11:01:29.827Z"
     },
     "speculation": {
       "score": 98,
@@ -6181,22 +6181,23 @@
     "crest": "/media/crests/puente_avios.svg",
     "pos": 2,
     "points": 861,
-    "squadValue": 63430000,
-    "playerCount": 16,
-    "financialHealth": "Apalancado / Saldo Negativo (-3.30M €)",
-    "debtAlert": "Saldo en descubierto (-3.30M €). Consume el 20.8% del límite de crédito permitido (15.86M €). Exige ventas antes de puntuar.",
+    "squadValue": 61570000,
+    "playerCount": 14,
+    "financialHealth": "Apalancado / Saldo Negativo (-1.43M €)",
+    "debtAlert": "Saldo en descubierto (-1.43M €). Consume el 9.3% del límite de crédito permitido (15.39M €). Exige ventas antes de puntuar.",
     "projectedScore": 68,
     "formation": "3-5-2",
     "tacticDescription": "Estructura 3-5-2 orientada a maximizar 68 puntos según plantilla disponible.",
     "strengths": [
       "2º en la clasificación general con 861 puntos acumulados (287.0 pts/jornada).",
-      "Patrimonio de plantilla consolidado en Primera (63.43M €).",
+      "Patrimonio de plantilla consolidado en Primera (61.57M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
-      "Tensión de tesorería: Saldo negativo de -3.30M € que obliga a vender piezas."
+      "Línea defensiva con bajo valor de mercado o margen de mejora en solidez.",
+      "Tensión de tesorería: Saldo negativo de -1.43M € que obliga a vender piezas."
     ],
     "tacticalAlerts": [
       {
@@ -6216,32 +6217,32 @@
         "reason": "Refuerzo de ataque (0.68M €) para potenciar la pegada goleadora y elevar el promedio de puntos del equipo."
       },
       {
+        "name": "Unai Núñez",
+        "pos": "Defensa",
+        "price": 320000,
+        "reason": "Zaguero de jerarquía (0.32M €) para blindar la línea defensiva y evitar bajas puntuaciones atrás."
+      },
+      {
         "name": "Guridi",
         "pos": "Centrocampista",
         "price": 550000,
         "reason": "Oportunidad de mercado (0.55M € · 36 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
-      },
-      {
-        "name": "Pau Cubarsí",
-        "pos": "Defensa",
-        "price": 8570000,
-        "reason": "Pieza competitiva en el mercado (8.57M €) adaptable al esquema 3-5-2."
       }
     ],
     "marketBalance": {
       "clubName": "Puente Avios FC",
-      "realizedGainsEUR": 7107049,
-      "realizedLossesEUR": 24992667,
-      "netRealizedBalanceEUR": -17885618,
-      "profitableTradesCount": 29,
-      "totalClosedTradesCount": 44,
-      "historicalSuccessRatePct": 66,
-      "totalLatentGainsEUR": 7071999,
-      "totalLatentLossesEUR": 8360039,
-      "netLatentBalanceEUR": -1288040,
+      "realizedGainsEUR": 7580649,
+      "realizedLossesEUR": 24997767,
+      "netRealizedBalanceEUR": -17417118,
+      "profitableTradesCount": 30,
+      "totalClosedTradesCount": 46,
+      "historicalSuccessRatePct": 65,
+      "totalLatentGainsEUR": 6611999,
+      "totalLatentLossesEUR": 8350039,
+      "netLatentBalanceEUR": -1738040,
       "healthLabel": "AJUSTES & DEUDA",
       "healthBadgeColor": "amber",
-      "healthSummary": "Ha asumido minusvalías netas en el mercado (-17.885.618 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
+      "healthSummary": "Ha asumido minusvalías netas en el mercado (-17.417.118 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
       "closedOperations": [
         {
           "playerName": "Brugui",
@@ -6278,6 +6279,15 @@
           "roiPct": 30.6,
           "isProfit": true,
           "sellDate": "2026-11-11T04:30:59+01:00"
+        },
+        {
+          "playerName": "Javi Morcillo",
+          "buyPrice": 1050000,
+          "sellPrice": 1523600,
+          "diff": 473600,
+          "roiPct": 45.1,
+          "isProfit": true,
+          "sellDate": "2026-12-18T04:31:47+01:00"
         },
         {
           "playerName": "Gonzalo Villar",
@@ -6505,6 +6515,15 @@
           "sellDate": "2026-11-15T04:30:33+01:00"
         },
         {
+          "playerName": "Íñigo Arguibide",
+          "buyPrice": 360000,
+          "sellPrice": 354900,
+          "diff": -5100,
+          "roiPct": -1.4,
+          "isProfit": false,
+          "sellDate": "2026-12-18T04:31:47+01:00"
+        },
+        {
           "playerName": "Lucas Torró",
           "buyPrice": 710005,
           "sellPrice": 684100,
@@ -6669,15 +6688,6 @@
           "isProfit": true
         },
         {
-          "playerName": "Javi Morcillo",
-          "position": "midfielder",
-          "buyPrice": 1050000,
-          "currentVM": 1510000,
-          "latentDiff": 460000,
-          "latentRoiPct": 43.8,
-          "isProfit": true
-        },
-        {
           "playerName": "Adrián Rodríguez",
           "position": "keeper",
           "buyPrice": 160001,
@@ -6703,15 +6713,6 @@
           "latentDiff": 60000,
           "latentRoiPct": 4,
           "isProfit": true
-        },
-        {
-          "playerName": "Íñigo Arguibide",
-          "position": "defender",
-          "buyPrice": 360000,
-          "currentVM": 350000,
-          "latentDiff": -10000,
-          "latentRoiPct": -2.8,
-          "isProfit": false
         },
         {
           "playerName": "Mario Martín",
@@ -6777,7 +6778,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:29.122Z"
+      "lastUpdated": "2026-12-18T11:01:31.273Z"
     },
     "speculation": {
       "score": 98,
@@ -6786,14 +6787,14 @@
       "overbidRate": "+12.8%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 128332758,
-      "totalReceived": 96417800,
+      "totalReceived": 98296300,
       "purchasesCount": 62,
-      "salesCount": 61,
-      "estimatedCash": -3304958,
+      "salesCount": 63,
+      "estimatedCash": -1426458,
       "prizesEarned": 8610000,
-      "maxCreditLimit": 15857500,
-      "netWealth": 60125042,
-      "analysis": "Operativa histórica de 62 compras (128.3M €) y 61 ventas (96.4M €). Dinero total rotado: 224.8M € con sobrepuja media de +12.8%."
+      "maxCreditLimit": 15392500,
+      "netWealth": 60143542,
+      "analysis": "Operativa histórica de 62 compras (128.3M €) y 63 ventas (98.3M €). Dinero total rotado: 226.6M € con sobrepuja media de +12.8%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -8508,6 +8509,34 @@
           "seller": "Puente Avios FC",
           "buyer": "Computer",
           "date": "2026-12-17T04:33:24+01:00"
+        },
+        {
+          "playerName": "Íñigo Arguibide",
+          "price": 354900,
+          "marketValue": 354900,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Computer",
+          "date": "2026-12-18T04:31:47+01:00"
+        },
+        {
+          "playerName": "Javi Morcillo",
+          "price": 1523600,
+          "marketValue": 1523600,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Computer",
+          "date": "2026-12-18T04:31:47+01:00"
         }
       ]
     },
@@ -8732,38 +8761,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3796.png"
-      },
-      {
-        "id": 3597,
-        "name": "Íñigo Arguibide",
-        "position": "defender",
-        "price": 350000,
-        "points": 28,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3597.png"
-      },
-      {
-        "id": 4011,
-        "name": "Javi Morcillo",
-        "position": "midfielder",
-        "price": 1510000,
-        "points": 61,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/4011.png"
       },
       {
         "id": 3400,
@@ -9116,7 +9113,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:28.452Z"
+      "lastUpdated": "2026-12-18T11:01:30.516Z"
     },
     "speculation": {
       "score": 98,
@@ -10774,7 +10771,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:29.492Z"
+      "lastUpdated": "2026-12-18T11:01:31.630Z"
     },
     "speculation": {
       "score": 98,
@@ -12979,7 +12976,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:30.214Z"
+      "lastUpdated": "2026-12-18T11:01:32.323Z"
     },
     "speculation": {
       "score": 98,
@@ -14634,7 +14631,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:28.132Z"
+      "lastUpdated": "2026-12-18T11:01:30.167Z"
     },
     "speculation": {
       "score": 98,
@@ -15746,10 +15743,10 @@
     "crest": "/media/crests/amigos_de_nin.svg",
     "pos": 7,
     "points": 731,
-    "squadValue": 41010000,
-    "playerCount": 12,
-    "financialHealth": "Saneado / Alta Liquidez (+3.86M € en Caja)",
-    "debtAlert": "Excelente remanente de liquidez (+3.86M €) y solvencia plena para acudir a subastas sin deuda.",
+    "squadValue": 40560000,
+    "playerCount": 11,
+    "financialHealth": "Saneado / Alta Liquidez (+4.32M € en Caja)",
+    "debtAlert": "Excelente remanente de liquidez (+4.32M €) y solvencia plena para acudir a subastas sin deuda.",
     "projectedScore": 56,
     "formation": "4-3-3",
     "tacticDescription": "Estructura 4-3-3 orientada a maximizar 56 puntos según plantilla disponible.",
@@ -15759,7 +15756,7 @@
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
-      "Plantilla corta (12 jugadores) con escaso fondo de armario ante rotaciones."
+      "Plantilla corta (11 jugadores) con escaso fondo de armario ante rotaciones."
     ],
     "tacticalAlerts": [
       {
@@ -15779,32 +15776,32 @@
         "reason": "Centrocampista con llegada (0.55M €) para asociarse con Pape Gueye y dominar la posesión."
       },
       {
-        "name": "Unai Núñez",
-        "pos": "Defensa",
-        "price": 320000,
-        "reason": "Oportunidad de mercado (0.32M € · 33 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
-      },
-      {
         "name": "Pau Cubarsí",
         "pos": "Defensa",
         "price": 8570000,
-        "reason": "Pieza competitiva en el mercado (8.57M €) adaptable al esquema 4-3-3."
+        "reason": "Oportunidad de mercado (8.57M € · 93 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
+      },
+      {
+        "name": "Yuri Berchiche",
+        "pos": "Defensa",
+        "price": 4300000,
+        "reason": "Pieza competitiva en el mercado (4.30M €) adaptable al esquema 4-3-3."
       }
     ],
     "marketBalance": {
       "clubName": "Amigos de NIN",
       "realizedGainsEUR": 1048200,
-      "realizedLossesEUR": 7269905,
-      "netRealizedBalanceEUR": -6221705,
+      "realizedLossesEUR": 9012305,
+      "netRealizedBalanceEUR": -7964105,
       "profitableTradesCount": 1,
-      "totalClosedTradesCount": 7,
-      "historicalSuccessRatePct": 14,
+      "totalClosedTradesCount": 8,
+      "historicalSuccessRatePct": 13,
       "totalLatentGainsEUR": 325000,
-      "totalLatentLossesEUR": 13348017,
-      "netLatentBalanceEUR": -13023017,
+      "totalLatentLossesEUR": 11593017,
+      "netLatentBalanceEUR": -11268017,
       "healthLabel": "AJUSTES & DEUDA",
       "healthBadgeColor": "amber",
-      "healthSummary": "Ha asumido minusvalías netas en el mercado (-6.221.705 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
+      "healthSummary": "Ha asumido minusvalías netas en el mercado (-7.964.105 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
       "closedOperations": [
         {
           "playerName": "Buchanan",
@@ -15841,6 +15838,15 @@
           "roiPct": -13.9,
           "isProfit": false,
           "sellDate": "2026-09-18T04:36:56+02:00"
+        },
+        {
+          "playerName": "Abel Bretones",
+          "buyPrice": 2205000,
+          "sellPrice": 462600,
+          "diff": -1742400,
+          "roiPct": -79,
+          "isProfit": false,
+          "sellDate": "2026-12-18T04:31:47+01:00"
         },
         {
           "playerName": "Juan Carlos Arana",
@@ -15926,15 +15932,6 @@
           "isProfit": false
         },
         {
-          "playerName": "Abel Bretones",
-          "position": "defender",
-          "buyPrice": 2205000,
-          "currentVM": 450000,
-          "latentDiff": -1755000,
-          "latentRoiPct": -79.6,
-          "isProfit": false
-        },
-        {
           "playerName": "Amatucci",
           "position": "midfielder",
           "buyPrice": 4125000,
@@ -15962,23 +15959,23 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:28.765Z"
+      "lastUpdated": "2026-12-18T11:01:30.869Z"
     },
     "speculation": {
-      "score": 81,
+      "score": 82,
       "badge": "🦈 Tiburón / Hiper-Trader",
       "badgeColor": "#ef4444",
       "overbidRate": "+13.4%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 65178422,
-      "totalReceived": 41724810,
+      "totalReceived": 42187410,
       "purchasesCount": 17,
-      "salesCount": 20,
-      "estimatedCash": 3856388,
+      "salesCount": 21,
+      "estimatedCash": 4318988,
       "prizesEarned": 7310000,
-      "maxCreditLimit": 10252500,
-      "netWealth": 44866388,
-      "analysis": "Operativa histórica de 17 compras (65.2M €) y 20 ventas (41.7M €). Dinero total rotado: 106.9M € con sobrepuja media de +13.4%."
+      "maxCreditLimit": 10140000,
+      "netWealth": 44878988,
+      "analysis": "Operativa histórica de 17 compras (65.2M €) y 21 ventas (42.2M €). Dinero total rotado: 107.4M € con sobrepuja media de +13.4%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -16481,6 +16478,20 @@
           "seller": "Amigos de NIN",
           "buyer": "Computer",
           "date": "2026-12-12T04:31:34+01:00"
+        },
+        {
+          "playerName": "Abel Bretones",
+          "price": 462600,
+          "marketValue": 462600,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Amigos de NIN",
+          "buyer": "Computer",
+          "date": "2026-12-18T04:31:47+01:00"
         }
       ]
     },
@@ -16673,24 +16684,7 @@
         "image": "/media/players/3184.png"
       }
     ],
-    "bench": [
-      {
-        "id": 3651,
-        "name": "Abel Bretones",
-        "position": "defender",
-        "price": 450000,
-        "points": 39,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3651.png"
-      }
-    ],
+    "bench": [],
     "isMe": false
   },
   {
@@ -16762,7 +16756,7 @@
       "healthSummary": "Mantiene su bloque de fichajes en cartera (0 jugadores adquiridos) sin ventas cerradas en el histórico.",
       "closedOperations": [],
       "latentTrades": [],
-      "lastUpdated": "2026-12-18T07:31:29.852Z"
+      "lastUpdated": "2026-12-18T11:01:31.974Z"
     },
     "speculation": {
       "score": 8,
@@ -17599,7 +17593,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:30.609Z"
+      "lastUpdated": "2026-12-18T11:01:32.693Z"
     },
     "speculation": {
       "score": 98,
@@ -19602,7 +19596,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2026-12-18T07:31:30.939Z"
+      "lastUpdated": "2026-12-18T11:01:33.052Z"
     },
     "speculation": {
       "score": 68,
