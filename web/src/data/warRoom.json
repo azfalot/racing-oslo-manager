@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T07:30:59.096Z",
+  "timestamp": "2026-12-20T22:51:15.001Z",
   "currentMatchday": 17,
   "confidenceLevel": "HIGH",
   "standings": {
@@ -17,7 +17,7 @@
   },
   "lineup": {
     "formation": "3-5-2",
-    "expectedPoints": 53.1,
+    "expectedPoints": 49.8,
     "starterCount": 11,
     "starterRisks": []
   },
@@ -28,23 +28,23 @@
       "position": "midfielder",
       "price": 2410000,
       "expectedPoints": 3.4,
-      "vorp": -9,
-      "vorpPerMatchday": -0.26,
-      "replacementPpm": 3.35,
+      "vorp": -7,
+      "vorpPerMatchday": -0.21,
+      "replacementPpm": 3.29,
       "upgradeGap": 2.1,
-      "urgencyScore": 19.2
+      "urgencyScore": 18.6
     },
     {
       "playerId": 3553,
       "name": "Johnny Cardoso",
       "position": "midfielder",
       "price": 2020000,
-      "expectedPoints": 3.5,
-      "vorp": -9,
-      "vorpPerMatchday": -0.26,
-      "replacementPpm": 3.35,
-      "upgradeGap": 2,
-      "urgencyScore": 19.1
+      "expectedPoints": 3.4,
+      "vorp": -7,
+      "vorpPerMatchday": -0.21,
+      "replacementPpm": 3.29,
+      "upgradeGap": 2.1,
+      "urgencyScore": 18.6
     },
     {
       "playerId": 4161,
@@ -52,11 +52,11 @@
       "position": "midfielder",
       "price": 1680000,
       "expectedPoints": 3.7,
-      "vorp": -9,
-      "vorpPerMatchday": -0.26,
-      "replacementPpm": 3.35,
+      "vorp": -7,
+      "vorpPerMatchday": -0.21,
+      "replacementPpm": 3.29,
       "upgradeGap": 1.8,
-      "urgencyScore": 19
+      "urgencyScore": 18.4
     }
   ],
   "depthAnalysis": {
@@ -78,70 +78,60 @@
       "marginPct": 20,
       "band": "ELITE_LEAGUE_WINNER",
       "expectedPoints": 8,
-      "ppm": 7.61,
+      "ppm": 7.65,
       "efficiency": 8.4,
       "upgradePoints": 6.8,
       "marginalValue": 6.8,
-      "vorp": 111,
-      "vorpPerMatchday": 3.26,
+      "vorp": 113,
+      "vorpPerMatchday": 3.32,
       "cpmp": 2805882,
       "cpmpSeason": 82597,
       "replacedPlayer": {
-        "playerId": 3160,
-        "name": "Gavi",
-        "price": 2410000,
-        "totalPoints": 42,
+        "playerId": 3553,
+        "name": "Johnny Cardoso",
+        "price": 2020000,
+        "totalPoints": 54,
         "status": null,
         "statusInfo": null,
         "type": "midfielder",
         "historical": {
           "points": [
             {
-              "season": "21/22",
-              "points": "143",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "159",
-              "eventId": 961836
-            },
-            {
               "season": "23/24",
-              "points": "69",
+              "points": "94",
               "eventId": 975270
             },
             {
               "season": "24/25",
-              "points": "119",
+              "points": "157",
               "eventId": 988474
             },
             {
               "season": "25/26",
-              "points": "47",
+              "points": "66",
               "eventId": 998265
             }
           ]
         },
         "average": {
           "grade": "6,8",
-          "points": "3,82",
+          "points": "4,38",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "5,5",
-            "points": "4,6"
+            "grade": "6,6",
+            "points": "4"
           }
         },
         "club": {
-          "id": 3,
-          "name": "Barcelona",
+          "id": 2,
+          "name": "Atlético",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/3"
+              "href": "https://api.comunio.es/clubs/2"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/3/logo"
+              "href": "https://api.comunio.es/clubs/2/logo"
             }
           }
         },
@@ -149,90 +139,90 @@
           {
             "matchdayNr": 18,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/70"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/70/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
-            "kickoff": "2027-01-02T21:00:00+01:00",
+            "kickoff": "2027-01-02T14:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 19,
             "homeClub": {
-              "id": 12,
-              "name": "Osasuna",
-              "abbreviation": "osa",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/12"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/12/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 14,
+              "name": "Racing",
+              "abbreviation": "rac",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/14"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/14/logo"
                 }
               }
             },
-            "kickoff": "2027-01-10T21:00:00+01:00",
+            "kickoff": "2027-01-09T14:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 20,
             "homeClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 75,
-              "name": "Elche",
-              "abbreviation": "elc",
+              "id": 13,
+              "name": "Real Sociedad",
+              "abbreviation": "rso",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/75"
+                  "href": "https://api.comunio.es/clubs/13"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/75/logo"
+                  "href": "https://api.comunio.es/clubs/13/logo"
                 }
               }
             },
@@ -241,17 +231,17 @@
           }
         ],
         "cards": {
-          "yellow": 0,
+          "yellow": 4,
           "yellowRed": 0,
           "red": 0
         },
         "available": true,
         "expectedPoints": 3.4,
-        "id": 3160,
+        "id": 3553,
         "position": "midfielder",
         "points": 0
       },
-      "replacedPlayerName": "Gavi",
+      "replacedPlayerName": "Johnny Cardoso",
       "replacedPlayerExpectedPoints": 3.4,
       "strategicScore": 64.3,
       "strategicComponents": {
@@ -263,7 +253,7 @@
         "absoluteQuality": {
           "raw": 100,
           "weight": 0.2,
-          "ppm": 7.61
+          "ppm": 7.65
         },
         "positionNeed": {
           "raw": 5,
@@ -292,16 +282,16 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+6.8 pts al Once Ideal sustituyendo a Gavi (3.88 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (7.61 PPM > 3.88 PPM).",
-        "📊 ⭐ Titular Fijo (PPM: 7.61 | Fiabilidad: 95% minutos | Eficiencia: 8.4 pts/M€)",
+        "✅ Entra en el XI titular (+6.8 pts al Once Ideal sustituyendo a Johnny Cardoso (3.9 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (7.65 PPM > 3.9 PPM).",
+        "📊 ⭐ Titular Fijo (PPM: 7.65 | Fiabilidad: 95% minutos | Eficiencia: 8.4 pts/M€)",
         "🔥 Dinámica de club: ⚖️ Alto Nivel con Rotaciones Champions (0.95x): 3V 2E 0D - Exigencia máxima y rotaciones frecuentes por Champions League",
         "🎯 Balón parado: 🚀 Faltas Directas · 🚩 Córners (+0.25 PPM bonus).",
         "⚔️ Competencia en club: Compite en [object Object] con Jude Bellingham, Federico Valverde, Eduardo Camavinga... (Nivel: BAJA, Confianza XI: 95%)",
         "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 22.896.000 € (120.0% VM | Sobreprecio: +20%).",
         "⛔ Fondos insuficientes: Requiere 23.896.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 3.065.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +7 pts (sustituye a Gavi). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 22.896.000 € (120.0% VM | Sobreprecio: +20%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +7 pts (sustituye a Johnny Cardoso). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 22.896.000 € (120.0% VM | Sobreprecio: +20%)."
     },
     {
       "playerId": 4100,
@@ -322,61 +312,51 @@
       "cpmp": 2815385,
       "cpmpSeason": 82712,
       "replacedPlayer": {
-        "playerId": 3160,
-        "name": "Gavi",
-        "price": 2410000,
-        "totalPoints": 42,
+        "playerId": 3553,
+        "name": "Johnny Cardoso",
+        "price": 2020000,
+        "totalPoints": 54,
         "status": null,
         "statusInfo": null,
         "type": "midfielder",
         "historical": {
           "points": [
             {
-              "season": "21/22",
-              "points": "143",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "159",
-              "eventId": 961836
-            },
-            {
               "season": "23/24",
-              "points": "69",
+              "points": "94",
               "eventId": 975270
             },
             {
               "season": "24/25",
-              "points": "119",
+              "points": "157",
               "eventId": 988474
             },
             {
               "season": "25/26",
-              "points": "47",
+              "points": "66",
               "eventId": 998265
             }
           ]
         },
         "average": {
           "grade": "6,8",
-          "points": "3,82",
+          "points": "4,38",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "5,5",
-            "points": "4,6"
+            "grade": "6,6",
+            "points": "4"
           }
         },
         "club": {
-          "id": 3,
-          "name": "Barcelona",
+          "id": 2,
+          "name": "Atlético",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/3"
+              "href": "https://api.comunio.es/clubs/2"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/3/logo"
+              "href": "https://api.comunio.es/clubs/2/logo"
             }
           }
         },
@@ -384,90 +364,90 @@
           {
             "matchdayNr": 18,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/70"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/70/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
-            "kickoff": "2027-01-02T21:00:00+01:00",
+            "kickoff": "2027-01-02T14:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 19,
             "homeClub": {
-              "id": 12,
-              "name": "Osasuna",
-              "abbreviation": "osa",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/12"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/12/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 14,
+              "name": "Racing",
+              "abbreviation": "rac",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/14"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/14/logo"
                 }
               }
             },
-            "kickoff": "2027-01-10T21:00:00+01:00",
+            "kickoff": "2027-01-09T14:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 20,
             "homeClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 75,
-              "name": "Elche",
-              "abbreviation": "elc",
+              "id": 13,
+              "name": "Real Sociedad",
+              "abbreviation": "rso",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/75"
+                  "href": "https://api.comunio.es/clubs/13"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/75/logo"
+                  "href": "https://api.comunio.es/clubs/13/logo"
                 }
               }
             },
@@ -476,17 +456,17 @@
           }
         ],
         "cards": {
-          "yellow": 0,
+          "yellow": 4,
           "yellowRed": 0,
           "red": 0
         },
         "available": true,
         "expectedPoints": 3.4,
-        "id": 3160,
+        "id": 3553,
         "position": "midfielder",
         "points": 0
       },
-      "replacedPlayerName": "Gavi",
+      "replacedPlayerName": "Johnny Cardoso",
       "replacedPlayerExpectedPoints": 3.4,
       "strategicScore": 63.2,
       "strategicComponents": {
@@ -527,15 +507,15 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+5.2 pts al Once Ideal sustituyendo a Gavi (3.88 PPM)).",
-        "🚀 Supera el promedio con momentum del titular actual (6.09 PPM > 3.88 PPM).",
+        "✅ Entra en el XI titular (+5.2 pts al Once Ideal sustituyendo a Johnny Cardoso (3.9 PPM)).",
+        "🚀 Supera el promedio con momentum del titular actual (6.09 PPM > 3.9 PPM).",
         "📊 ⭐ Titular Fijo (PPM: 6.09 | Fiabilidad: 95% minutos | Eficiencia: 8.7 pts/M€)",
         "🔥 Dinámica de club: Rendimiento estándar sin impacto anímico extremo (1.00x).",
         "⚔️ Competencia en club: Sin competencia directa registrada en su puesto (Confianza XI: 95%)",
         "💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 16.982.400 € (116.0% VM | Sobreprecio: +16%).",
         "⛔ Fondos insuficientes: Requiere 17.982.400 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 3.065.988 €."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +5 pts (sustituye a Gavi). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 16.982.400 € (116.0% VM | Sobreprecio: +16%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +5 pts (sustituye a Johnny Cardoso). 💰 [Banda: ELITE_LEAGUE_WINNER] Puja recomendada: 16.982.400 € (116.0% VM | Sobreprecio: +16%)."
     },
     {
       "playerId": 2851,
@@ -551,66 +531,56 @@
       "efficiency": 40.3,
       "upgradePoints": 1.7,
       "marginalValue": 1.7,
-      "vorp": 25,
-      "vorpPerMatchday": 0.74,
+      "vorp": 27,
+      "vorpPerMatchday": 0.79,
       "cpmp": 1111765,
       "cpmpSeason": 32586,
       "replacedPlayer": {
-        "playerId": 3160,
-        "name": "Gavi",
-        "price": 2410000,
-        "totalPoints": 42,
+        "playerId": 3553,
+        "name": "Johnny Cardoso",
+        "price": 2020000,
+        "totalPoints": 54,
         "status": null,
         "statusInfo": null,
         "type": "midfielder",
         "historical": {
           "points": [
             {
-              "season": "21/22",
-              "points": "143",
-              "eventId": 951313
-            },
-            {
-              "season": "22/23",
-              "points": "159",
-              "eventId": 961836
-            },
-            {
               "season": "23/24",
-              "points": "69",
+              "points": "94",
               "eventId": 975270
             },
             {
               "season": "24/25",
-              "points": "119",
+              "points": "157",
               "eventId": 988474
             },
             {
               "season": "25/26",
-              "points": "47",
+              "points": "66",
               "eventId": 998265
             }
           ]
         },
         "average": {
           "grade": "6,8",
-          "points": "3,82",
+          "points": "4,38",
           "lastXMatchdays": {
             "matchesAmount": 5,
-            "grade": "5,5",
-            "points": "4,6"
+            "grade": "6,6",
+            "points": "4"
           }
         },
         "club": {
-          "id": 3,
-          "name": "Barcelona",
+          "id": 2,
+          "name": "Atlético",
           "abbreviation": "",
           "_links": {
             "self": {
-              "href": "https://api.comunio.es/clubs/3"
+              "href": "https://api.comunio.es/clubs/2"
             },
             "logo": {
-              "href": "https://api.comunio.es/clubs/3/logo"
+              "href": "https://api.comunio.es/clubs/2/logo"
             }
           }
         },
@@ -618,90 +588,90 @@
           {
             "matchdayNr": 18,
             "homeClub": {
-              "id": 7,
-              "name": "Espanyol",
-              "abbreviation": "esp",
+              "id": 70,
+              "name": "Rayo Vallecano",
+              "abbreviation": "ray",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/7"
+                  "href": "https://api.comunio.es/clubs/70"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/7/logo"
+                  "href": "https://api.comunio.es/clubs/70/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
-            "kickoff": "2027-01-02T21:00:00+01:00",
+            "kickoff": "2027-01-02T14:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 19,
             "homeClub": {
-              "id": 12,
-              "name": "Osasuna",
-              "abbreviation": "osa",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/12"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/12/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 14,
+              "name": "Racing",
+              "abbreviation": "rac",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/14"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/14/logo"
                 }
               }
             },
-            "kickoff": "2027-01-10T21:00:00+01:00",
+            "kickoff": "2027-01-09T14:00:00+01:00",
             "odds": null
           },
           {
             "matchdayNr": 20,
             "homeClub": {
-              "id": 3,
-              "name": "Barcelona",
-              "abbreviation": "bar",
+              "id": 2,
+              "name": "Atlético",
+              "abbreviation": "atm",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/3"
+                  "href": "https://api.comunio.es/clubs/2"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/3/logo"
+                  "href": "https://api.comunio.es/clubs/2/logo"
                 }
               }
             },
             "guestClub": {
-              "id": 75,
-              "name": "Elche",
-              "abbreviation": "elc",
+              "id": 13,
+              "name": "Real Sociedad",
+              "abbreviation": "rso",
               "_links": {
                 "self": {
-                  "href": "https://api.comunio.es/clubs/75"
+                  "href": "https://api.comunio.es/clubs/13"
                 },
                 "logo": {
-                  "href": "https://api.comunio.es/clubs/75/logo"
+                  "href": "https://api.comunio.es/clubs/13/logo"
                 }
               }
             },
@@ -710,17 +680,17 @@
           }
         ],
         "cards": {
-          "yellow": 0,
+          "yellow": 4,
           "yellowRed": 0,
           "red": 0
         },
         "available": true,
         "expectedPoints": 3.4,
-        "id": 3160,
+        "id": 3553,
         "position": "midfielder",
         "points": 0
       },
-      "replacedPlayerName": "Gavi",
+      "replacedPlayerName": "Johnny Cardoso",
       "replacedPlayerExpectedPoints": 3.4,
       "strategicScore": 47,
       "strategicComponents": {
@@ -761,14 +731,274 @@
       "isComputer": true,
       "requiresSaleFirst": true,
       "reasoning": [
-        "✅ Entra en el XI titular (+1.7 pts al Once Ideal sustituyendo a Gavi (3.88 PPM)).",
-        "⚠️ Alerta: El promedio con momentum (3.63 PPM) no supera holgadamente a Gavi (3.88 PPM).",
+        "✅ Entra en el XI titular (+1.7 pts al Once Ideal sustituyendo a Johnny Cardoso (3.9 PPM)).",
+        "⚠️ Alerta: El promedio con momentum (3.63 PPM) no supera holgadamente a Johnny Cardoso (3.9 PPM).",
         "📊 ⭐ Titular Fijo (PPM: 3.63 | Fiabilidad: 95% minutos | Eficiencia: 40.3 pts/M€)",
         "🔥 Dinámica de club: 🏟️ Fuerte en El Sadar / Regular (1.02x): 3V 1E 1D - Fiable en casa y regularidad táctica",
         "⚔️ Competencia en club: Compite en [object Object] con Lucas Torró, Aimar Oroz, Moi Gómez... (Nivel: BAJA, Confianza XI: 95%)",
         "💰 [Banda: DEPTH] Puja recomendada: 1.946.700 € (103.0% VM | Sobreprecio: +3%)."
       ],
-      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +2 pts (sustituye a Gavi). 💰 [Banda: DEPTH] Puja recomendada: 1.946.700 € (103.0% VM | Sobreprecio: +3%)."
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +2 pts (sustituye a Johnny Cardoso). 💰 [Banda: DEPTH] Puja recomendada: 1.946.700 € (103.0% VM | Sobreprecio: +3%)."
+    },
+    {
+      "playerId": 2369,
+      "name": "Álex Remiro",
+      "type": "keeper",
+      "price": 2280000,
+      "bidAmount": 2302800,
+      "maxRationalBid": 2302800,
+      "marginPct": 1,
+      "band": "DEPTH",
+      "expectedPoints": 5,
+      "ppm": 3.39,
+      "efficiency": 31.2,
+      "upgradePoints": 0.5,
+      "marginalValue": 0.5,
+      "vorp": 73,
+      "vorpPerMatchday": 2.15,
+      "cpmp": 4560000,
+      "cpmpSeason": 134118,
+      "replacedPlayer": {
+        "playerId": 2206,
+        "name": "David Soria",
+        "price": 3570000,
+        "totalPoints": 99,
+        "status": null,
+        "statusInfo": null,
+        "type": "keeper",
+        "historical": {
+          "points": [
+            {
+              "season": "16/17",
+              "points": "6",
+              "eventId": 788917
+            },
+            {
+              "season": "17/18",
+              "points": "60",
+              "eventId": 869072
+            },
+            {
+              "season": "18/19",
+              "points": "174",
+              "eventId": 899953
+            },
+            {
+              "season": "19/20",
+              "points": "152",
+              "eventId": 923561
+            },
+            {
+              "season": "20/21",
+              "points": "119",
+              "eventId": 939519
+            },
+            {
+              "season": "21/22",
+              "points": "170",
+              "eventId": 951313
+            },
+            {
+              "season": "22/23",
+              "points": "195",
+              "eventId": 961836
+            },
+            {
+              "season": "23/24",
+              "points": "204",
+              "eventId": 975270
+            },
+            {
+              "season": "24/25",
+              "points": "184",
+              "eventId": 988474
+            },
+            {
+              "season": "25/26",
+              "points": "230",
+              "eventId": 998265
+            }
+          ]
+        },
+        "average": {
+          "grade": "7,1",
+          "points": "6,47",
+          "lastXMatchdays": {
+            "matchesAmount": 5,
+            "grade": "7,4",
+            "points": "7,4"
+          }
+        },
+        "club": {
+          "id": 8,
+          "name": "Getafe",
+          "abbreviation": "",
+          "_links": {
+            "self": {
+              "href": "https://api.comunio.es/clubs/8"
+            },
+            "logo": {
+              "href": "https://api.comunio.es/clubs/8/logo"
+            }
+          }
+        },
+        "nextMatches": [
+          {
+            "matchdayNr": 18,
+            "homeClub": {
+              "id": 15,
+              "name": "Real Madrid",
+              "abbreviation": "rma",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/15"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/15/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 8,
+              "name": "Getafe",
+              "abbreviation": "get",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/8"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/8/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-03T16:15:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 19,
+            "homeClub": {
+              "id": 75,
+              "name": "Elche",
+              "abbreviation": "elc",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/75"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/75/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 8,
+              "name": "Getafe",
+              "abbreviation": "get",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/8"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/8/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-08T21:00:00+01:00",
+            "odds": null
+          },
+          {
+            "matchdayNr": 20,
+            "homeClub": {
+              "id": 8,
+              "name": "Getafe",
+              "abbreviation": "get",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/8"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/8/logo"
+                }
+              }
+            },
+            "guestClub": {
+              "id": 1,
+              "name": "Athletic",
+              "abbreviation": "ath",
+              "_links": {
+                "self": {
+                  "href": "https://api.comunio.es/clubs/1"
+                },
+                "logo": {
+                  "href": "https://api.comunio.es/clubs/1/logo"
+                }
+              }
+            },
+            "kickoff": "2027-01-17T01:00:00+01:00",
+            "odds": null
+          }
+        ],
+        "cards": {
+          "yellow": 0,
+          "yellowRed": 0,
+          "red": 0
+        },
+        "available": true,
+        "expectedPoints": 4.5,
+        "id": 2206,
+        "position": "keeper",
+        "points": 0
+      },
+      "replacedPlayerName": "David Soria",
+      "replacedPlayerExpectedPoints": 4.5,
+      "strategicScore": 34.8,
+      "strategicComponents": {
+        "squadUpgrade": {
+          "raw": 16.7,
+          "weight": 0.4,
+          "marginalValue": 0.5
+        },
+        "absoluteQuality": {
+          "raw": 56.5,
+          "weight": 0.2,
+          "ppm": 3.39
+        },
+        "positionNeed": {
+          "raw": 50,
+          "weight": 0.15,
+          "detail": "1 disponibles = exactamente los requeridos. Sin suplentes."
+        },
+        "marketOpportunity": {
+          "raw": 78,
+          "weight": 0.1,
+          "efficiency": 31.2
+        },
+        "rivalPressure": {
+          "raw": 20,
+          "weight": 0.1
+        },
+        "riskAdjustment": {
+          "raw": 10,
+          "weight": -0.05
+        }
+      },
+      "category": "MEJORA_MODERADA",
+      "impactTag": "📈 MEJORA TÁCTICA / ROTACIÓN",
+      "action": "PASS",
+      "ownerName": "Computer",
+      "ownerId": 1,
+      "isComputer": true,
+      "requiresSaleFirst": true,
+      "reasoning": [
+        "✅ Entra en el XI titular (+0.5 pts al Once Ideal sustituyendo a David Soria (4.41 PPM)).",
+        "⚠️ Alerta: El promedio con momentum (3.39 PPM) no supera holgadamente a David Soria (4.41 PPM).",
+        "🟡 Posición con necesidad MODERADA: 1 disponibles = exactamente los requeridos. Sin suplentes.",
+        "📊 ⭐ Titular Fijo (PPM: 3.39 | Fiabilidad: 95% minutos | Eficiencia: 31.2 pts/M€)",
+        "🔥 Dinámica de club: 📉 Dudas Iniciales / Bajas Sensibles (0.9x): 1V 1E 3D - Falta de pegada y lesiones en puestos clave",
+        "⚔️ Competencia en club: Compite en [object Object] con Unai Marrero (Nivel: BAJA, Confianza XI: 95%)",
+        "💰 [Banda: DEPTH] Puja recomendada: 2.302.800 € (101.0% VM | Sobreprecio: +1%).",
+        "⛔ Fondos insuficientes: Requiere 3.302.800 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 3.065.988 €."
+      ],
+      "reason": "📈 MEJORA TÁCTICA / ROTACIÓN: Mejora real del XI: +1 pts (sustituye a David Soria). 💰 [Banda: DEPTH] Puja recomendada: 2.302.800 € (101.0% VM | Sobreprecio: +1%)."
     },
     {
       "playerId": 3936,
@@ -838,76 +1068,6 @@
         "💰 [Banda: DEPTH] Puja recomendada: 460.000 € (100.0% VM | Sobreprecio: +0%)."
       ],
       "reason": "🛡️ FONDO DE ARMARIO / ROTACIÓN SÓLIDA: Mejora real del XI: +0 pts. 💰 [Banda: DEPTH] Puja recomendada: 460.000 € (100.0% VM | Sobreprecio: +0%)."
-    },
-    {
-      "playerId": 2369,
-      "name": "Álex Remiro",
-      "type": "keeper",
-      "price": 2280000,
-      "bidAmount": 2280000,
-      "maxRationalBid": 2280000,
-      "marginPct": 0,
-      "band": "DEPTH",
-      "expectedPoints": 5,
-      "ppm": 3.39,
-      "efficiency": 31.2,
-      "upgradePoints": 0,
-      "marginalValue": 0,
-      "vorp": 73,
-      "vorpPerMatchday": 2.15,
-      "cpmp": null,
-      "cpmpSeason": null,
-      "replacedPlayer": null,
-      "replacedPlayerName": null,
-      "replacedPlayerExpectedPoints": 0,
-      "strategicScore": 28.1,
-      "strategicComponents": {
-        "squadUpgrade": {
-          "raw": 0,
-          "weight": 0.4,
-          "marginalValue": 0
-        },
-        "absoluteQuality": {
-          "raw": 56.5,
-          "weight": 0.2,
-          "ppm": 3.39
-        },
-        "positionNeed": {
-          "raw": 50,
-          "weight": 0.15,
-          "detail": "1 disponibles = exactamente los requeridos. Sin suplentes."
-        },
-        "marketOpportunity": {
-          "raw": 78,
-          "weight": 0.1,
-          "efficiency": 31.2
-        },
-        "rivalPressure": {
-          "raw": 20,
-          "weight": 0.1
-        },
-        "riskAdjustment": {
-          "raw": 10,
-          "weight": -0.05
-        }
-      },
-      "category": "MEJORA_MODERADA",
-      "impactTag": "🛡️ FONDO DE ARMARIO / ROTACIÓN SÓLIDA",
-      "action": "PASS",
-      "ownerName": "Computer",
-      "ownerId": 1,
-      "isComputer": true,
-      "requiresSaleFirst": true,
-      "reasoning": [
-        "⚠️ No mejora el XI actual (mejora marginal: 0 pts).",
-        "🟡 Posición con necesidad MODERADA: 1 disponibles = exactamente los requeridos. Sin suplentes.",
-        "📊 ⭐ Titular Fijo (PPM: 3.39 | Fiabilidad: 95% minutos | Eficiencia: 31.2 pts/M€)",
-        "🔥 Dinámica de club: 📉 Dudas Iniciales / Bajas Sensibles (0.9x): 1V 1E 3D - Falta de pegada y lesiones en puestos clave",
-        "⚔️ Competencia en club: Compite en [object Object] con Unai Marrero (Nivel: BAJA, Confianza XI: 95%)",
-        "💰 [Banda: DEPTH] Puja recomendada: 2.280.000 € (100.0% VM | Sobreprecio: +0%).",
-        "⛔ Fondos insuficientes: Requiere 3.280.000 € (incl. reserva de seguridad de 1.000.000 €), caja actual: 3.065.988 €."
-      ],
-      "reason": "🛡️ FONDO DE ARMARIO / ROTACIÓN SÓLIDA: Mejora real del XI: +0 pts. 💰 [Banda: DEPTH] Puja recomendada: 2.280.000 € (100.0% VM | Sobreprecio: +0%)."
     }
   ],
   "liquiditySuggestions": [
@@ -936,7 +1096,7 @@
     "remainingMatchdays": 21,
     "seed": 42,
     "racing": {
-      "currentXiExpectedPoints": 53.1,
+      "currentXiExpectedPoints": 49.8,
       "restOfSeasonAggregateExpectedPpm": 35.4,
       "pWin": 0,
       "pTop2": 0,
@@ -985,7 +1145,7 @@
         "expectedFinalPoints": 1924,
         "range": "1879 - 1973 pts",
         "probChampion": 0,
-        "probTop2": 99.8,
+        "probTop2": 99.9,
         "probTop3": 100,
         "wilsonCI95": {
           "lowerPct": 0,
@@ -998,11 +1158,11 @@
         "currentPoints": 792,
         "meanPpm": 45.7,
         "stdDev": 8.1,
-        "expectedFinalPoints": 1750,
-        "range": "1702 - 1796 pts",
+        "expectedFinalPoints": 1754,
+        "range": "1706 - 1803 pts",
         "probChampion": 0,
         "probTop2": 0.1,
-        "probTop3": 51,
+        "probTop3": 57.1,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1014,11 +1174,11 @@
         "currentPoints": 780,
         "meanPpm": 45.9,
         "stdDev": 8,
-        "expectedFinalPoints": 1746,
-        "range": "1699 - 1794 pts",
+        "expectedFinalPoints": 1742,
+        "range": "1695 - 1788 pts",
         "probChampion": 0,
-        "probTop2": 0.1,
-        "probTop3": 46.9,
+        "probTop2": 0,
+        "probTop3": 40.8,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1031,10 +1191,10 @@
         "meanPpm": 43.9,
         "stdDev": 8,
         "expectedFinalPoints": 1669,
-        "range": "1622 - 1718 pts",
+        "range": "1621 - 1715 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 1.9,
+        "probTop3": 2,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1047,7 +1207,7 @@
         "meanPpm": 42.1,
         "stdDev": 8.1,
         "expectedFinalPoints": 1615,
-        "range": "1566 - 1663 pts",
+        "range": "1568 - 1666 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0.1,
@@ -1060,13 +1220,13 @@
         "id": 21163606,
         "name": "Suances nin",
         "currentPoints": 759,
-        "meanPpm": 40.6,
-        "stdDev": 8.4,
-        "expectedFinalPoints": 1610,
-        "range": "1561 - 1658 pts",
+        "meanPpm": 36.5,
+        "stdDev": 8.7,
+        "expectedFinalPoints": 1524,
+        "range": "1473 - 1574 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.1,
+        "probTop3": 0,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1147,7 +1307,7 @@
         "expectedFinalPoints": 1924,
         "range": "1879 - 1973 pts",
         "probChampion": 0,
-        "probTop2": 99.8,
+        "probTop2": 99.9,
         "probTop3": 100,
         "wilsonCI95": {
           "lowerPct": 0,
@@ -1160,11 +1320,11 @@
         "currentPoints": 792,
         "meanPpm": 45.7,
         "stdDev": 8.1,
-        "expectedFinalPoints": 1750,
-        "range": "1702 - 1796 pts",
+        "expectedFinalPoints": 1754,
+        "range": "1706 - 1803 pts",
         "probChampion": 0,
         "probTop2": 0.1,
-        "probTop3": 51,
+        "probTop3": 57.1,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1176,11 +1336,11 @@
         "currentPoints": 780,
         "meanPpm": 45.9,
         "stdDev": 8,
-        "expectedFinalPoints": 1746,
-        "range": "1699 - 1794 pts",
+        "expectedFinalPoints": 1742,
+        "range": "1695 - 1788 pts",
         "probChampion": 0,
-        "probTop2": 0.1,
-        "probTop3": 46.9,
+        "probTop2": 0,
+        "probTop3": 40.8,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1193,10 +1353,10 @@
         "meanPpm": 43.9,
         "stdDev": 8,
         "expectedFinalPoints": 1669,
-        "range": "1622 - 1718 pts",
+        "range": "1621 - 1715 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 1.9,
+        "probTop3": 2,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1209,7 +1369,7 @@
         "meanPpm": 42.1,
         "stdDev": 8.1,
         "expectedFinalPoints": 1615,
-        "range": "1566 - 1663 pts",
+        "range": "1568 - 1666 pts",
         "probChampion": 0,
         "probTop2": 0,
         "probTop3": 0.1,
@@ -1222,13 +1382,13 @@
         "id": 21163606,
         "name": "Suances nin",
         "currentPoints": 759,
-        "meanPpm": 40.6,
-        "stdDev": 8.4,
-        "expectedFinalPoints": 1610,
-        "range": "1561 - 1658 pts",
+        "meanPpm": 36.5,
+        "stdDev": 8.7,
+        "expectedFinalPoints": 1524,
+        "range": "1473 - 1574 pts",
         "probChampion": 0,
         "probTop2": 0,
-        "probTop3": 0.1,
+        "probTop3": 0,
         "wilsonCI95": {
           "lowerPct": 0,
           "upperPct": 0.4
@@ -1284,5 +1444,5 @@
       }
     ]
   },
-  "priorityMovement": "Pujar 22.896.000 € por Arda Güler (midfielder) para sustituir a Gavi (Expected XI Delta: +6.8 pts, CPMP: Óptimo)."
+  "priorityMovement": "Pujar 22.896.000 € por Arda Güler (midfielder) para sustituir a Johnny Cardoso (Expected XI Delta: +6.8 pts, CPMP: Óptimo)."
 }
