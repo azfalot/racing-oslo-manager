@@ -6,16 +6,16 @@
     "crest": "/media/crests/fermin_gadura.svg",
     "pos": 1,
     "points": 1058,
-    "squadValue": 91480000,
-    "playerCount": 24,
-    "financialHealth": "Saneado / Alta Liquidez (+97.53M € en Caja)",
-    "debtAlert": "Excelente remanente de liquidez (+97.53M €) y solvencia plena para acudir a subastas sin deuda.",
+    "squadValue": 86980000,
+    "playerCount": 21,
+    "financialHealth": "Saneado / Alta Liquidez (+102.01M € en Caja)",
+    "debtAlert": "Excelente remanente de liquidez (+102.01M €) y solvencia plena para acudir a subastas sin deuda.",
     "projectedScore": 69,
     "formation": "3-4-3",
     "tacticDescription": "Estructura 3-4-3 orientada a maximizar 69 puntos según plantilla disponible.",
     "strengths": [
       "1º en la clasificación general con 1058 puntos acumulados (352.7 pts/jornada).",
-      "Patrimonio de plantilla consolidado en Primera (91.48M €).",
+      "Patrimonio de plantilla consolidado en Primera (86.98M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
@@ -24,15 +24,6 @@
       "Plantilla equilibrada sujeta al rendimiento semanal en liga."
     ],
     "tacticalAlerts": [
-      {
-        "type": "suboptimal",
-        "badge": "⚠️ Banquillo Desperdiciado",
-        "player": "Víctor Chust",
-        "position": "defender",
-        "title": "Rendimiento en Reserva",
-        "description": "Tiene a Víctor Chust (85 pts) en el banquillo mientras alinea a Logan Costa (51 pts).",
-        "action": "Valorar permuta táctica dando entrada a Víctor Chust de inicio."
-      },
       {
         "type": "suboptimal",
         "badge": "⚠️ Banquillo Desperdiciado",
@@ -66,17 +57,17 @@
     "marketBalance": {
       "clubName": "Fermín Gadura F.C.",
       "realizedGainsEUR": 109781313,
-      "realizedLossesEUR": 48706697,
-      "netRealizedBalanceEUR": 61074616,
+      "realizedLossesEUR": 46294216,
+      "netRealizedBalanceEUR": 63487097,
       "profitableTradesCount": 68,
-      "totalClosedTradesCount": 124,
-      "historicalSuccessRatePct": 55,
+      "totalClosedTradesCount": 126,
+      "historicalSuccessRatePct": 54,
       "totalLatentGainsEUR": 2114929,
-      "totalLatentLossesEUR": 56710346,
-      "netLatentBalanceEUR": -54595417,
+      "totalLatentLossesEUR": 53143267,
+      "netLatentBalanceEUR": -51028338,
       "healthLabel": "SUPERÁVIT DE TRADING",
       "healthBadgeColor": "emerald",
-      "healthSummary": "Genera un superávit neto de +61.074.616 € en operaciones de mercado con una efectividad del 55%.",
+      "healthSummary": "Genera un superávit neto de +63.487.097 € en operaciones de mercado con una efectividad del 54%.",
       "closedOperations": [
         {
           "playerName": "Lookman",
@@ -862,6 +853,15 @@
           "sellDate": "2026-12-29T00:22:01+01:00"
         },
         {
+          "playerName": "Starfelt",
+          "buyPrice": 641016,
+          "sellPrice": 541600,
+          "diff": -99416,
+          "roiPct": -15.5,
+          "isProfit": false,
+          "sellDate": "2027-01-01T04:31:08+01:00"
+        },
+        {
           "playerName": "André Almeida",
           "buyPrice": 3873026,
           "sellPrice": 3747600,
@@ -997,6 +997,15 @@
           "sellDate": "2026-08-21T04:33:11+02:00"
         },
         {
+          "playerName": "Marc Santos",
+          "buyPrice": 1422003,
+          "sellPrice": 1170600,
+          "diff": -251403,
+          "roiPct": -17.7,
+          "isProfit": false,
+          "sellDate": "2027-01-01T04:31:08+01:00"
+        },
+        {
           "playerName": "Pau Navarro",
           "buyPrice": 1240010,
           "sellPrice": 951000,
@@ -1013,6 +1022,15 @@
           "roiPct": -33.9,
           "isProfit": false,
           "sellDate": "2026-09-01T04:36:39+02:00"
+        },
+        {
+          "playerName": "Lejeune",
+          "buyPrice": 6004060,
+          "sellPrice": 5670300,
+          "diff": -333760,
+          "roiPct": -5.6,
+          "isProfit": false,
+          "sellDate": "2027-01-01T04:31:08+01:00"
         },
         {
           "playerName": "Kochorashvili",
@@ -1159,15 +1177,6 @@
           "sellDate": "2026-11-11T04:30:59+01:00"
         },
         {
-          "playerName": "Lejeune",
-          "buyPrice": 6004060,
-          "sellPrice": 2907000,
-          "diff": -3097060,
-          "roiPct": -51.6,
-          "isProfit": false,
-          "sellDate": "2026-11-26T00:55:26+01:00"
-        },
-        {
           "playerName": "Christensen",
           "buyPrice": 6684033,
           "sellPrice": 3488400,
@@ -1278,30 +1287,12 @@
           "isProfit": false
         },
         {
-          "playerName": "Starfelt",
-          "position": "defender",
-          "buyPrice": 641016,
-          "currentVM": 540000,
-          "latentDiff": -101016,
-          "latentRoiPct": -15.8,
-          "isProfit": false
-        },
-        {
           "playerName": "Dmitrovic",
           "position": "keeper",
           "buyPrice": 330101,
           "currentVM": 170000,
           "latentDiff": -160101,
           "latentRoiPct": -48.5,
-          "isProfit": false
-        },
-        {
-          "playerName": "Marc Santos",
-          "position": "defender",
-          "buyPrice": 1422003,
-          "currentVM": 1180000,
-          "latentDiff": -242003,
-          "latentRoiPct": -17,
           "isProfit": false
         },
         {
@@ -1377,15 +1368,6 @@
           "isProfit": false
         },
         {
-          "playerName": "Lejeune",
-          "position": "defender",
-          "buyPrice": 6004060,
-          "currentVM": 2780000,
-          "latentDiff": -3224060,
-          "latentRoiPct": -53.7,
-          "isProfit": false
-        },
-        {
           "playerName": "Christensen",
           "position": "defender",
           "buyPrice": 6684033,
@@ -1413,7 +1395,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:44.506Z"
+      "lastUpdated": "2027-01-01T22:50:46.558Z"
     },
     "speculation": {
       "score": 98,
@@ -1422,14 +1404,14 @@
       "overbidRate": "+5.8%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 639996022,
-      "totalReceived": 706948900,
+      "totalReceived": 711424400,
       "purchasesCount": 174,
-      "salesCount": 185,
-      "estimatedCash": 97532878,
+      "salesCount": 188,
+      "estimatedCash": 102008378,
       "prizesEarned": 10580000,
-      "maxCreditLimit": 22870000,
-      "netWealth": 189012878,
-      "analysis": "Operativa histórica de 174 compras (640.0M €) y 185 ventas (706.9M €). Dinero total rotado: 1346.9M € con sobrepuja media de +5.8%."
+      "maxCreditLimit": 21745000,
+      "netWealth": 188988378,
+      "analysis": "Operativa histórica de 174 compras (640.0M €) y 188 ventas (711.4M €). Dinero total rotado: 1351.4M € con sobrepuja media de +5.8%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -6384,6 +6366,48 @@
           "seller": "Fermín Gadura F.C.",
           "buyer": "Computer",
           "date": "2027-01-01T04:31:08+01:00"
+        },
+        {
+          "playerName": "Lejeune",
+          "price": 2763300,
+          "marketValue": 2763300,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Fermín Gadura F.C.",
+          "buyer": "Computer",
+          "date": "2027-01-01T04:31:08+01:00"
+        },
+        {
+          "playerName": "Marc Santos",
+          "price": 1170600,
+          "marketValue": 1170600,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Fermín Gadura F.C.",
+          "buyer": "Computer",
+          "date": "2027-01-01T04:31:08+01:00"
+        },
+        {
+          "playerName": "Starfelt",
+          "price": 541600,
+          "marketValue": 541600,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Fermín Gadura F.C.",
+          "buyer": "Computer",
+          "date": "2027-01-01T04:31:08+01:00"
         }
       ]
     },
@@ -6440,11 +6464,11 @@
         "image": "/media/players/2968.png"
       },
       {
-        "id": 1470,
-        "name": "Lejeune",
+        "id": 3079,
+        "name": "Víctor Chust",
         "position": "defender",
-        "price": 2780000,
-        "points": 63,
+        "price": 2640000,
+        "points": 85,
         "expectedPoints": 4.1,
         "status": "ACTIVE",
         "statusInfo": "",
@@ -6454,7 +6478,7 @@
         "isInjured": false,
         "isCardRisk": false,
         "riskBadge": null,
-        "image": "/media/players/1470.png"
+        "image": "/media/players/3079.png"
       },
       {
         "id": 3679,
@@ -6626,22 +6650,6 @@
         "image": "/media/players/3705.png"
       },
       {
-        "id": 3079,
-        "name": "Víctor Chust",
-        "position": "defender",
-        "price": 2640000,
-        "points": 85,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3079.png"
-      },
-      {
         "id": 3244,
         "name": "Christensen",
         "position": "defender",
@@ -6688,38 +6696,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/1450.png"
-      },
-      {
-        "id": 3477,
-        "name": "Starfelt",
-        "position": "defender",
-        "price": 540000,
-        "points": 23,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3477.png"
-      },
-      {
-        "id": 4119,
-        "name": "Marc Santos",
-        "position": "defender",
-        "price": 1180000,
-        "points": 27,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/4119.png"
       },
       {
         "id": 3927,
@@ -7436,7 +7412,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:45.893Z"
+      "lastUpdated": "2027-01-01T22:50:47.963Z"
     },
     "speculation": {
       "score": 98,
@@ -10029,7 +10005,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:45.183Z"
+      "lastUpdated": "2027-01-01T22:50:47.217Z"
     },
     "speculation": {
       "score": 98,
@@ -11833,7 +11809,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:46.277Z"
+      "lastUpdated": "2027-01-01T22:50:48.310Z"
     },
     "speculation": {
       "score": 98,
@@ -14245,7 +14221,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:47.020Z"
+      "lastUpdated": "2027-01-01T22:50:49.057Z"
     },
     "speculation": {
       "score": 98,
@@ -16262,7 +16238,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:44.851Z"
+      "lastUpdated": "2027-01-01T22:50:46.886Z"
     },
     "speculation": {
       "score": 98,
@@ -17659,7 +17635,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:45.535Z"
+      "lastUpdated": "2027-01-01T22:50:47.573Z"
     },
     "speculation": {
       "score": 84,
@@ -18484,7 +18460,7 @@
       "healthSummary": "Mantiene su bloque de fichajes en cartera (0 jugadores adquiridos) sin ventas cerradas en el histórico.",
       "closedOperations": [],
       "latentTrades": [],
-      "lastUpdated": "2027-01-01T17:00:46.636Z"
+      "lastUpdated": "2027-01-01T22:50:48.663Z"
     },
     "speculation": {
       "score": 8,
@@ -19321,7 +19297,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:47.368Z"
+      "lastUpdated": "2027-01-01T22:50:49.405Z"
     },
     "speculation": {
       "score": 98,
@@ -21324,7 +21300,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-01T17:00:47.744Z"
+      "lastUpdated": "2027-01-01T22:50:49.768Z"
     },
     "speculation": {
       "score": 72,
