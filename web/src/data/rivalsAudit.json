@@ -1395,7 +1395,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:47.649Z"
+      "lastUpdated": "2027-01-02T17:01:10.047Z"
     },
     "speculation": {
       "score": 98,
@@ -6771,22 +6771,22 @@
     "crest": "/media/crests/puente_avios.svg",
     "pos": 2,
     "points": 913,
-    "squadValue": 57020000,
-    "playerCount": 17,
-    "financialHealth": "Apalancado / Saldo Negativo (-0.60M €)",
-    "debtAlert": "Saldo en descubierto (-0.60M €). Consume el 4.2% del límite de crédito permitido (14.26M €). Exige ventas antes de puntuar.",
+    "squadValue": 56290000,
+    "playerCount": 14,
+    "financialHealth": "Solvente Ajustado (+124k € en Caja)",
+    "debtAlert": "Saldo positivo (+124k €). Fondo de maniobra en caja ajustado; compras superiores a 1.5M € exigen ventas previas.",
     "projectedScore": 67,
     "formation": "3-5-2",
     "tacticDescription": "Estructura 3-5-2 orientada a maximizar 67 puntos según plantilla disponible.",
     "strengths": [
       "2º en la clasificación general con 913 puntos acumulados (304.3 pts/jornada).",
-      "Patrimonio de plantilla consolidado en Primera (57.02M €).",
+      "Patrimonio de plantilla consolidado en Primera (56.29M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
-      "Tensión de tesorería: Saldo negativo de -0.60M € que obliga a vender piezas."
+      "Línea defensiva con bajo valor de mercado o margen de mejora en solidez."
     ],
     "tacticalAlerts": [
       {
@@ -6806,32 +6806,32 @@
         "reason": "Refuerzo de ataque (0.79M €) para potenciar la pegada goleadora y elevar el promedio de puntos del equipo."
       },
       {
-        "name": "Harvey Elliot",
-        "pos": "Centrocampista",
-        "price": 540000,
-        "reason": "Centrocampista con llegada (0.54M €) para asociarse con Sucic y dominar la posesión."
-      },
-      {
         "name": "Quagliata",
         "pos": "Defensa",
         "price": 1310000,
-        "reason": "Oportunidad de mercado (1.31M € · 57 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
+        "reason": "Zaguero de jerarquía (1.31M €) para blindar la línea defensiva y evitar bajas puntuaciones atrás."
+      },
+      {
+        "name": "Driouech",
+        "pos": "Delantero",
+        "price": 1270000,
+        "reason": "Oportunidad de mercado (1.27M € · 35 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
       }
     ],
     "marketBalance": {
       "clubName": "Puente Avios FC",
       "realizedGainsEUR": 10382043,
-      "realizedLossesEUR": 22476767,
-      "netRealizedBalanceEUR": -12094724,
+      "realizedLossesEUR": 22428567,
+      "netRealizedBalanceEUR": -12046524,
       "profitableTradesCount": 32,
-      "totalClosedTradesCount": 48,
-      "historicalSuccessRatePct": 67,
+      "totalClosedTradesCount": 50,
+      "historicalSuccessRatePct": 64,
       "totalLatentGainsEUR": 6951999,
-      "totalLatentLossesEUR": 13779139,
-      "netLatentBalanceEUR": -6827140,
+      "totalLatentLossesEUR": 11070139,
+      "netLatentBalanceEUR": -4118140,
       "healthLabel": "AJUSTES & DEUDA",
       "healthBadgeColor": "amber",
-      "healthSummary": "Ha asumido minusvalías netas en el mercado (-12.094.724 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
+      "healthSummary": "Ha asumido minusvalías netas en el mercado (-12.046.524 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
       "closedOperations": [
         {
           "playerName": "Brugui",
@@ -7158,6 +7158,15 @@
           "sellDate": "2026-09-28T04:29:26+02:00"
         },
         {
+          "playerName": "Hugo Sotelo",
+          "buyPrice": 238000,
+          "sellPrice": 187400,
+          "diff": -50600,
+          "roiPct": -21.3,
+          "isProfit": false,
+          "sellDate": "2027-01-02T04:33:01+01:00"
+        },
+        {
           "playerName": "Beñat Prados",
           "buyPrice": 572000,
           "sellPrice": 499000,
@@ -7176,6 +7185,15 @@
           "sellDate": "2026-11-17T04:30:59+01:00"
         },
         {
+          "playerName": "Bright Ede",
+          "buyPrice": 2761000,
+          "sellPrice": 2669900,
+          "diff": -91100,
+          "roiPct": -3.3,
+          "isProfit": false,
+          "sellDate": "2027-01-02T04:33:01+01:00"
+        },
+        {
           "playerName": "Boyomo",
           "buyPrice": 1730002,
           "sellPrice": 1607100,
@@ -7183,6 +7201,15 @@
           "roiPct": -7.1,
           "isProfit": false,
           "sellDate": "2026-12-11T04:33:20+01:00"
+        },
+        {
+          "playerName": "Randy Nteka",
+          "buyPrice": 440000,
+          "sellPrice": 309100,
+          "diff": -130900,
+          "roiPct": -29.7,
+          "isProfit": false,
+          "sellDate": "2027-01-02T04:33:01+01:00"
         },
         {
           "playerName": "Emil Audero",
@@ -7201,15 +7228,6 @@
           "roiPct": -27.2,
           "isProfit": false,
           "sellDate": "2026-11-25T04:31:18+01:00"
-        },
-        {
-          "playerName": "Bright Ede",
-          "buyPrice": 2761000,
-          "sellPrice": 2440200,
-          "diff": -320800,
-          "roiPct": -11.6,
-          "isProfit": false,
-          "sellDate": "2026-09-04T01:17:33+02:00"
         },
         {
           "playerName": "Gayà",
@@ -7313,30 +7331,12 @@
           "isProfit": true
         },
         {
-          "playerName": "Hugo Sotelo",
-          "position": "midfielder",
-          "buyPrice": 238000,
-          "currentVM": 180000,
-          "latentDiff": -58000,
-          "latentRoiPct": -24.4,
-          "isProfit": false
-        },
-        {
           "playerName": "Mario Martín",
           "position": "midfielder",
           "buyPrice": 381000,
           "currentVM": 300000,
           "latentDiff": -81000,
           "latentRoiPct": -21.3,
-          "isProfit": false
-        },
-        {
-          "playerName": "Randy Nteka",
-          "position": "striker",
-          "buyPrice": 440000,
-          "currentVM": 310000,
-          "latentDiff": -130000,
-          "latentRoiPct": -29.5,
           "isProfit": false
         },
         {
@@ -7385,15 +7385,6 @@
           "isProfit": false
         },
         {
-          "playerName": "Bright Ede",
-          "position": "defender",
-          "buyPrice": 2761000,
-          "currentVM": 240000,
-          "latentDiff": -2521000,
-          "latentRoiPct": -91.3,
-          "isProfit": false
-        },
-        {
           "playerName": "Íñigo Vicente",
           "position": "midfielder",
           "buyPrice": 9780000,
@@ -7412,23 +7403,23 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:49.050Z"
+      "lastUpdated": "2027-01-02T17:01:11.391Z"
     },
     "speculation": {
       "score": 98,
-      "badge": "🦈 Tiburón Kamikaze / Deuda",
+      "badge": "🦈 Tiburón / Hiper-Trader",
       "badgeColor": "#ef4444",
       "overbidRate": "+12.7%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 135811864,
-      "totalReceived": 106079700,
+      "totalReceived": 106805900,
       "purchasesCount": 70,
-      "salesCount": 68,
-      "estimatedCash": -602164,
+      "salesCount": 71,
+      "estimatedCash": 124036,
       "prizesEarned": 9130000,
-      "maxCreditLimit": 14255000,
-      "netWealth": 56417836,
-      "analysis": "Operativa histórica de 70 compras (135.8M €) y 68 ventas (106.1M €). Dinero total rotado: 241.9M € con sobrepuja media de +12.7%."
+      "maxCreditLimit": 14072500,
+      "netWealth": 56414036,
+      "analysis": "Operativa histórica de 70 compras (135.8M €) y 71 ventas (106.8M €). Dinero total rotado: 242.6M € con sobrepuja media de +12.7%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -9353,6 +9344,48 @@
           "seller": "Puente Avios FC",
           "buyer": "Computer",
           "date": "2026-12-30T09:18:21+01:00"
+        },
+        {
+          "playerName": "Bright Ede",
+          "price": 229700,
+          "marketValue": 229700,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
+        },
+        {
+          "playerName": "Hugo Sotelo",
+          "price": 187400,
+          "marketValue": 187400,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
+        },
+        {
+          "playerName": "Randy Nteka",
+          "price": 309100,
+          "marketValue": 309100,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Puente Avios FC",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
         }
       ]
     },
@@ -9563,22 +9596,6 @@
         "image": "/media/players/3796.png"
       },
       {
-        "id": 4089,
-        "name": "Bright Ede",
-        "position": "defender",
-        "price": 240000,
-        "points": 24,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/4089.png"
-      },
-      {
         "id": 2851,
         "name": "Jon Moncayola",
         "position": "midfielder",
@@ -9609,38 +9626,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3400.png"
-      },
-      {
-        "id": 3186,
-        "name": "Hugo Sotelo",
-        "position": "midfielder",
-        "price": 180000,
-        "points": 20,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3186.png"
-      },
-      {
-        "id": 3135,
-        "name": "Randy Nteka",
-        "position": "striker",
-        "price": 310000,
-        "points": 22,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3135.png"
       }
     ],
     "isMe": false
@@ -10005,7 +9990,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:48.356Z"
+      "lastUpdated": "2027-01-02T17:01:10.707Z"
     },
     "speculation": {
       "score": 98,
@@ -11213,22 +11198,22 @@
     "crest": "/media/crests/m4_team.svg",
     "pos": 4,
     "points": 836,
-    "squadValue": 71280000,
-    "playerCount": 14,
-    "financialHealth": "Apalancado / Saldo Negativo (-2.66M €)",
-    "debtAlert": "Saldo en descubierto (-2.66M €). Consume el 14.9% del límite de crédito permitido (17.82M €). Exige ventas antes de puntuar.",
-    "projectedScore": 59,
+    "squadValue": 68150000,
+    "playerCount": 12,
+    "financialHealth": "Solvente Ajustado (+372k € en Caja)",
+    "debtAlert": "Saldo positivo (+372k €). Fondo de maniobra en caja ajustado; compras superiores a 1.5M € exigen ventas previas.",
+    "projectedScore": 58,
     "formation": "3-5-2",
-    "tacticDescription": "Estructura 3-5-2 orientada a maximizar 59 puntos según plantilla disponible.",
+    "tacticDescription": "Estructura 3-5-2 orientada a maximizar 58 puntos según plantilla disponible.",
     "strengths": [
-      "Patrimonio de plantilla consolidado en Primera (71.28M €).",
+      "Patrimonio de plantilla consolidado en Primera (68.15M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
-      "Línea defensiva con bajo valor de mercado o margen de mejora en solidez.",
-      "Tensión de tesorería: Saldo negativo de -2.66M € que obliga a vender piezas."
+      "Plantilla corta (12 jugadores) con escaso fondo de armario ante rotaciones.",
+      "Línea defensiva con bajo valor de mercado o margen de mejora en solidez."
     ],
     "tacticalAlerts": [
       {
@@ -11262,18 +11247,18 @@
     ],
     "marketBalance": {
       "clubName": "M4 TEAM",
-      "realizedGainsEUR": 20200810,
-      "realizedLossesEUR": 31227333,
-      "netRealizedBalanceEUR": -11026523,
-      "profitableTradesCount": 25,
+      "realizedGainsEUR": 20885020,
+      "realizedLossesEUR": 29479743,
+      "netRealizedBalanceEUR": -8594723,
+      "profitableTradesCount": 26,
       "totalClosedTradesCount": 47,
-      "historicalSuccessRatePct": 53,
+      "historicalSuccessRatePct": 55,
       "totalLatentGainsEUR": 6420000,
-      "totalLatentLossesEUR": 35764990,
-      "netLatentBalanceEUR": -29344990,
+      "totalLatentLossesEUR": 32520000,
+      "netLatentBalanceEUR": -26100000,
       "healthLabel": "AJUSTES & DEUDA",
       "healthBadgeColor": "amber",
-      "healthSummary": "Ha asumido minusvalías netas en el mercado (-11.026.523 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
+      "healthSummary": "Ha asumido minusvalías netas en el mercado (-8.594.723 €), principalmente por liquidaciones o desinversiones a precio de saldo.",
       "closedOperations": [
         {
           "playerName": "Toni Martínez",
@@ -11346,6 +11331,15 @@
           "roiPct": 18.2,
           "isProfit": true,
           "sellDate": "2026-12-11T04:33:20+01:00"
+        },
+        {
+          "playerName": "Lemar",
+          "buyPrice": 5764990,
+          "sellPrice": 6449200,
+          "diff": 684210,
+          "roiPct": 11.9,
+          "isProfit": true,
+          "sellDate": "2027-01-02T04:33:01+01:00"
         },
         {
           "playerName": "Koke",
@@ -11672,15 +11666,6 @@
           "sellDate": "2026-09-15T04:37:15+02:00"
         },
         {
-          "playerName": "Lemar",
-          "buyPrice": 5764990,
-          "sellPrice": 4017400,
-          "diff": -1747590,
-          "roiPct": -30.3,
-          "isProfit": false,
-          "sellDate": "2026-11-06T04:29:40+01:00"
-        },
-        {
           "playerName": "Antony",
           "buyPrice": 16399000,
           "sellPrice": 11745200,
@@ -11791,15 +11776,6 @@
           "isProfit": false
         },
         {
-          "playerName": "Lemar",
-          "position": "midfielder",
-          "buyPrice": 5764990,
-          "currentVM": 2520000,
-          "latentDiff": -3244990,
-          "latentRoiPct": -56.3,
-          "isProfit": false
-        },
-        {
           "playerName": "Pedri",
           "position": "midfielder",
           "buyPrice": 19699000,
@@ -11818,23 +11794,23 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:49.351Z"
+      "lastUpdated": "2027-01-02T17:01:11.733Z"
     },
     "speculation": {
       "score": 98,
-      "badge": "🦈 Tiburón Kamikaze / Deuda",
+      "badge": "🦈 Tiburón / Hiper-Trader",
       "badgeColor": "#ef4444",
       "overbidRate": "+9.7%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 233818823,
-      "totalReceived": 202803500,
+      "totalReceived": 205831300,
       "purchasesCount": 60,
-      "salesCount": 61,
-      "estimatedCash": -2655323,
+      "salesCount": 63,
+      "estimatedCash": 372477,
       "prizesEarned": 8360000,
-      "maxCreditLimit": 17820000,
-      "netWealth": 68624677,
-      "analysis": "Operativa histórica de 60 compras (233.8M €) y 61 ventas (202.8M €). Dinero total rotado: 436.6M € con sobrepuja media de +9.7%."
+      "maxCreditLimit": 17037500,
+      "netWealth": 68522477,
+      "analysis": "Operativa histórica de 60 compras (233.8M €) y 63 ventas (205.8M €). Dinero total rotado: 439.7M € con sobrepuja media de +9.7%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -13511,6 +13487,34 @@
           "seller": "M4 TEAM",
           "buyer": "Computer",
           "date": "2026-12-29T04:33:03+01:00"
+        },
+        {
+          "playerName": "Alfonso Herrero",
+          "price": 596000,
+          "marketValue": 596000,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "M4 TEAM",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
+        },
+        {
+          "playerName": "Lemar",
+          "price": 2431800,
+          "marketValue": 2431800,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "M4 TEAM",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
         }
       ]
     },
@@ -13652,12 +13656,12 @@
         "image": "/media/players/3380.png"
       },
       {
-        "id": 2596,
-        "name": "Lemar",
+        "id": 3972,
+        "name": "Hugo Burcio",
         "position": "midfielder",
-        "price": 2520000,
-        "points": 66,
-        "expectedPoints": 4.1,
+        "price": 1040000,
+        "points": 44,
+        "expectedPoints": 2.6,
         "status": "ACTIVE",
         "statusInfo": "",
         "isAvailable": true,
@@ -13666,7 +13670,7 @@
         "isInjured": false,
         "isCardRisk": false,
         "riskBadge": null,
-        "image": "/media/players/2596.png"
+        "image": "/media/players/3972.png"
       },
       {
         "id": 2565,
@@ -13705,22 +13709,6 @@
     ],
     "bench": [
       {
-        "id": 4065,
-        "name": "Alfonso Herrero",
-        "position": "keeper",
-        "price": 610000,
-        "points": 69,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/4065.png"
-      },
-      {
         "id": 4034,
         "name": "Manu Hernando",
         "position": "defender",
@@ -13735,22 +13723,6 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/4034.png"
-      },
-      {
-        "id": 3972,
-        "name": "Hugo Burcio",
-        "position": "midfielder",
-        "price": 1040000,
-        "points": 44,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3972.png"
       }
     ],
     "isMe": false
@@ -13762,44 +13734,39 @@
     "crest": "/media/crests/suances_nin.svg",
     "pos": 5,
     "points": 820,
-    "squadValue": 62980000,
-    "playerCount": 17,
-    "financialHealth": "Apalancado / Saldo Negativo (-1.42M €)",
-    "debtAlert": "Saldo en descubierto (-1.42M €). Consume el 9.0% del límite de crédito permitido (15.74M €). Exige ventas antes de puntuar.",
-    "projectedScore": 51,
-    "formation": "3-4-3",
-    "tacticDescription": "Estructura 3-4-3 orientada a maximizar 51 puntos según plantilla disponible.",
+    "squadValue": 57430000,
+    "playerCount": 13,
+    "financialHealth": "Saneado / Alta Liquidez (+4.15M € en Caja)",
+    "debtAlert": "Excelente remanente de liquidez (+4.15M €) y solvencia plena para acudir a subastas sin deuda.",
+    "projectedScore": 45,
+    "formation": "3-5-2",
+    "tacticDescription": "Estructura 3-5-2 orientada a maximizar 45 puntos según plantilla disponible.",
     "strengths": [
-      "Patrimonio de plantilla consolidado en Primera (62.98M €).",
+      "Patrimonio de plantilla consolidado en Primera (57.43M €).",
       "Seguridad contrastada bajo palos en portería.",
       "Medular con futbolistas de jerarquía técnica y capacidad de puntuación.",
       "Poderío goleador diferencial en ataque."
     ],
     "weaknesses": [
-      "Línea defensiva con bajo valor de mercado o margen de mejora en solidez.",
-      "Tensión de tesorería: Saldo negativo de -1.42M € que obliga a vender piezas."
+      "Línea defensiva con bajo valor de mercado o margen de mejora en solidez."
     ],
     "tacticalAlerts": [
       {
-        "type": "suboptimal",
-        "badge": "⚠️ Banquillo Desperdiciado",
-        "player": "Pedro Díaz",
-        "position": "midfielder",
-        "title": "Rendimiento en Reserva",
-        "description": "Tiene a Pedro Díaz (52 pts) en el banquillo mientras alinea a Aimar Oroz (45 pts).",
-        "action": "Valorar permuta táctica dando entrada a Pedro Díaz de inicio."
-      },
-      {
-        "type": "suboptimal",
-        "badge": "⚠️ Banquillo Desperdiciado",
-        "player": "Lucas Cepeda",
-        "position": "midfielder",
-        "title": "Rendimiento en Reserva",
-        "description": "Tiene a Lucas Cepeda (66 pts) en el banquillo mientras alinea a Aimar Oroz (45 pts).",
-        "action": "Valorar permuta táctica dando entrada a Lucas Cepeda de inicio."
+        "type": "success",
+        "badge": "✅ Once Saneado",
+        "player": "Alineación Óptima",
+        "title": "Sin Bajas ni Riesgos Críticos",
+        "description": "Todos los futbolistas del 11 titular están activos, disponibles y en plenitud para la jornada.",
+        "action": "Mantener la estructura táctica establecida."
       }
     ],
     "recommendations": [
+      {
+        "name": "Satriano",
+        "pos": "Delantero",
+        "price": 3070000,
+        "reason": "Refuerzo de ataque (3.07M €) para potenciar la pegada goleadora y elevar el promedio de puntos del equipo."
+      },
       {
         "name": "Quagliata",
         "pos": "Defensa",
@@ -13807,32 +13774,26 @@
         "reason": "Zaguero de jerarquía (1.31M €) para blindar la línea defensiva y evitar bajas puntuaciones atrás."
       },
       {
-        "name": "Raúl García de Haro",
-        "pos": "Delantero",
-        "price": 790000,
-        "reason": "Oportunidad de mercado (0.79M € · 55 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
-      },
-      {
         "name": "Agoumé",
         "pos": "Centrocampista",
         "price": 5980000,
-        "reason": "Pieza competitiva en el mercado (5.98M €) adaptable al esquema 3-4-3."
+        "reason": "Oportunidad de mercado (5.98M € · 104 pts) ideal para dar profundidad al banquillo sin desestabilizar la tesorería."
       }
     ],
     "marketBalance": {
       "clubName": "Suances nin",
-      "realizedGainsEUR": 16491382,
-      "realizedLossesEUR": 8163377,
-      "netRealizedBalanceEUR": 8328005,
-      "profitableTradesCount": 21,
-      "totalClosedTradesCount": 32,
-      "historicalSuccessRatePct": 66,
-      "totalLatentGainsEUR": 2681545,
-      "totalLatentLossesEUR": 15684598,
-      "netLatentBalanceEUR": -13003053,
+      "realizedGainsEUR": 16516271,
+      "realizedLossesEUR": 9925299,
+      "netRealizedBalanceEUR": 6590972,
+      "profitableTradesCount": 22,
+      "totalClosedTradesCount": 36,
+      "historicalSuccessRatePct": 61,
+      "totalLatentGainsEUR": 2656656,
+      "totalLatentLossesEUR": 13894376,
+      "netLatentBalanceEUR": -11237720,
       "healthLabel": "SUPERÁVIT DE TRADING",
       "healthBadgeColor": "emerald",
-      "healthSummary": "Genera un superávit neto de +8.328.005 € en operaciones de mercado con una efectividad del 66%.",
+      "healthSummary": "Genera un superávit neto de +6.590.972 € en operaciones de mercado con una efectividad del 61%.",
       "closedOperations": [
         {
           "playerName": "Umar Sadiq",
@@ -13997,6 +13958,15 @@
           "sellDate": "2026-12-15T04:33:34+01:00"
         },
         {
+          "playerName": "Swedberg",
+          "buyPrice": 1495111,
+          "sellPrice": 1520000,
+          "diff": 24889,
+          "roiPct": 1.7,
+          "isProfit": true,
+          "sellDate": "2027-01-02T04:33:01+01:00"
+        },
+        {
           "playerName": "Urko González",
           "buyPrice": 200011,
           "sellPrice": 221000,
@@ -14060,6 +14030,15 @@
           "sellDate": "2026-12-02T04:32:11+01:00"
         },
         {
+          "playerName": "José Morante",
+          "buyPrice": 820222,
+          "sellPrice": 735800,
+          "diff": -84422,
+          "roiPct": -10.3,
+          "isProfit": false,
+          "sellDate": "2027-01-02T04:33:01+01:00"
+        },
+        {
           "playerName": "Diego Rico",
           "buyPrice": 1660222,
           "sellPrice": 1531200,
@@ -14067,6 +14046,15 @@
           "roiPct": -7.8,
           "isProfit": false,
           "sellDate": "2026-12-15T04:33:34+01:00"
+        },
+        {
+          "playerName": "Pedro Díaz",
+          "buyPrice": 900001,
+          "sellPrice": 739500,
+          "diff": -160501,
+          "roiPct": -17.8,
+          "isProfit": false,
+          "sellDate": "2027-01-02T04:33:01+01:00"
         },
         {
           "playerName": "Hjulmand",
@@ -14114,6 +14102,15 @@
           "sellDate": "2026-12-19T04:33:12+01:00"
         },
         {
+          "playerName": "Etta Eyong",
+          "buyPrice": 4099999,
+          "sellPrice": 2583000,
+          "diff": -1516999,
+          "roiPct": -37,
+          "isProfit": false,
+          "sellDate": "2027-01-02T04:33:01+01:00"
+        },
+        {
           "playerName": "Julián Álvarez",
           "buyPrice": 17960333,
           "sellPrice": 12164300,
@@ -14140,15 +14137,6 @@
           "currentVM": 550000,
           "latentDiff": 69989,
           "latentRoiPct": 14.6,
-          "isProfit": true
-        },
-        {
-          "playerName": "Swedberg",
-          "position": "midfielder",
-          "buyPrice": 1495111,
-          "currentVM": 1520000,
-          "latentDiff": 24889,
-          "latentRoiPct": 1.7,
           "isProfit": true
         },
         {
@@ -14188,24 +14176,6 @@
           "isProfit": false
         },
         {
-          "playerName": "José Morante",
-          "position": "midfielder",
-          "buyPrice": 820222,
-          "currentVM": 720000,
-          "latentDiff": -100222,
-          "latentRoiPct": -12.2,
-          "isProfit": false
-        },
-        {
-          "playerName": "Pedro Díaz",
-          "position": "midfielder",
-          "buyPrice": 900001,
-          "currentVM": 750000,
-          "latentDiff": -150001,
-          "latentRoiPct": -16.7,
-          "isProfit": false
-        },
-        {
           "playerName": "Pablo García Fernández",
           "position": "midfielder",
           "buyPrice": 2370111,
@@ -14242,15 +14212,6 @@
           "isProfit": false
         },
         {
-          "playerName": "Etta Eyong",
-          "position": "striker",
-          "buyPrice": 4099999,
-          "currentVM": 2560000,
-          "latentDiff": -1539999,
-          "latentRoiPct": -37.6,
-          "isProfit": false
-        },
-        {
           "playerName": "Mbappé",
           "position": "striker",
           "buyPrice": 34756000,
@@ -14260,23 +14221,23 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:49.999Z"
+      "lastUpdated": "2027-01-02T17:01:12.466Z"
     },
     "speculation": {
       "score": 98,
-      "badge": "🦈 Tiburón Kamikaze / Deuda",
+      "badge": "🦈 Tiburón / Hiper-Trader",
       "badgeColor": "#ef4444",
       "overbidRate": "+7.6%",
       "riskLevel": "Alto Riesgo (Apalancado)",
       "totalSpent": 141610959,
-      "totalReceived": 111986900,
+      "totalReceived": 117565200,
       "purchasesCount": 48,
-      "salesCount": 49,
-      "estimatedCash": -1424059,
+      "salesCount": 53,
+      "estimatedCash": 4154241,
       "prizesEarned": 8200000,
-      "maxCreditLimit": 15745000,
-      "netWealth": 61555941,
-      "analysis": "Operativa histórica de 48 compras (141.6M €) y 49 ventas (112.0M €). Dinero total rotado: 253.6M € con sobrepuja media de +7.6%."
+      "maxCreditLimit": 14357500,
+      "netWealth": 61584241,
+      "analysis": "Operativa histórica de 48 compras (141.6M €) y 53 ventas (117.6M €). Dinero total rotado: 259.2M € con sobrepuja media de +7.6%."
     },
     "keyDeals": {
       "smartBuy": {
@@ -15627,6 +15588,62 @@
           "seller": "Suances nin",
           "buyer": "Computer",
           "date": "2026-12-31T04:33:01+01:00"
+        },
+        {
+          "playerName": "Pedro Díaz",
+          "price": 739500,
+          "marketValue": 739500,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Suances nin",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
+        },
+        {
+          "playerName": "Etta Eyong",
+          "price": 2583000,
+          "marketValue": 2583000,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Suances nin",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
+        },
+        {
+          "playerName": "Swedberg",
+          "price": 1520000,
+          "marketValue": 1520000,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Suances nin",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
+        },
+        {
+          "playerName": "José Morante",
+          "price": 735800,
+          "marketValue": 735800,
+          "gain": 0,
+          "gainPct": 0,
+          "diff": 0,
+          "diffPct": 0,
+          "isOverbid": false,
+          "isGain": false,
+          "seller": "Suances nin",
+          "buyer": "Computer",
+          "date": "2027-01-02T04:33:01+01:00"
         }
       ]
     },
@@ -15734,23 +15751,6 @@
         "image": "/media/players/2953.png"
       },
       {
-        "id": 3278,
-        "name": "Swedberg",
-        "position": "midfielder",
-        "price": 1520000,
-        "points": 74,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3278.png"
-      },
-      {
         "id": 3777,
         "name": "Pablo García Fernández",
         "position": "midfielder",
@@ -15766,6 +15766,40 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/3777.png"
+      },
+      {
+        "id": 3977,
+        "name": "Lucas Cepeda",
+        "position": "midfielder",
+        "price": 690000,
+        "points": 66,
+        "expectedPoints": 2,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/3977.png"
+      },
+      {
+        "id": 2571,
+        "name": " Juan Cruz",
+        "position": "midfielder",
+        "price": 550000,
+        "points": 43,
+        "expectedPoints": 0.7,
+        "status": "ACTIVE",
+        "statusInfo": "",
+        "isAvailable": true,
+        "isDoubt": false,
+        "isBanned": false,
+        "isInjured": false,
+        "isCardRisk": false,
+        "riskBadge": null,
+        "image": "/media/players/2571.png"
       },
       {
         "id": 3469,
@@ -15800,90 +15834,9 @@
         "isCardRisk": false,
         "riskBadge": null,
         "image": "/media/players/2403.png"
-      },
-      {
-        "id": 3574,
-        "name": "Etta Eyong",
-        "position": "striker",
-        "price": 2560000,
-        "points": 49,
-        "expectedPoints": 4.1,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3574.png"
       }
     ],
     "bench": [
-      {
-        "id": 3675,
-        "name": "Pedro Díaz",
-        "position": "midfielder",
-        "price": 750000,
-        "points": 52,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3675.png"
-      },
-      {
-        "id": 3977,
-        "name": "Lucas Cepeda",
-        "position": "midfielder",
-        "price": 690000,
-        "points": 66,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/3977.png"
-      },
-      {
-        "id": 4136,
-        "name": "José Morante",
-        "position": "midfielder",
-        "price": 720000,
-        "points": 19,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/4136.png"
-      },
-      {
-        "id": 2571,
-        "name": " Juan Cruz",
-        "position": "midfielder",
-        "price": 550000,
-        "points": 43,
-        "status": "ACTIVE",
-        "statusInfo": "",
-        "isAvailable": true,
-        "isDoubt": false,
-        "isBanned": false,
-        "isInjured": false,
-        "isCardRisk": false,
-        "riskBadge": null,
-        "image": "/media/players/2571.png"
-      },
       {
         "id": 3072,
         "name": "Oriol Rey",
@@ -16277,7 +16230,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:48.007Z"
+      "lastUpdated": "2027-01-02T17:01:10.388Z"
     },
     "speculation": {
       "score": 98,
@@ -17674,7 +17627,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:48.731Z"
+      "lastUpdated": "2027-01-02T17:01:11.040Z"
     },
     "speculation": {
       "score": 84,
@@ -18499,7 +18452,7 @@
       "healthSummary": "Mantiene su bloque de fichajes en cartera (0 jugadores adquiridos) sin ventas cerradas en el histórico.",
       "closedOperations": [],
       "latentTrades": [],
-      "lastUpdated": "2027-01-02T04:09:49.665Z"
+      "lastUpdated": "2027-01-02T17:01:12.091Z"
     },
     "speculation": {
       "score": 8,
@@ -19336,7 +19289,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:50.347Z"
+      "lastUpdated": "2027-01-02T17:01:12.796Z"
     },
     "speculation": {
       "score": 98,
@@ -21348,7 +21301,7 @@
           "isProfit": false
         }
       ],
-      "lastUpdated": "2027-01-02T04:09:50.707Z"
+      "lastUpdated": "2027-01-02T17:01:13.153Z"
     },
     "speculation": {
       "score": 72,
